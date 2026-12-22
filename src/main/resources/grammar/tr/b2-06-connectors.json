@@ -1,0 +1,67 @@
+{
+  "id": "tr.b2.connectors",
+  "level": "B2",
+  "title": {"en": "Linking ideas: ancak, bu nedenle, oysa, hem … hem", "ru": "Связки: ancak, bu nedenle, oysa, hem … hem"},
+  "goal": {"en": "Build clear arguments with connectors: Çok çalıştı; bu nedenle başarılı oldu. Hem ucuz hem güzel.", "ru": "Строить связную речь с союзами: Çok çalıştı; bu nedenle başarılı oldu. Hem ucuz hem güzel."},
+  "explanation": {
+    "en": [
+      "Contrast: ama and fakat (but) are neutral; ancak is more formal; oysa (ki) means “whereas / however (contrary to what was expected)”: Herkes geleceğini sanıyordu, oysa gelmedi.",
+      "Result: bu yüzden, bu nedenle, bu sebeple (therefore) start the second sentence: Çok yorgundum, bu yüzden erken yattım. Addition: ayrıca (moreover), üstelik (what’s more).",
+      "Paired connectors: hem … hem (both … and), ya … ya (da) (either … or), ne … ne (neither … nor). With ne … ne the verb stays positive: Ne çay ne kahve içerim (I drink neither tea nor coffee)."
+    ],
+    "ru": [
+      "Противопоставление: ama и fakat (но) нейтральны; ancak — более официальное; oysa (ki) значит «тогда как / однако (вопреки ожиданиям)»: Herkes geleceğini sanıyordu, oysa gelmedi.",
+      "Следствие: bu yüzden, bu nedenle, bu sebeple (поэтому) начинают вторую часть: Çok yorgundum, bu yüzden erken yattım. Добавление: ayrıca (кроме того), üstelik (более того).",
+      "Парные союзы: hem … hem (и … и), ya … ya (da) (либо … либо), ne … ne (ни … ни). С ne … ne глагол остаётся утвердительным: Ne çay ne kahve içerim (Я не пью ни чай, ни кофе)."
+    ]
+  },
+  "pattern": {"en": "clause, ama / fakat / ancak / oysa + clause · clause; bu yüzden / bu nedenle + clause · hem X hem Y · ya X ya (da) Y · ne X ne Y + positive verb", "ru": "предл., ama / fakat / ancak / oysa + предл. · предл.; bu yüzden / bu nedenle + предл. · hem X hem Y · ya X ya (da) Y · ne X ne Y + утвердительный глагол"},
+  "table": {
+    "columns": {"en": ["Job", "Connectors", "Example"], "ru": ["Функция", "Союзы", "Пример"]},
+    "rows": [
+      [{"en": "contrast", "ru": "противопоставление"}, "ama, fakat, ancak, oysa", "Pahalı ama güzel."],
+      [{"en": "result", "ru": "следствие"}, "bu yüzden, bu nedenle", "Yağmur yağdı, bu yüzden çıkmadık."],
+      [{"en": "addition", "ru": "добавление"}, "ayrıca, üstelik", "Ucuz, üstelik çok güzel."],
+      [{"en": "both … and", "ru": "и … и"}, "hem … hem", "Hem çalışıyor hem okuyor."],
+      [{"en": "neither … nor", "ru": "ни … ни"}, "ne … ne", "Ne aradı ne yazdı."]
+    ]
+  },
+  "examples": [
+    {"text": "Çok çalıştı; bu nedenle sınavı geçti.", "en": "She studied hard; therefore she passed the exam.", "ru": "Она много занималась, поэтому сдала экзамен."},
+    {"text": "Herkes geleceğini sanıyordu, oysa gelmedi.", "en": "Everyone thought he would come; however, he didn’t.", "ru": "Все думали, что он придёт, однако он не пришёл."},
+    {"text": "Bu ev hem ucuz hem geniş.", "en": "This house is both cheap and spacious.", "ru": "Этот дом и дешёвый, и просторный."},
+    {"text": "Ne aradı ne mesaj yazdı.", "en": "He neither called nor wrote a message.", "ru": "Он не позвонил и не написал сообщение."},
+    {"text": "Ya bugün ya da yarın gelirim.", "en": "I’ll come either today or tomorrow.", "ru": "Я приду либо сегодня, либо завтра."}
+  ],
+  "steps": {
+    "en": ["Decide the link between the ideas: cause → result.", "Choose a result connector: bu yüzden.", "Join: Yağmur yağdı, bu yüzden dışarı çıkmadık."],
+    "ru": ["Определите связь мыслей: причина → следствие.", "Выберите союз следствия: bu yüzden.", "Соедините: Yağmur yağdı, bu yüzden dışarı çıkmadık."]
+  },
+  "mistakes": [
+    {"wrong": "Ne çay ne kahve içmem.", "right": "Ne çay ne kahve içerim.", "en": "ne … ne already negates; the verb stays positive.", "ru": "ne … ne уже отрицает; глагол остаётся утвердительным."},
+    {"wrong": "Çok yorgundum, ama erken yattım.", "right": "Çok yorgundum, bu yüzden erken yattım.", "en": "Going to bed early is a result, not a contrast.", "ru": "Рано лечь — это следствие, а не противопоставление."},
+    {"wrong": "Hem ucuz ve güzel.", "right": "Hem ucuz hem güzel.", "en": "hem is repeated before each part.", "ru": "hem повторяется перед каждой частью."}
+  ],
+  "summary": {"en": "Contrast: ama, fakat, ancak, oysa. Result: bu yüzden, bu nedenle. Addition: ayrıca, üstelik. Pairs: hem … hem, ya … ya da, ne … ne (+ positive verb).", "ru": "Противопоставление: ama, fakat, ancak, oysa. Следствие: bu yüzden, bu nedenle. Добавление: ayrıca, üstelik. Пары: hem … hem, ya … ya da, ne … ne (+ утвердительный глагол)."},
+  "requires": ["tr.b2.cause-concession"],
+  "exercises": [
+    {"type": "choice", "text": "Çok yorgundum, ___ erken yattım.", "options": ["bu yüzden", "oysa", "ne"], "answers": ["bu yüzden"],
+     "hint": {"en": "Tiredness → going to bed early.", "ru": "Усталость → рано лёг."},
+     "why": {"en": "A result → bu yüzden (therefore).", "ru": "Следствие → bu yüzden (поэтому)."}},
+    {"type": "choice", "text": "Ne çay ne kahve ___.", "options": ["içerim", "içmem", "içmiyorum"], "answers": ["içerim"],
+     "hint": {"en": "ne … ne already contains the negation.", "ru": "ne … ne уже содержит отрицание."},
+     "why": {"en": "With ne … ne the verb is positive: içerim.", "ru": "С ne … ne глагол утвердительный: içerim."}},
+    {"type": "fill", "text": "Bu ev ___ ucuz hem geniş.", "cue": {"en": "(both … and)", "ru": "(и … и)"}, "answers": ["hem"],
+     "hint": {"en": "The same word as the second one.", "ru": "То же слово, что и второе."},
+     "why": {"en": "hem … hem = both … and.", "ru": "hem … hem = и … и."}},
+    {"type": "build", "answers": ["Ya bugün ya da yarın gelirim."],
+     "hint": {"en": "ya … ya da around the two times.", "ru": "ya … ya da вокруг двух вариантов времени."},
+     "why": {"en": "Ya bugün ya da yarın = either today or tomorrow.", "ru": "Ya bugün ya da yarın = либо сегодня, либо завтра."}},
+    {"type": "correct", "text": "Ne çay ne kahve içmem.", "answers": ["Ne çay ne kahve içerim."],
+     "hint": {"en": "Is a double negation needed?", "ru": "Нужно ли двойное отрицание?"},
+     "why": {"en": "ne … ne + positive verb.", "ru": "ne … ne + утвердительный глагол."}},
+    {"type": "translate", "source": {"en": "He neither called nor wrote.", "ru": "Он не позвонил и не написал."}, "answers": ["Ne aradı ne yazdı.", "O ne aradı ne yazdı."],
+     "hint": {"en": "aramak = to call; yazmak = to write.", "ru": "aramak = звонить; yazmak = писать."},
+     "why": {"en": "ne aradı ne yazdı with positive verbs.", "ru": "ne aradı ne yazdı с утвердительными глаголами."}}
+  ]
+}

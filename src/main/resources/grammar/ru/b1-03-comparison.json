@@ -1,0 +1,250 @@
+{
+  "id": "ru.b1.comparison",
+  "level": "B1",
+  "title": {
+    "tr": "Karşılaştırma: больше, лучше, самый",
+    "en": "Comparison: больше, лучше, самый"
+  },
+  "goal": {
+    "tr": "Karşılaştırma yapın: Москва больше, чем Казань. Это самая интересная книга.",
+    "en": "Compare things: Москва больше, чем Казань. Это самая интересная книга."
+  },
+  "explanation": {
+    "tr": [
+      "Kısa karşılaştırma biçimi sıfat kökü + -ее ile yapılır: интересный → интереснее, быстрый → быстрее. Düzensizler: большой → больше, маленький → меньше, хороший → лучше, плохой → хуже, дорогой → дороже, молодой → моложе.",
+      "Karşılaştırılan şey iki şekilde verilir: чем + yalın hâl (Москва больше, чем Казань) veya virgülsüz ilgi hâli (Москва больше Казани). Uzun biçim: более + sıfat: более интересная книга.",
+      "En üstünlük: самый / самая / самое / самые + sıfat, isimle uyumlu: самый высокий дом, самая интересная книга. Zarflarda: лучше всех (herkesten iyi), больше всего (en çok)."
+    ],
+    "en": [
+      "The short comparative is stem + -ее: интересный → интереснее, быстрый → быстрее. Irregular: большой → больше, маленький → меньше, хороший → лучше, плохой → хуже, дорогой → дороже, молодой → моложе.",
+      "The thing compared is expressed in two ways: чем + nominative (Москва больше, чем Казань) or genitive without a comma (Москва больше Казани). Long form: более + adjective: более интересная книга.",
+      "Superlative: самый / самая / самое / самые + adjective, agreeing with the noun: самый высокий дом, самая интересная книга. With adverbs: лучше всех (best of all people), больше всего (most of all)."
+    ]
+  },
+  "pattern": {
+    "tr": "kök + -ее / düzensiz + чем + yalın veya + ilgi hâli · самый + sıfat",
+    "en": "stem + -ее / irregular + чем + nominative or + genitive · самый + adjective"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Sıfat",
+        "Karşılaştırma",
+        "En üstünlük"
+      ],
+      "en": [
+        "Adjective",
+        "Comparative",
+        "Superlative"
+      ]
+    },
+    "rows": [
+      [
+        "интересный",
+        "интереснее",
+        "самый интересный"
+      ],
+      [
+        "быстрый",
+        "быстрее",
+        "самый быстрый"
+      ],
+      [
+        "большой",
+        "больше",
+        "самый большой"
+      ],
+      [
+        "хороший",
+        "лучше",
+        "самый хороший / лучший"
+      ],
+      [
+        "плохой",
+        "хуже",
+        "самый плохой / худший"
+      ],
+      [
+        "дорогой",
+        "дороже",
+        "самый дорогой"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Москва больше, чем Казань.",
+      "tr": "Moskova Kazan’dan büyüktür.",
+      "en": "Moscow is bigger than Kazan."
+    },
+    {
+      "text": "Брат старше меня на три года.",
+      "tr": "Erkek kardeşim benden üç yaş büyük.",
+      "en": "My brother is three years older than me."
+    },
+    {
+      "text": "Сегодня погода лучше, чем вчера.",
+      "tr": "Bugün hava dünden daha iyi.",
+      "en": "The weather is better today than yesterday."
+    },
+    {
+      "text": "Это самая интересная книга в библиотеке.",
+      "tr": "Bu kütüphanedeki en ilginç kitap.",
+      "en": "This is the most interesting book in the library."
+    },
+    {
+      "text": "Больше всего я люблю летом гулять у моря.",
+      "tr": "En çok yazın deniz kenarında yürümeyi severim.",
+      "en": "Most of all I like walking by the sea in summer."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Sıfat: дорогой → düzensiz: дороже.",
+      "Karşılaştırılan: телефон.",
+      "Этот телефон дороже, чем тот."
+    ],
+    "en": [
+      "Adjective: дорогой → irregular: дороже.",
+      "Compared with: телефон.",
+      "Этот телефон дороже, чем тот."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Москва более большая, чем Казань.",
+      "right": "Москва больше, чем Казань.",
+      "tr": "большой → больше.",
+      "en": "большой → больше."
+    },
+    {
+      "wrong": "Брат старше чем я.",
+      "right": "Брат старше, чем я.",
+      "tr": "чем’den önce virgül gerekir.",
+      "en": "A comma before чем."
+    },
+    {
+      "wrong": "Это самый интересная книга.",
+      "right": "Это самая интересная книга.",
+      "tr": "самый isimle uyar: самая.",
+      "en": "самый agrees: самая."
+    }
+  ],
+  "summary": {
+    "tr": "-ее veya düzensiz (больше, лучше, хуже, дороже) + чем / ilgi hâli. самый + sıfat. лучше всех, больше всего.",
+    "en": "-ее or irregular (больше, лучше, хуже, дороже) + чем / genitive. самый + adjective. лучше всех, больше всего."
+  },
+  "requires": [
+    "ru.a2.genitive",
+    "ru.a1.adjectives"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Москва ___, чем Казань.",
+      "options": [
+        "больше",
+        "большее",
+        "более большая"
+      ],
+      "answers": [
+        "больше"
+      ],
+      "hint": {
+        "tr": "большой düzensizdir.",
+        "en": "большой is irregular."
+      },
+      "why": {
+        "tr": "больше.",
+        "en": "больше."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Это ___ интересная книга.",
+      "options": [
+        "самая",
+        "самый",
+        "самое"
+      ],
+      "answers": [
+        "самая"
+      ],
+      "hint": {
+        "tr": "книга dişil.",
+        "en": "книга is feminine."
+      },
+      "why": {
+        "tr": "самая.",
+        "en": "самая."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Сегодня погода ___, чем вчера.",
+      "cue": {
+        "tr": "хороший, karşılaştırma",
+        "en": "хороший, comparative"
+      },
+      "answers": [
+        "лучше"
+      ],
+      "hint": {
+        "tr": "Düzensiz.",
+        "en": "Irregular."
+      },
+      "why": {
+        "tr": "хороший → лучше.",
+        "en": "хороший → лучше."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Брат старше меня на три года."
+      ],
+      "hint": {
+        "tr": "Özne, karşılaştırma, ilgi hâli, на + fark.",
+        "en": "Subject, comparative, genitive, на + difference."
+      },
+      "why": {
+        "tr": "Брат + старше + меня + на три года.",
+        "en": "Брат + старше + меня + на три года."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Это самый интересная книга.",
+      "answers": [
+        "Это самая интересная книга."
+      ],
+      "hint": {
+        "tr": "самый isme uyar mı?",
+        "en": "Does самый agree with the noun?"
+      },
+      "why": {
+        "tr": "самая.",
+        "en": "самая."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bu telefon şundan pahalı.",
+        "en": "This phone is more expensive than that one."
+      },
+      "answers": [
+        "Этот телефон дороже, чем тот.",
+        "Этот телефон дороже того."
+      ],
+      "hint": {
+        "tr": "дорогой → дороже.",
+        "en": "дорогой → дороже."
+      },
+      "why": {
+        "tr": "чем + yalın veya ilgi hâli.",
+        "en": "чем + nominative or genitive."
+      }
+    }
+  ]
+}

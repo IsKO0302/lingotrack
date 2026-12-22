@@ -1,0 +1,44 @@
+# Private reference material: never publish
+docs/reference/
+/LingoTrack.txt
+/docs/TEACHER_QA.md
+/docs/DEMO_SCRIPT.md
+/docs/PROJECT_PLAN.md
+/docs/FINAL_ACCEPTANCE_REPORT.md
+
+# Build output
+target/
+dist/
+
+# Local databases and user data
+/data/
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+logs/
+*.log
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+Desktop.ini
+Thumbs.db
+.DS_Store
+
+# Local settings and secrets
+.env
+.env.*
+application-local.properties
+.claude/settings.local.json
+
+# Archives dropped next to the documents
+/docs/*.zip
+
+# Compiled Python scripts
+__pycache__/

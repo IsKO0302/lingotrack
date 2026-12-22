@@ -1,0 +1,273 @@
+{
+  "id": "ru.a1.pronouns",
+  "level": "A1",
+  "title": {
+    "tr": "Şahıs ve iyelik zamirleri",
+    "en": "Personal and possessive pronouns"
+  },
+  "goal": {
+    "tr": "Kim olduğunu ve neyin kime ait olduğunu söyleyin: Я студент. Это мой брат и моя сестра.",
+    "en": "Say who someone is and whose something is: Я студент. Это мой брат и моя сестра."
+  },
+  "explanation": {
+    "tr": [
+      "Şahıs zamirleri: я (ben), ты (sen), он / она / оно (o), мы (biz), вы (siz, kibar hitap da), они (onlar). Şimdiki zamanda “olmak” fiili kullanılmaz: Я студент (Ben öğrenciyim). Он врач.",
+      "İyelik zamirleri ismin cinsiyetine ve sayısına uyar: мой брат, моя сестра, моё окно, мои книги. Aynı şekilde: твой / твоя / твоё / твои, наш / наша / наше / наши, ваш / ваша / ваше / ваши.",
+      "Üçüncü şahıs iyelikleri değişmez: его (onun, erkek), её (onun, kadın), их (onların): его брат, его сестра, её дом, их дети."
+    ],
+    "en": [
+      "Personal pronouns: я (I), ты (you, informal), он / она / оно (he / she / it), мы (we), вы (you, plural or polite), они (they). In the present tense Russian has no verb “to be”: Я студент (I am a student). Он врач.",
+      "Possessives agree with the noun’s gender and number: мой брат, моя сестра, моё окно, мои книги. Likewise: твой / твоя / твоё / твои, наш / наша / наше / наши, ваш / ваша / ваше / ваши.",
+      "Third-person possessives never change: его (his), её (her), их (their): его брат, его сестра, её дом, их дети."
+    ]
+  },
+  "pattern": {
+    "tr": "мой / моя / моё / мои + isim (cinsiyete göre) · его, её, их değişmez · “olmak” yok: Я студент.",
+    "en": "мой / моя / моё / мои + noun (by gender) · его, её, их never change · no “to be”: Я студент."
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Anlam",
+        "он",
+        "она",
+        "оно",
+        "мн. ч."
+      ],
+      "en": [
+        "Meaning",
+        "он",
+        "она",
+        "оно",
+        "plural"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "benim",
+          "en": "my"
+        },
+        "мой",
+        "моя",
+        "моё",
+        "мои"
+      ],
+      [
+        {
+          "tr": "senin",
+          "en": "your"
+        },
+        "твой",
+        "твоя",
+        "твоё",
+        "твои"
+      ],
+      [
+        {
+          "tr": "bizim",
+          "en": "our"
+        },
+        "наш",
+        "наша",
+        "наше",
+        "наши"
+      ],
+      [
+        {
+          "tr": "sizin",
+          "en": "your (pl.)"
+        },
+        "ваш",
+        "ваша",
+        "ваше",
+        "ваши"
+      ],
+      [
+        {
+          "tr": "onun / onların",
+          "en": "his / her / their"
+        },
+        "его / её / их",
+        "его / её / их",
+        "его / её / их",
+        "его / её / их"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Я студент, а она врач.",
+      "tr": "Ben öğrenciyim, o ise doktor.",
+      "en": "I am a student, and she is a doctor."
+    },
+    {
+      "text": "Это мой брат и моя сестра.",
+      "tr": "Bu benim erkek kardeşim ve kız kardeşim.",
+      "en": "This is my brother and my sister."
+    },
+    {
+      "text": "Где твои книги?",
+      "tr": "Senin kitapların nerede?",
+      "en": "Where are your books?"
+    },
+    {
+      "text": "Это наш дом.",
+      "tr": "Bu bizim evimiz.",
+      "en": "This is our house."
+    },
+    {
+      "text": "Её мама — учитель.",
+      "tr": "Onun annesi öğretmen.",
+      "en": "Her mother is a teacher."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İsmin cinsiyetini bulun: сестра → dişil.",
+      "Uygun iyelik: моя.",
+      "Birleştirin: моя сестра."
+    ],
+    "en": [
+      "Find the noun’s gender: сестра → feminine.",
+      "Matching possessive: моя.",
+      "Put together: моя сестра."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "мой сестра",
+      "right": "моя сестра",
+      "tr": "сестра dişildir → моя.",
+      "en": "сестра is feminine → моя."
+    },
+    {
+      "wrong": "Я есть студент.",
+      "right": "Я студент.",
+      "tr": "Şimdiki zamanda “olmak” kullanılmaz.",
+      "en": "No “to be” in the present."
+    },
+    {
+      "wrong": "Это еги дом.",
+      "right": "Это его дом.",
+      "tr": "his = его, değişmez.",
+      "en": "his = его, it never changes."
+    }
+  ],
+  "summary": {
+    "tr": "я, ты, он / она / оно, мы, вы, они. мой / моя / моё / мои isme uyar; его, её, их değişmez. Şimdiki zamanda “olmak” yok.",
+    "en": "я, ты, он / она / оно, мы, вы, они. мой / моя / моё / мои agree with the noun; его, её, их don’t change. No “to be” in the present."
+  },
+  "requires": [
+    "ru.a1.plural"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Это ___ сестра.",
+      "options": [
+        "моя",
+        "мой",
+        "моё"
+      ],
+      "answers": [
+        "моя"
+      ],
+      "hint": {
+        "tr": "сестра dişil.",
+        "en": "сестра is feminine."
+      },
+      "why": {
+        "tr": "Dişil → моя.",
+        "en": "Feminine → моя."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Где ___ книги?",
+      "options": [
+        "твои",
+        "твой",
+        "твоя"
+      ],
+      "answers": [
+        "твои"
+      ],
+      "hint": {
+        "tr": "книги çoğul.",
+        "en": "книги is plural."
+      },
+      "why": {
+        "tr": "Çoğul → твои.",
+        "en": "Plural → твои."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Это ___ дом.",
+      "cue": {
+        "tr": "bizim",
+        "en": "our"
+      },
+      "answers": [
+        "наш"
+      ],
+      "hint": {
+        "tr": "дом eril.",
+        "en": "дом is masculine."
+      },
+      "why": {
+        "tr": "наш дом.",
+        "en": "наш дом."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Её мама — учитель."
+      ],
+      "hint": {
+        "tr": "İyelik, isim, meslek.",
+        "en": "Possessive, noun, profession."
+      },
+      "why": {
+        "tr": "Её + мама + — + учитель; iki isim arasında tire.",
+        "en": "Её + мама + — + учитель; a dash between two nouns."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Это мой сестра.",
+      "answers": [
+        "Это моя сестра."
+      ],
+      "hint": {
+        "tr": "сестра’nın cinsiyeti?",
+        "en": "What gender is сестра?"
+      },
+      "why": {
+        "tr": "моя сестра.",
+        "en": "моя сестра."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Ben öğrenciyim.",
+        "en": "I am a student."
+      },
+      "answers": [
+        "Я студент.",
+        "Я студентка."
+      ],
+      "hint": {
+        "tr": "Я + студент (kadın: студентка).",
+        "en": "Я + студент (woman: студентка)."
+      },
+      "why": {
+        "tr": "“olmak” fiili yok.",
+        "en": "No verb “to be”."
+      }
+    }
+  ]
+}

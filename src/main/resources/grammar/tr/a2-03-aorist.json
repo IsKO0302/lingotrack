@@ -1,0 +1,70 @@
+{
+  "id": "tr.a2.aorist",
+  "level": "A2",
+  "title": {"en": "Habits and general truths: the aorist -r", "ru": "Привычки и общие истины: широкое время -r"},
+  "goal": {"en": "Talk about habits, facts and polite requests: Her sabah kahve içerim. Yardım eder misin?", "ru": "Говорить о привычках, фактах и вежливых просьбах: Her sabah kahve içerim. Yardım eder misin?"},
+  "explanation": {
+    "en": [
+      "The aorist (geniş zaman, “wide tense”) is used for habits, general truths, promises and polite requests: Kediler süt sever. Yarın ararım. Kapıyı açar mısın?",
+      "Its suffix depends on the stem. After a vowel it is -r: okur, bekler. One-syllable stems ending in a consonant take -Ar (two-way): yapar, gider, içer. Stems of more than one syllable take -Ir (four-way): çalışır, öğrenir, konuşur.",
+      "Thirteen one-syllable verbs take -Ir instead: almak alır, bilmek bilir, bulmak bulur, durmak durur, gelmek gelir, görmek görür, kalmak kalır, olmak olur, ölmek ölür, sanmak sanır, vermek verir, varmak varır, vurmak vurur.",
+      "The negative is -mAz (yapmaz, gelmez), but -mAm for ben and -mAyIz for biz: yapmam, yapmayız. The other endings are regular: yapmazsın, yapmazsınız, yapmazlar."
+    ],
+    "ru": [
+      "Широкое время (geniş zaman) выражает привычки, общие истины, обещания и вежливые просьбы: Kediler süt sever. Yarın ararım. Kapıyı açar mısın?",
+      "Аффикс зависит от основы. После гласной — -r: okur, bekler. Односложные основы на согласную получают -Ar (два варианта): yapar, gider, içer. Многосложные основы получают -Ir (четыре варианта): çalışır, öğrenir, konuşur.",
+      "Тринадцать односложных глаголов вместо этого получают -Ir: almak alır, bilmek bilir, bulmak bulur, durmak durur, gelmek gelir, görmek görür, kalmak kalır, olmak olur, ölmek ölür, sanmak sanır, vermek verir, varmak varır, vurmak vurur.",
+      "Отрицание — -mAz (yapmaz, gelmez), но для ben -mAm и для biz -mAyIz: yapmam, yapmayız. Остальные окончания обычные: yapmazsın, yapmazsınız, yapmazlar."
+    ]
+  },
+  "pattern": {"en": "vowel stem + -r · one-syllable stem + -Ar (13 verbs: -Ir) · longer stem + -Ir · negative -mAz (ben -mAm, biz -mAyIz)", "ru": "основа на гласную + -r · односложная + -Ar (13 глаголов: -Ir) · многосложная + -Ir · отрицание -mAz (ben -mAm, biz -mAyIz)"},
+  "table": {
+    "columns": {"en": ["Person", "yapmak", "gelmek", "okumak", "negative of yapmak"], "ru": ["Лицо", "yapmak", "gelmek", "okumak", "отрицание yapmak"]},
+    "rows": [
+      ["ben", "yaparım", "gelirim", "okurum", "yapmam"],
+      ["sen", "yaparsın", "gelirsin", "okursun", "yapmazsın"],
+      ["o", "yapar", "gelir", "okur", "yapmaz"],
+      ["biz", "yaparız", "geliriz", "okuruz", "yapmayız"],
+      ["siz", "yaparsınız", "gelirsiniz", "okursunuz", "yapmazsınız"],
+      ["onlar", "yaparlar", "gelirler", "okurlar", "yapmazlar"]
+    ]
+  },
+  "examples": [
+    {"text": "Her sabah kahve içerim.", "en": "I drink coffee every morning.", "ru": "Каждое утро я пью кофе."},
+    {"text": "Kediler süt sever.", "en": "Cats like milk.", "ru": "Кошки любят молоко."},
+    {"text": "Babam sigara içmez.", "en": "My father does not smoke.", "ru": "Мой отец не курит."},
+    {"text": "Bana yardım eder misin?", "en": "Will you help me?", "ru": "Поможешь мне?"},
+    {"text": "Su yüz derecede kaynar.", "en": "Water boils at a hundred degrees.", "ru": "Вода кипит при ста градусах."}
+  ],
+  "steps": {
+    "en": ["Find the stem and count its syllables: iç- has one syllable and is not one of the 13 verbs.", "So the suffix is -Ar with front harmony: iç + er.", "Add the ending: ben → -im: içerim (I drink)."],
+    "ru": ["Найдите основу и посчитайте слоги: iç- — один слог, и этого глагола нет среди 13 исключений.", "Значит, аффикс -Ar с гармонией переднего ряда: iç + er.", "Добавьте окончание: ben → -im: içerim (я пью)."]
+  },
+  "mistakes": [
+    {"wrong": "O her gün gazete okuyar.", "right": "O her gün gazete okur.", "en": "After a vowel the aorist is only -r.", "ru": "После гласной широкое время — только -r."},
+    {"wrong": "Ben kahve içmezim.", "right": "Ben kahve içmem.", "en": "The negative for ben is -mAm, not -mAz + im.", "ru": "Отрицание для ben — -mAm, а не -mAz + im."},
+    {"wrong": "O yarın geler.", "right": "O yarın gelir.", "en": "gelmek is one of the 13 verbs with -Ir.", "ru": "gelmek — один из 13 глаголов с -Ir."}
+  ],
+  "summary": {"en": "Aorist: -r after vowels, -Ar after one-syllable stems (but 13 verbs take -Ir), -Ir after longer stems. Negative -mAz; ben -mAm, biz -mAyIz. Used for habits, facts and requests.", "ru": "Широкое время: -r после гласных, -Ar после односложных основ (13 глаголов — -Ir), -Ir после многосложных. Отрицание -mAz; ben -mAm, biz -mAyIz. Для привычек, фактов и просьб."},
+  "requires": ["tr.a2.past"],
+  "exercises": [
+    {"type": "choice", "text": "Ben her sabah kahve iç___.", "options": ["erim", "irim", "arım"], "answers": ["erim"],
+     "hint": {"en": "iç- has one syllable and is not among the 13 verbs.", "ru": "iç- односложный и не входит в 13 исключений."},
+     "why": {"en": "One-syllable stem → -Ar; i is front → -er: içerim.", "ru": "Односложная основа → -Ar; i переднего ряда → -er: içerim."}},
+    {"type": "choice", "text": "Kediler süt sev___.", "options": ["er", "ir", "ar"], "answers": ["er"],
+     "hint": {"en": "sev- has one syllable.", "ru": "sev- — один слог."},
+     "why": {"en": "sevmek is not one of the 13 verbs: sev + er = sever.", "ru": "sevmek не входит в 13 исключений: sev + er = sever."}},
+    {"type": "fill", "text": "Babam sigara iç___.", "cue": {"en": "(does not smoke, as a habit)", "ru": "(не курит, по привычке)"}, "answers": ["mez"],
+     "hint": {"en": "The negative aorist for o.", "ru": "Отрицание широкого времени для o."},
+     "why": {"en": "Third person negative: -mAz → içmez.", "ru": "Отрицание в третьем лице: -mAz → içmez."}},
+    {"type": "build", "answers": ["Bana yardım eder misin?"],
+     "hint": {"en": "A polite request: “to me”, “help”, “will you do?”.", "ru": "Вежливая просьба: «мне», «помощь», «сделаешь?»."},
+     "why": {"en": "Bana (to me) + yardım eder (helps) + misin (question + sen).", "ru": "Bana (мне) + yardım eder (помогает) + misin (вопрос + sen)."}},
+    {"type": "correct", "text": "O her gün gazete okuyar.", "answers": ["O her gün gazete okur.", "Her gün gazete okur."],
+     "hint": {"en": "oku- ends in a vowel.", "ru": "oku- оканчивается на гласную."},
+     "why": {"en": "After a vowel the aorist suffix is only -r: okur.", "ru": "После гласной аффикс широкого времени — только -r: okur."}},
+    {"type": "translate", "source": {"en": "I don’t drink coffee.", "ru": "Я не пью кофе."}, "answers": ["Ben kahve içmem.", "Kahve içmem."], "anyOrder": true,
+     "hint": {"en": "The negative aorist for ben ends in -mAm.", "ru": "Отрицание широкого времени для ben оканчивается на -mAm."},
+     "why": {"en": "iç + mem = içmem: a habit, not just today.", "ru": "iç + mem = içmem: привычка, а не только сегодня."}}
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "tr.a2.comparison",
+  "level": "A2",
+  "title": {"en": "Comparing: daha, en and -dan", "ru": "Сравнение: daha, en и -dan"},
+  "goal": {"en": "Compare people and things: Çay kahveden ucuz. İstanbul en büyük şehir.", "ru": "Сравнивать людей и предметы: Çay kahveden ucuz. İstanbul en büyük şehir."},
+  "explanation": {
+    "en": [
+      "Turkish adjectives do not change for comparison. “More” is daha before the adjective, “the most” is en: büyük, daha büyük, en büyük.",
+      "The thing compared with takes the ablative -DAn: Ankara İzmir’den daha büyük (Ankara is bigger than Izmir). With -DAn the word daha may be left out: Çay kahveden ucuz.",
+      "Equality is expressed with kadar (as … as): Ali, Mehmet kadar uzun. Personal pronouns take the genitive before kadar: benim kadar, senin kadar.",
+      "The superlative often stands with a possessive group: Türkiye’nin en büyük şehri (the biggest city of Turkey), sınıfın en iyi öğrencisi."
+    ],
+    "ru": [
+      "Прилагательные в турецком при сравнении не меняются. «Более» — daha перед прилагательным, «самый» — en: büyük, daha büyük, en büyük.",
+      "То, с чем сравнивают, стоит в исходном падеже -DAn: Ankara İzmir’den daha büyük (Анкара больше Измира). С -DAn слово daha можно опустить: Çay kahveden ucuz.",
+      "Равенство выражается с kadar (такой же … как): Ali, Mehmet kadar uzun. Личные местоимения перед kadar стоят в родительном падеже: benim kadar, senin kadar.",
+      "Превосходная степень часто стоит в притяжательной группе: Türkiye’nin en büyük şehri (самый большой город Турции), sınıfın en iyi öğrencisi."
+    ]
+  },
+  "pattern": {"en": "A + B-DAn + (daha) + adjective · en + adjective · A + B kadar + adjective", "ru": "A + B-DAn + (daha) + прилагательное · en + прилагательное · A + B kadar + прилагательное"},
+  "examples": [
+    {"text": "Çay kahveden daha ucuz.", "en": "Tea is cheaper than coffee.", "ru": "Чай дешевле кофе."},
+    {"text": "Bugün dünden daha sıcak.", "en": "Today is warmer than yesterday.", "ru": "Сегодня теплее, чем вчера."},
+    {"text": "İstanbul Türkiye’nin en büyük şehri.", "en": "Istanbul is the biggest city of Turkey.", "ru": "Стамбул — самый большой город Турции."},
+    {"text": "Kardeşim benden uzun.", "en": "My brother / sister is taller than me.", "ru": "Мой брат / сестра выше меня."},
+    {"text": "Ali, Mehmet kadar hızlı koşuyor.", "en": "Ali runs as fast as Mehmet.", "ru": "Али бегает так же быстро, как Мехмет."}
+  ],
+  "steps": {
+    "en": ["Name the first thing: Bu çanta (this bag).", "Put what it is compared with in the ablative: o çanta → o çantadan.", "Add daha and the adjective: Bu çanta o çantadan daha pahalı."],
+    "ru": ["Назовите первый предмет: Bu çanta (эта сумка).", "То, с чем сравнивают, поставьте в исходный падеж: o çanta → o çantadan.", "Добавьте daha и прилагательное: Bu çanta o çantadan daha pahalı."]
+  },
+  "mistakes": [
+    {"wrong": "Bu ev o evden en büyük.", "right": "Bu ev o evden daha büyük.", "en": "Comparing two things needs daha; en means “the most” of all.", "ru": "При сравнении двух предметов нужно daha; en — «самый» из всех."},
+    {"wrong": "Çay kahve daha ucuz.", "right": "Çay kahveden daha ucuz.", "en": "The thing compared with takes -DAn.", "ru": "То, с чем сравнивают, получает -DAn."},
+    {"wrong": "O ben kadar uzun.", "right": "O benim kadar uzun.", "en": "Pronouns before kadar are in the genitive: benim kadar.", "ru": "Местоимения перед kadar стоят в родительном падеже: benim kadar."}
+  ],
+  "summary": {"en": "more = daha, the most = en, than = -dan / -den, as … as = kadar (benim kadar). The adjective itself does not change.", "ru": "более = daha, самый = en, чем = -dan / -den, такой же как = kadar (benim kadar). Само прилагательное не меняется."},
+  "requires": ["tr.a1.direction"],
+  "exercises": [
+    {"type": "choice", "text": "Bu çanta o çanta___ daha pahalı.", "options": ["dan", "da", "ya"], "answers": ["dan"],
+     "hint": {"en": "“Than” is the ablative.", "ru": "«Чем» — исходный падеж."},
+     "why": {"en": "çanta + dan = çantadan (than that bag).", "ru": "çanta + dan = çantadan (чем та сумка)."}},
+    {"type": "choice", "text": "İstanbul Türkiye’nin ___ büyük şehri.", "options": ["en", "daha", "çok"], "answers": ["en"],
+     "hint": {"en": "It is the biggest of all cities.", "ru": "Это самый большой из всех городов."},
+     "why": {"en": "“The biggest” = en büyük; daha would need a second thing with -DAn.", "ru": "«Самый большой» = en büyük; для daha нужен второй предмет с -DAn."}},
+    {"type": "fill", "text": "Kardeşim ben___ daha uzun.", "cue": {"en": "(taller than me)", "ru": "(выше меня)"}, "answers": ["den"],
+     "hint": {"en": "ben + the ablative.", "ru": "ben + исходный падеж."},
+     "why": {"en": "ben + den = benden (than me).", "ru": "ben + den = benden (чем я)."}},
+    {"type": "build", "answers": ["Bugün dünden daha sıcak."],
+     "hint": {"en": "Today, than yesterday, more, warm.", "ru": "Сегодня, чем вчера, более, тёплый."},
+     "why": {"en": "Bugün + dünden (than yesterday) + daha sıcak (warmer).", "ru": "Bugün + dünden (чем вчера) + daha sıcak (теплее)."}},
+    {"type": "correct", "text": "Bu ev o evden en büyük.", "answers": ["Bu ev o evden daha büyük.", "Bu ev o evden büyük."],
+     "hint": {"en": "Two houses are compared.", "ru": "Сравниваются два дома."},
+     "why": {"en": "With -DAn the comparative is daha (or nothing), not en.", "ru": "С -DAn нужна сравнительная степень daha (или ничего), а не en."}},
+    {"type": "translate", "source": {"en": "Tea is cheaper than coffee.", "ru": "Чай дешевле кофе."}, "answers": ["Çay kahveden daha ucuz.", "Çay kahveden ucuz."],
+     "hint": {"en": "ucuz = cheap; kahve + ablative.", "ru": "ucuz = дешёвый; kahve + исходный падеж."},
+     "why": {"en": "kahve + den = kahveden; daha may stay or go.", "ru": "kahve + den = kahveden; daha можно оставить или убрать."}}
+  ]
+}

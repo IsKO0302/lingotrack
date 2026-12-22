@@ -1,0 +1,261 @@
+{
+  "id": "en.a2.future",
+  "level": "A2",
+  "title": {
+    "tr": "Gelecek: will ve going to",
+    "ru": "Будущее: will и going to"
+  },
+  "goal": {
+    "tr": "Gelecekten söz edin: I’m going to visit my aunt. I think it will rain.",
+    "ru": "Говорить о будущем: I’m going to visit my aunt. I think it will rain."
+  },
+  "explanation": {
+    "tr": [
+      "going to önceden verilmiş kararlar ve planlar için kullanılır: I’m going to study medicine (karar verdim). Şimdiki kanıta dayanan tahminler için de: Look at the clouds! It’s going to rain.",
+      "will konuşma anında verilen kararlar, sözler, teklifler ve düşünceye dayalı tahminler içindir: It’s cold. I’ll close the window. I’ll help you. I think she will win.",
+      "will bütün şahıslarda aynıdır, ardından yalın fiil gelir. Olumsuz: won’t (will not). going to’da be fiili özneye göre değişir: I am / she is / they are going to …"
+    ],
+    "ru": [
+      "going to используется для заранее принятых решений и планов: I’m going to study medicine (я уже решил). Также для прогноза по очевидным признакам: Look at the clouds! It’s going to rain.",
+      "will — для решений в момент речи, обещаний, предложений и прогнозов-мнений: It’s cold. I’ll close the window. I’ll help you. I think she will win.",
+      "will одинаков для всех лиц, после него глагол в начальной форме. Отрицание: won’t (will not). В going to глагол be меняется по лицу: I am / she is / they are going to …"
+    ]
+  },
+  "pattern": {
+    "tr": "plan: am / is / are going to + fiil · anlık karar / söz / tahmin: will + fiil",
+    "ru": "план: am / is / are going to + глагол · решение сейчас / обещание / мнение: will + глагол"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Durum",
+        "Biçim",
+        "Örnek"
+      ],
+      "ru": [
+        "Ситуация",
+        "Форма",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "plan, karar",
+          "ru": "план, решение"
+        },
+        "going to",
+        "I’m going to buy a car."
+      ],
+      [
+        {
+          "tr": "kanıta dayalı tahmin",
+          "ru": "прогноз по признакам"
+        },
+        "going to",
+        "It’s going to rain."
+      ],
+      [
+        {
+          "tr": "anlık karar",
+          "ru": "решение сейчас"
+        },
+        "will",
+        "I’ll answer the phone."
+      ],
+      [
+        {
+          "tr": "söz, teklif",
+          "ru": "обещание, предложение"
+        },
+        "will",
+        "I’ll help you."
+      ],
+      [
+        {
+          "tr": "düşünce",
+          "ru": "мнение"
+        },
+        "will",
+        "I think he will come."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I’m going to visit my aunt next week.",
+      "tr": "Gelecek hafta teyzemi ziyaret edeceğim.",
+      "ru": "На следующей неделе я собираюсь навестить тётю."
+    },
+    {
+      "text": "Look at those clouds! It’s going to rain.",
+      "tr": "Şu bulutlara bak! Yağmur yağacak.",
+      "ru": "Посмотри на эти тучи! Сейчас пойдёт дождь."
+    },
+    {
+      "text": "The phone is ringing. I’ll answer it.",
+      "tr": "Telefon çalıyor. Ben açarım.",
+      "ru": "Звонит телефон. Я отвечу."
+    },
+    {
+      "text": "I think you will pass the exam.",
+      "tr": "Bence sınavı geçeceksin.",
+      "ru": "Думаю, ты сдашь экзамен."
+    },
+    {
+      "text": "Don’t worry, I won’t tell anyone.",
+      "tr": "Merak etme, kimseye söylemeyeceğim.",
+      "ru": "Не волнуйся, я никому не скажу."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Karar ne zaman verildi? Şimdi → will.",
+      "will + yalın fiil: I’ll open.",
+      "Cümle: It’s hot. I’ll open the window."
+    ],
+    "ru": [
+      "Когда принято решение? Сейчас → will.",
+      "will + глагол: I’ll open.",
+      "Предложение: It’s hot. I’ll open the window."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I will to call you.",
+      "right": "I will call you.",
+      "tr": "will’den sonra to gelmez.",
+      "ru": "После will не ставится to."
+    },
+    {
+      "wrong": "She going to study.",
+      "right": "She is going to study.",
+      "tr": "going to’dan önce be gerekir.",
+      "ru": "Перед going to нужен be."
+    },
+    {
+      "wrong": "Look at the sky! It will rain.",
+      "right": "Look at the sky! It’s going to rain.",
+      "tr": "Görünen kanıt varsa going to tercih edilir.",
+      "ru": "При очевидных признаках используется going to."
+    }
+  ],
+  "summary": {
+    "tr": "Plan ve görülen kanıt: be going to. Anlık karar, söz, teklif, düşünce: will. will + yalın fiil, olumsuz won’t.",
+    "ru": "План и очевидные признаки: be going to. Решение сейчас, обещание, предложение, мнение: will. will + глагол, отрицание won’t."
+  },
+  "requires": [
+    "en.a1.present-continuous"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "The phone is ringing. I ___ it.",
+      "options": [
+        "’ll answer",
+        "’ll to answer",
+        "answers"
+      ],
+      "answers": [
+        "’ll answer"
+      ],
+      "hint": {
+        "tr": "Karar şimdi veriliyor.",
+        "ru": "Решение принимается сейчас."
+      },
+      "why": {
+        "tr": "Anlık karar → will.",
+        "ru": "Решение в момент речи → will."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Look at those clouds! It ___ rain.",
+      "options": [
+        "is going to",
+        "will to",
+        "goes"
+      ],
+      "answers": [
+        "is going to"
+      ],
+      "hint": {
+        "tr": "Kanıt görülüyor.",
+        "ru": "Признаки видны."
+      },
+      "why": {
+        "tr": "Kanıta dayalı tahmin → going to.",
+        "ru": "Прогноз по признакам → going to."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Don’t worry, I ___ tell anyone.",
+      "cue": {
+        "tr": "söz, olumsuz",
+        "ru": "обещание, отрицание"
+      },
+      "answers": [
+        "won't",
+        "will not"
+      ],
+      "hint": {
+        "tr": "will’in olumsuzu.",
+        "ru": "Отрицание will."
+      },
+      "why": {
+        "tr": "won’t = will not.",
+        "ru": "won’t = will not."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "I am going to visit my aunt next week."
+      ],
+      "hint": {
+        "tr": "Özne, be going to, fiil, nesne, zaman.",
+        "ru": "Подлежащее, be going to, глагол, объект, время."
+      },
+      "why": {
+        "tr": "I am going to + visit + my aunt + next week.",
+        "ru": "I am going to + visit + my aunt + next week."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I will to call you tomorrow.",
+      "answers": [
+        "I will call you tomorrow.",
+        "I'll call you tomorrow."
+      ],
+      "hint": {
+        "tr": "will’den sonra ne gelir?",
+        "ru": "Что идёт после will?"
+      },
+      "why": {
+        "tr": "will + yalın fiil, to yok.",
+        "ru": "will + глагол без to."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bence sınavı geçeceksin.",
+        "ru": "Думаю, ты сдашь экзамен."
+      },
+      "answers": [
+        "I think you will pass the exam.",
+        "I think you'll pass the exam."
+      ],
+      "hint": {
+        "tr": "Düşünce → will.",
+        "ru": "Мнение → will."
+      },
+      "why": {
+        "tr": "I think + you will pass.",
+        "ru": "I think + you will pass."
+      }
+    }
+  ]
+}

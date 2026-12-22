@@ -1,0 +1,248 @@
+{
+  "id": "en.b2.third-conditional",
+  "level": "B2",
+  "title": {
+    "tr": "Geçmişe dair koşul: Third Conditional",
+    "ru": "Условие в прошлом: Third Conditional"
+  },
+  "goal": {
+    "tr": "Geçmişte olmayan durumları ve sonuçlarını anlatın: If I had left earlier, I wouldn’t have missed the train.",
+    "ru": "Говорить о несбывшемся прошлом и его последствиях: If I had left earlier, I wouldn’t have missed the train."
+  },
+  "explanation": {
+    "tr": [
+      "Third Conditional geçmişte gerçekleşmemiş bir koşul ve onun hayalî sonucu içindir: if + Past Perfect (had + 3. hâl), would have + 3. hâl: If I had studied, I would have passed (çalışmadım ve geçemedim).",
+      "Olumsuz: hadn’t + 3. hâl, wouldn’t have + 3. hâl: If it hadn’t rained, we would have gone out. would yerine could have veya might have da kullanılabilir: If you had asked me, I could have helped.",
+      "Kısa biçimlere dikkat: ’d iki anlama gelir: If I’d known (= had known), I’d have told you (= would have told). if’li tarafta would kullanılmaz."
+    ],
+    "ru": [
+      "Third Conditional описывает несбывшееся условие в прошлом и его воображаемый результат: if + Past Perfect (had + 3-я форма), would have + 3-я форма: If I had studied, I would have passed (не занимался — и не сдал).",
+      "Отрицание: hadn’t + 3-я форма, wouldn’t have + 3-я форма: If it hadn’t rained, we would have gone out. Вместо would возможны could have и might have: If you had asked me, I could have helped.",
+      "Будьте внимательны к ’d: оно может означать had и would: If I’d known (= had known), I’d have told you (= would have told). В части с if would не ставится."
+    ]
+  },
+  "pattern": {
+    "tr": "if + had + 3. hâl, would / could / might have + 3. hâl",
+    "ru": "if + had + 3-я форма, would / could / might have + 3-я форма"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Koşul",
+        "Sonuç",
+        "Gerçekte"
+      ],
+      "ru": [
+        "Условие",
+        "Результат",
+        "На самом деле"
+      ]
+    },
+    "rows": [
+      [
+        "If I had studied,",
+        "I would have passed.",
+        {
+          "tr": "çalışmadım, geçemedim",
+          "ru": "не занимался, не сдал"
+        }
+      ],
+      [
+        "If it hadn’t rained,",
+        "we would have gone out.",
+        {
+          "tr": "yağdı, çıkmadık",
+          "ru": "шёл дождь, не вышли"
+        }
+      ],
+      [
+        "If you had asked,",
+        "I could have helped.",
+        {
+          "tr": "sormadın",
+          "ru": "ты не спросил"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "If I had left earlier, I wouldn’t have missed the train.",
+      "tr": "Daha erken çıksaydım treni kaçırmazdım.",
+      "ru": "Если бы я вышел раньше, я бы не опоздал на поезд."
+    },
+    {
+      "text": "If she had known the truth, she would have told us.",
+      "tr": "Gerçeği bilseydi bize söylerdi.",
+      "ru": "Если бы она знала правду, она бы нам сказала."
+    },
+    {
+      "text": "We would have gone to the beach if it hadn’t rained.",
+      "tr": "Yağmur yağmasaydı plaja giderdik.",
+      "ru": "Мы бы пошли на пляж, если бы не дождь."
+    },
+    {
+      "text": "If you had asked me, I could have helped you.",
+      "tr": "Bana sorsaydın sana yardım edebilirdim.",
+      "ru": "Если бы ты меня спросил, я бы мог тебе помочь."
+    },
+    {
+      "text": "What would you have done if you had lost your passport?",
+      "tr": "Pasaportunu kaybetseydin ne yapardın?",
+      "ru": "Что бы ты сделал, если бы потерял паспорт?"
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Gerçeği bulun: I didn’t study.",
+      "Ters çevirip Past Perfect yapın: If I had studied,",
+      "Sonuç: I would have passed."
+    ],
+    "ru": [
+      "Найдите реальный факт: I didn’t study.",
+      "Переверните его в Past Perfect: If I had studied,",
+      "Результат: I would have passed."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "If I would have known, I would have come.",
+      "right": "If I had known, I would have come.",
+      "tr": "if’li tarafta had + 3. hâl.",
+      "ru": "В части с if — had + 3-я форма."
+    },
+    {
+      "wrong": "If I had studied, I would passed.",
+      "right": "If I had studied, I would have passed.",
+      "tr": "would have + 3. hâl.",
+      "ru": "would have + 3-я форма."
+    },
+    {
+      "wrong": "If it didn’t rain yesterday, we would have gone out.",
+      "right": "If it hadn’t rained yesterday, we would have gone out.",
+      "tr": "Geçmiş koşul → Past Perfect.",
+      "ru": "Условие в прошлом → Past Perfect."
+    }
+  ],
+  "summary": {
+    "tr": "Geçmişte olmayan: if + had + 3. hâl, would / could have + 3. hâl. ’d = had veya would.",
+    "ru": "Несбывшееся прошлое: if + had + 3-я форма, would / could have + 3-я форма. ’d = had или would."
+  },
+  "requires": [
+    "en.b1.second-conditional"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "If I ___ earlier, I wouldn’t have missed the train.",
+      "options": [
+        "had left",
+        "left",
+        "would have left"
+      ],
+      "answers": [
+        "had left"
+      ],
+      "hint": {
+        "tr": "Geçmişte olmayan koşul.",
+        "ru": "Несбывшееся условие в прошлом."
+      },
+      "why": {
+        "tr": "if + Past Perfect: had left.",
+        "ru": "if + Past Perfect: had left."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "If she had known, she ___ us.",
+      "options": [
+        "would have told",
+        "would tell",
+        "had told"
+      ],
+      "answers": [
+        "would have told"
+      ],
+      "hint": {
+        "tr": "Geçmişe dair hayalî sonuç.",
+        "ru": "Воображаемый результат в прошлом."
+      },
+      "why": {
+        "tr": "would have + 3. hâl.",
+        "ru": "would have + 3-я форма."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "We would have gone out if it ___ rained.",
+      "cue": {
+        "tr": "olumsuz koşul",
+        "ru": "отрицательное условие"
+      },
+      "answers": [
+        "hadn't",
+        "had not"
+      ],
+      "hint": {
+        "tr": "had + not.",
+        "ru": "had + not."
+      },
+      "why": {
+        "tr": "hadn’t rained.",
+        "ru": "hadn’t rained."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "If you had asked me, I could have helped you."
+      ],
+      "hint": {
+        "tr": "Koşul, virgül, could have + 3. hâl.",
+        "ru": "Условие, запятая, could have + 3-я форма."
+      },
+      "why": {
+        "tr": "If you had asked me + I could have helped you.",
+        "ru": "If you had asked me + I could have helped you."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "If I would have known, I would have come.",
+      "answers": [
+        "If I had known, I would have come.",
+        "If I'd known, I would have come.",
+        "If I had known, I'd have come."
+      ],
+      "hint": {
+        "tr": "if’li tarafta would olur mu?",
+        "ru": "Ставится ли would в части с if?"
+      },
+      "why": {
+        "tr": "if + had known.",
+        "ru": "if + had known."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Gerçeği bilseydi bize söylerdi.",
+        "ru": "Если бы она знала правду, она бы нам сказала."
+      },
+      "answers": [
+        "If she had known the truth, she would have told us.",
+        "She would have told us if she had known the truth.",
+        "If he had known the truth, he would have told us.",
+        "He would have told us if he had known the truth."
+      ],
+      "hint": {
+        "tr": "had known + would have told.",
+        "ru": "had known + would have told."
+      },
+      "why": {
+        "tr": "Geçmişe dair hayalî durum.",
+        "ru": "Нереальное прошлое."
+      }
+    }
+  ]
+}

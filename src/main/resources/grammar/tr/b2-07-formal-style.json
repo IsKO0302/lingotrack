@@ -1,0 +1,66 @@
+{
+  "id": "tr.b2.formal-style",
+  "level": "B2",
+  "title": {"en": "Formal style: -mektedir, -dır", "ru": "Официальный стиль: -mektedir, -dır"},
+  "goal": {"en": "Read and write news and official texts: Proje devam etmektedir. Toplantı saat onda başlayacaktır.", "ru": "Читать и писать новости и официальные тексты: Proje devam etmektedir. Toplantı saat onda başlayacaktır."},
+  "explanation": {
+    "en": [
+      "News, reports and official letters use -mAktA + -DIr instead of -(I)yor: Fiyatlar artmaktadır (Prices are rising). Çalışmalar sürmektedir (The work is continuing). The negative is -mAmAktAdIr: kabul edilmemektedir.",
+      "-DIr (four-way harmony, t after voiceless consonants) added to a statement makes it a definite, general or official claim: Türkiye’nin başkenti Ankara’dır. Toplantı saat onda başlayacaktır. Bu kural herkes için geçerlidir.",
+      "In speech -DIr after a verb can also mean “probably”: Şimdi evdedir (He is probably at home now). Yorulmuşsundur (You must be tired). The context tells which meaning is meant: formal texts → certainty; conversation → assumption."
+    ],
+    "ru": [
+      "В новостях, отчётах и официальных письмах вместо -(I)yor используется -mAktA + -DIr: Fiyatlar artmaktadır (Цены растут). Çalışmalar sürmektedir (Работы продолжаются). Отрицание — -mAmAktAdIr: kabul edilmemektedir.",
+      "-DIr (четыре варианта, t после глухих) делает утверждение категоричным, общим или официальным: Türkiye’nin başkenti Ankara’dır. Toplantı saat onda başlayacaktır. Bu kural herkes için geçerlidir.",
+      "В разговорной речи -DIr после глагола может значить «наверное»: Şimdi evdedir (Сейчас он, наверное, дома). Yorulmuşsundur (Ты, наверное, устал). Значение подсказывает контекст: официальный текст → уверенность; разговор → предположение."
+    ]
+  },
+  "pattern": {"en": "stem + -mAktA + -DIr (formal present) · statement + -DIr (definite / general) · in speech: -DIr = probably", "ru": "основа + -mAktA + -DIr (официальное настоящее) · утверждение + -DIr (категорично / общее) · в разговоре: -DIr = наверное"},
+  "table": {
+    "columns": {"en": ["Everyday", "Formal"], "ru": ["Обиходный стиль", "Официальный стиль"]},
+    "rows": [
+      ["Fiyatlar artıyor.", "Fiyatlar artmaktadır."],
+      ["Çalışmalar sürüyor.", "Çalışmalar sürmektedir."],
+      ["Toplantı onda başlayacak.", "Toplantı saat onda başlayacaktır."],
+      ["Sigara içmek yasak.", "Sigara içmek yasaktır."]
+    ]
+  },
+  "examples": [
+    {"text": "Şehirde nüfus hızla artmaktadır.", "en": "The population of the city is growing fast.", "ru": "Население города быстро растёт."},
+    {"text": "Toplantı saat onda başlayacaktır.", "en": "The meeting will start at ten o’clock.", "ru": "Совещание начнётся в десять часов."},
+    {"text": "Bu kural herkes için geçerlidir.", "en": "This rule applies to everyone.", "ru": "Это правило действует для всех."},
+    {"text": "Başvurular e-posta ile kabul edilmemektedir.", "en": "Applications are not accepted by e-mail.", "ru": "Заявки по электронной почте не принимаются."},
+    {"text": "Ali şimdi evdedir.", "en": "Ali is probably at home now.", "ru": "Али сейчас, наверное, дома."}
+  ],
+  "steps": {
+    "en": ["Take an everyday sentence: Fiyatlar düşüyor.", "Replace -(I)yor with -mAktA: düş + mekte.", "Add -DIr: düşmektedir → Fiyatlar düşmektedir."],
+    "ru": ["Возьмите обиходное предложение: Fiyatlar düşüyor.", "Замените -(I)yor на -mAktA: düş + mekte.", "Добавьте -DIr: düşmektedir → Fiyatlar düşmektedir."]
+  },
+  "mistakes": [
+    {"wrong": "Fiyatlar artmaktatır.", "right": "Fiyatlar artmaktadır.", "en": "After the vowel a the suffix is -dır, not -tır.", "ru": "После гласной a аффикс — -dır, а не -tır."},
+    {"wrong": "Çalışmalar sürmaktadır.", "right": "Çalışmalar sürmektedir.", "en": "sür has the front vowel ü: -mekte.", "ru": "В sür гласная переднего ряда ü: -mekte."},
+    {"wrong": "Ankara Türkiye’nin başkentidir değil.", "right": "Ankara Türkiye’nin başkenti değildir.", "en": "The negative is değil + -dir: değildir.", "ru": "Отрицание — değil + -dir: değildir."}
+  ],
+  "summary": {"en": "Formal present: -maktadır / -mektedir. -DIr after a statement = definite / official; in speech it can mean “probably”. Negative: -mamaktadır, değildir.", "ru": "Официальное настоящее: -maktadır / -mektedir. -DIr после утверждения = категорично / официально; в разговоре может значить «наверное». Отрицание: -mamaktadır, değildir."},
+  "requires": ["tr.b1.passive"],
+  "exercises": [
+    {"type": "choice", "text": "Şehirde nüfus hızla art___.", "options": ["maktadır", "mektedir", "maktatır"], "answers": ["maktadır"],
+     "hint": {"en": "art- has a back vowel.", "ru": "В art- гласная заднего ряда."},
+     "why": {"en": "art + makta + dır = artmaktadır.", "ru": "art + makta + dır = artmaktadır."}},
+    {"type": "choice", "text": "Bu kural herkes için geçerli___.", "options": ["dir", "dır", "tir"], "answers": ["dir"],
+     "hint": {"en": "The last vowel is i; l is voiced.", "ru": "Последняя гласная i; l — звонкая."},
+     "why": {"en": "Four-way harmony after i → -dir.", "ru": "Четырёхвариантная гармония после i → -dir."}},
+    {"type": "fill", "text": "Çalışmalar sür___.", "cue": {"en": "(are continuing, formal)", "ru": "(продолжаются, официально)"}, "answers": ["mektedir"],
+     "hint": {"en": "sür- has the front vowel ü.", "ru": "В sür- гласная переднего ряда ü."},
+     "why": {"en": "sür + mekte + dir.", "ru": "sür + mekte + dir."}},
+    {"type": "build", "answers": ["Toplantı saat onda başlayacaktır."],
+     "hint": {"en": "Subject, time, formal future.", "ru": "Подлежащее, время, официальное будущее."},
+     "why": {"en": "Toplantı + saat onda + başlayacak + tır.", "ru": "Toplantı + saat onda + başlayacak + tır."}},
+    {"type": "correct", "text": "Fiyatlar artmaktatır.", "answers": ["Fiyatlar artmaktadır."],
+     "hint": {"en": "Which consonant follows a vowel?", "ru": "Какая согласная после гласной?"},
+     "why": {"en": "After a vowel -DIr starts with d.", "ru": "После гласной -DIr начинается с d."}},
+    {"type": "translate", "source": {"en": "Applications are not accepted by e-mail. (formal)", "ru": "Заявки по электронной почте не принимаются. (официально)"}, "answers": ["Başvurular e-posta ile kabul edilmemektedir.", "Başvurular e-postayla kabul edilmemektedir."],
+     "hint": {"en": "başvuru = application; kabul edilmek = to be accepted.", "ru": "başvuru = заявка; kabul edilmek = быть принятым."},
+     "why": {"en": "kabul edil + me + mekte + dir.", "ru": "kabul edil + me + mekte + dir."}}
+  ]
+}

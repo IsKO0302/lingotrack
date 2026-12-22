@@ -1,0 +1,267 @@
+{
+  "id": "ru.b1.kotoryj",
+  "level": "B1",
+  "title": {
+    "tr": "İlgi cümlecikleri: который",
+    "en": "Relative clauses: который"
+  },
+  "goal": {
+    "tr": "İsimleri cümlecikle tanımlayın: Это девушка, которая живёт рядом. Книга, которую я читаю, интересная.",
+    "en": "Describe nouns with clauses: Это девушка, которая живёт рядом. Книга, которую я читаю, интересная."
+  },
+  "explanation": {
+    "tr": [
+      "который / которая / которое / которые ismin arkasından gelir ve virgülle ayrılır. Türkçedeki -an / -dığı ortaçlarına karşılık gelir: девушка, которая живёт рядом (yakında oturan kız).",
+      "Cinsiyet ve sayıyı tanımlanan isimden alır: книга → которая, дом → который, окно → которое, люди → которые. Hâlini ise kendi cümleciğindeki görevinden alır: Книга, которую я читаю (читать + belirtme hâli). Человек, которому я звонил (звонить + yönelme). Город, в котором я живу (в + bulunma).",
+      "Edat который’den önce gelir: город, в котором…; друг, с которым… Konuşma dilinde yer için где da kullanılır: город, где я живу."
+    ],
+    "en": [
+      "который / которая / которое / которые comes after the noun and is separated by commas, like English “who / which”: девушка, которая живёт рядом (the girl who lives nearby).",
+      "Its gender and number come from the noun it describes: книга → которая, дом → который, окно → которое, люди → которые. Its case comes from its role inside its own clause: Книга, которую я читаю (читать + accusative). Человек, которому я звонил (звонить + dative). Город, в котором я живу (в + prepositional).",
+      "A preposition goes before который: город, в котором…; друг, с которым… In speech где is also used for places: город, где я живу."
+    ]
+  },
+  "pattern": {
+    "tr": "isim, который (cinsiyet / sayı isimden, hâl cümlecikten) + cümlecik",
+    "en": "noun, который (gender / number from the noun, case from its clause) + clause"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Hâl",
+        "он",
+        "она",
+        "мн. ч."
+      ],
+      "en": [
+        "Case",
+        "он",
+        "она",
+        "plural"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "yalın",
+          "en": "nominative"
+        },
+        "который",
+        "которая",
+        "которые"
+      ],
+      [
+        {
+          "tr": "belirtme",
+          "en": "accusative"
+        },
+        "который (cansız / inanimate)",
+        "которую",
+        "которые"
+      ],
+      [
+        {
+          "tr": "yönelme",
+          "en": "dative"
+        },
+        "которому",
+        "которой",
+        "которым"
+      ],
+      [
+        {
+          "tr": "araç",
+          "en": "instrumental"
+        },
+        "которым",
+        "которой",
+        "которыми"
+      ],
+      [
+        {
+          "tr": "bulunma",
+          "en": "prepositional"
+        },
+        "о котором",
+        "о которой",
+        "о которых"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Это девушка, которая живёт рядом.",
+      "tr": "Bu yakında oturan kız.",
+      "en": "This is the girl who lives nearby."
+    },
+    {
+      "text": "Книга, которую я читаю, очень интересная.",
+      "tr": "Okuduğum kitap çok ilginç.",
+      "en": "The book I am reading is very interesting."
+    },
+    {
+      "text": "Город, в котором я родился, находится на Волге.",
+      "tr": "Doğduğum şehir Volga kıyısında.",
+      "en": "The town where I was born is on the Volga."
+    },
+    {
+      "text": "Это друг, с которым я учился в школе.",
+      "tr": "Bu okulda birlikte okuduğum arkadaş.",
+      "en": "This is the friend I went to school with."
+    },
+    {
+      "text": "Человек, которому я звонил, не ответил.",
+      "tr": "Aradığım kişi cevap vermedi.",
+      "en": "The person I called didn’t answer."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Tanımlanan isim: книга → dişil.",
+      "Cümlecikteki görev: я читаю что? → belirtme.",
+      "которую: Книга, которую я читаю."
+    ],
+    "en": [
+      "The noun: книга → feminine.",
+      "Role in the clause: я читаю что? → accusative.",
+      "которую: Книга, которую я читаю."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Книга, которая я читаю, интересная.",
+      "right": "Книга, которую я читаю, интересная.",
+      "tr": "Cümlecikte nesne → belirtme: которую.",
+      "en": "Object in the clause → accusative: которую."
+    },
+    {
+      "wrong": "Город, который я живу, большой.",
+      "right": "Город, в котором я живу, большой.",
+      "tr": "жить в + bulunma: в котором.",
+      "en": "жить в + prepositional: в котором."
+    },
+    {
+      "wrong": "Девушка который живёт рядом.",
+      "right": "Девушка, которая живёт рядом.",
+      "tr": "Dişil → которая; virgül gerekir.",
+      "en": "Feminine → которая; comma needed."
+    }
+  ],
+  "summary": {
+    "tr": "который: cinsiyet / sayı isimden, hâl cümlecikten; edat önde; virgülle ayrılır.",
+    "en": "который: gender / number from the noun, case from the clause; preposition first; set off by commas."
+  },
+  "requires": [
+    "ru.a2.instrumental",
+    "ru.a2.dative"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Это девушка, ___ живёт рядом.",
+      "options": [
+        "которая",
+        "который",
+        "которую"
+      ],
+      "answers": [
+        "которая"
+      ],
+      "hint": {
+        "tr": "девушка dişil; cümlecikte özne.",
+        "en": "девушка is feminine; subject of the clause."
+      },
+      "why": {
+        "tr": "Yalın dişil: которая.",
+        "en": "Nominative feminine: которая."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Книга, ___ я читаю, интересная.",
+      "options": [
+        "которую",
+        "которая",
+        "которой"
+      ],
+      "answers": [
+        "которую"
+      ],
+      "hint": {
+        "tr": "я читаю что?",
+        "en": "я читаю что?"
+      },
+      "why": {
+        "tr": "Belirtme: которую.",
+        "en": "Accusative: которую."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Город, в ___ я живу, большой.",
+      "cue": {
+        "tr": "bulunma hâli",
+        "en": "prepositional"
+      },
+      "answers": [
+        "котором"
+      ],
+      "hint": {
+        "tr": "в + bulunma, город eril.",
+        "en": "в + prepositional, город is masculine."
+      },
+      "why": {
+        "tr": "в котором.",
+        "en": "в котором."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Это друг, с которым я учился в школе."
+      ],
+      "hint": {
+        "tr": "Это друг + с которым + cümlecik.",
+        "en": "Это друг + с которым + clause."
+      },
+      "why": {
+        "tr": "с + araç hâli: с которым.",
+        "en": "с + instrumental: с которым."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Книга, которая я читаю, интересная.",
+      "answers": [
+        "Книга, которую я читаю, интересная."
+      ],
+      "hint": {
+        "tr": "Cümlecikte görev?",
+        "en": "Role in the clause?"
+      },
+      "why": {
+        "tr": "Nesne → которую.",
+        "en": "Object → которую."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Aradığım kişi cevap vermedi.",
+        "en": "The person I called didn’t answer."
+      },
+      "answers": [
+        "Человек, которому я звонил, не ответил.",
+        "Человек, которому я звонила, не ответил."
+      ],
+      "hint": {
+        "tr": "звонить кому? → которому.",
+        "en": "звонить кому? → которому."
+      },
+      "why": {
+        "tr": "Yönelme hâli.",
+        "en": "Dative."
+      }
+    }
+  ]
+}

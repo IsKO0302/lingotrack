@@ -1,0 +1,235 @@
+{
+  "id": "en.b2.participle-clauses",
+  "level": "B2",
+  "title": {
+    "tr": "Ortaç cümlecikleri: -ing ve 3. hâl",
+    "ru": "Причастные обороты: -ing и 3-я форма"
+  },
+  "goal": {
+    "tr": "Cümleleri ortaçla kısaltın: Walking home, I met an old friend. Built in 1890, the house is very old.",
+    "ru": "Сокращать предложения причастными оборотами: Walking home, I met an old friend. Built in 1890, the house is very old."
+  },
+  "explanation": {
+    "tr": [
+      "Ortaç cümleciği iki cümlenin öznesi aynıysa bağlaç ve özneyi atarak metni kısaltır. -ing etken ve eş zamanlı eylem içindir: While I was walking home, I met Tom → Walking home, I met Tom.",
+      "3. hâl edilgen anlam taşır: The house, which was built in 1890, … → Built in 1890, the house … Daha önce bitmiş etken eylem için Having + 3. hâl: Having finished my work, I went home (İşimi bitirdikten sonra eve gittim).",
+      "Dikkat: ortacın öznesi ana cümlenin öznesiyle aynı olmalıdır. Walking home, the rain started yanlıştır (yağmur yürümüyor): Walking home, I got caught in the rain."
+    ],
+    "ru": [
+      "Причастный оборот сокращает текст, если у двух частей одно подлежащее: союз и подлежащее опускаются. -ing — для активного и одновременного действия: While I was walking home, I met Tom → Walking home, I met Tom (как русское деепричастие «идя домой»).",
+      "3-я форма имеет пассивное значение: The house, which was built in 1890, … → Built in 1890, the house … Для действия, завершённого раньше, — Having + 3-я форма: Having finished my work, I went home (Закончив работу, я пошёл домой).",
+      "Важно: подлежащее оборота должно совпадать с подлежащим главного предложения. Walking home, the rain started — ошибка (дождь не идёт домой): Walking home, I got caught in the rain."
+    ]
+  },
+  "pattern": {
+    "tr": "-ing (etken, aynı anda) · Having + 3. hâl (etken, önce) · 3. hâl (edilgen) + virgül + ana cümle",
+    "ru": "-ing (актив, одновременно) · Having + 3-я форма (актив, раньше) · 3-я форма (пассив) + запятая + главное предложение"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Uzun",
+        "Kısa"
+      ],
+      "ru": [
+        "Полная форма",
+        "Сокращённая"
+      ]
+    },
+    "rows": [
+      [
+        "While I was walking home, I met Tom.",
+        "Walking home, I met Tom."
+      ],
+      [
+        "After I had finished, I left.",
+        "Having finished, I left."
+      ],
+      [
+        "The house, which was built in 1890, is old.",
+        "Built in 1890, the house is old."
+      ],
+      [
+        "Because she felt tired, she went to bed.",
+        "Feeling tired, she went to bed."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Walking home, I met an old friend.",
+      "tr": "Eve yürürken eski bir arkadaşıma rastladım.",
+      "ru": "Идя домой, я встретил старого друга."
+    },
+    {
+      "text": "Feeling tired, she went to bed early.",
+      "tr": "Yorgun hissettiği için erken yattı.",
+      "ru": "Чувствуя усталость, она рано легла спать."
+    },
+    {
+      "text": "Having finished my work, I went home.",
+      "tr": "İşimi bitirdikten sonra eve gittim.",
+      "ru": "Закончив работу, я пошёл домой."
+    },
+    {
+      "text": "Built in 1890, the house needs a lot of repairs.",
+      "tr": "1890’da yapılan ev çok tamir gerektiriyor.",
+      "ru": "Дом, построенный в 1890 году, требует большого ремонта."
+    },
+    {
+      "text": "The man sitting next to me was reading a newspaper.",
+      "tr": "Yanımda oturan adam gazete okuyordu.",
+      "ru": "Мужчина, сидевший рядом со мной, читал газету."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Öznelerin aynı olduğunu kontrol edin: I … I.",
+      "Eylem önce mi bitti? Evet → Having + 3. hâl.",
+      "Having finished my work, I went home."
+    ],
+    "ru": [
+      "Проверьте, что подлежащее одно: I … I.",
+      "Действие закончилось раньше? Да → Having + 3-я форма.",
+      "Having finished my work, I went home."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Built in 1890, the builders used stone.",
+      "right": "Built in 1890, the house is made of stone.",
+      "tr": "Ortacın öznesi ana cümlenin öznesi olmalı.",
+      "ru": "Подлежащее оборота должно совпадать с главным."
+    },
+    {
+      "wrong": "Finished my work, I went home.",
+      "right": "Having finished my work, I went home.",
+      "tr": "Önceki etken eylem → Having + 3. hâl.",
+      "ru": "Предшествующее активное действие → Having + 3-я форма."
+    },
+    {
+      "wrong": "Writing in 1925, the novel is still popular.",
+      "right": "Written in 1925, the novel is still popular.",
+      "tr": "Roman yazılır → edilgen 3. hâl.",
+      "ru": "Роман написан → пассив, 3-я форма."
+    }
+  ],
+  "summary": {
+    "tr": "-ing: etken / aynı anda; Having + 3. hâl: etken / önce; 3. hâl: edilgen. Özne iki tarafta aynı olmalı.",
+    "ru": "-ing: актив, одновременно; Having + 3-я форма: актив, раньше; 3-я форма: пассив. Подлежащее должно быть общим."
+  },
+  "requires": [
+    "en.b1.relative-clauses",
+    "en.b1.passive"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "___ in 1925, the novel is still popular.",
+      "options": [
+        "Written",
+        "Writing",
+        "Having written"
+      ],
+      "answers": [
+        "Written"
+      ],
+      "hint": {
+        "tr": "Roman yazıldı (edilgen).",
+        "ru": "Роман был написан (пассив)."
+      },
+      "why": {
+        "tr": "Edilgen → 3. hâl.",
+        "ru": "Пассив → 3-я форма."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ my work, I went home.",
+      "options": [
+        "Having finished",
+        "Finished",
+        "Being finished"
+      ],
+      "answers": [
+        "Having finished"
+      ],
+      "hint": {
+        "tr": "İş daha önce bitti; özne I.",
+        "ru": "Работа закончена раньше; подлежащее I."
+      },
+      "why": {
+        "tr": "Önceki etken eylem → Having + 3. hâl.",
+        "ru": "Предшествующее активное → Having + 3-я форма."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "___ tired, she went to bed early.",
+      "cue": {
+        "tr": "feel, aynı anda",
+        "ru": "feel, одновременно"
+      },
+      "answers": [
+        "Feeling"
+      ],
+      "hint": {
+        "tr": "Etken, aynı anda → -ing.",
+        "ru": "Актив, одновременно → -ing."
+      },
+      "why": {
+        "tr": "Feeling tired.",
+        "ru": "Feeling tired."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "The man sitting next to me was reading a newspaper."
+      ],
+      "hint": {
+        "tr": "İsim + -ing ortacı + ana fiil.",
+        "ru": "Сущ. + причастие на -ing + сказуемое."
+      },
+      "why": {
+        "tr": "The man + sitting next to me + was reading + a newspaper.",
+        "ru": "The man + sitting next to me + was reading + a newspaper."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Finished my work, I went home.",
+      "answers": [
+        "Having finished my work, I went home."
+      ],
+      "hint": {
+        "tr": "Önceki etken eylem nasıl?",
+        "ru": "Как выразить предшествующее действие?"
+      },
+      "why": {
+        "tr": "Having finished.",
+        "ru": "Having finished."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Eve yürürken eski bir arkadaşıma rastladım.",
+        "ru": "Идя домой, я встретил старого друга."
+      },
+      "answers": [
+        "Walking home, I met an old friend.",
+        "While walking home, I met an old friend.",
+        "Walking home, I ran into an old friend."
+      ],
+      "hint": {
+        "tr": "Walking home + I met …",
+        "ru": "Walking home + I met …"
+      },
+      "why": {
+        "tr": "Aynı özne, aynı anda → -ing.",
+        "ru": "Одно подлежащее, одновременно → -ing."
+      }
+    }
+  ]
+}

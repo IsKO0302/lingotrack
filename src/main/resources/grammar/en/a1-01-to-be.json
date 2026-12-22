@@ -1,0 +1,250 @@
+{
+  "id": "en.a1.to-be",
+  "level": "A1",
+  "title": {
+    "tr": "Şahıs zamirleri ve “to be”",
+    "ru": "Личные местоимения и глагол “to be”"
+  },
+  "goal": {
+    "tr": "Kim olduğunuzu ve nasıl olduğunuzu söyleyin: I am a student. They are tired.",
+    "ru": "Говорить, кто вы и какой вы: I am a student. They are tired."
+  },
+  "explanation": {
+    "tr": [
+      "İngilizcede şahıs zamirleri şunlardır: I (ben), you (sen / siz), he (o, erkek), she (o, kadın), it (o, eşya veya hayvan), we (biz), they (onlar). Türkçeden farklı olarak zamir hiçbir zaman düşürülmez: “Öğrenciyim” → I am a student.",
+      "“to be” fiilinin şimdiki zamanda üç biçimi vardır: I am, he / she / it is, you / we / they are. Konuşmada kısa biçimler kullanılır: I’m, he’s, she’s, it’s, you’re, we’re, they’re.",
+      "Olumsuz cümlede be fiilinden sonra not gelir: I am not, she is not (isn’t), they are not (aren’t). Soru cümlesinde fiil öznenin önüne geçer: Are you tired? Is he a doctor? Kısa cevap: Yes, I am. / No, he isn’t."
+    ],
+    "ru": [
+      "Личные местоимения: I (я), you (ты / вы), he (он), she (она), it (оно — предмет или животное), we (мы), they (они). В отличие от русского, местоимение нельзя пропустить, а глагол-связка обязателен: «Я студент» → I am a student.",
+      "У глагола “to be” в настоящем времени три формы: I am, he / she / it is, you / we / they are. В разговоре используются краткие формы: I’m, he’s, she’s, it’s, you’re, we’re, they’re.",
+      "В отрицании после глагола ставится not: I am not, she is not (isn’t), they are not (aren’t). В вопросе глагол встаёт перед подлежащим: Are you tired? Is he a doctor? Краткий ответ: Yes, I am. / No, he isn’t."
+    ]
+  },
+  "pattern": {
+    "tr": "özne + am / is / are + isim / sıfat · olumsuz: + not · soru: Am / Is / Are + özne …?",
+    "ru": "подлежащее + am / is / are + сущ. / прил. · отрицание: + not · вопрос: Am / Is / Are + подлежащее …?"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Zamir",
+        "Olumlu",
+        "Olumsuz",
+        "Soru"
+      ],
+      "ru": [
+        "Местоимение",
+        "Утверждение",
+        "Отрицание",
+        "Вопрос"
+      ]
+    },
+    "rows": [
+      [
+        "I",
+        "I am (I’m)",
+        "I am not (I’m not)",
+        "Am I …?"
+      ],
+      [
+        "you",
+        "you are (you’re)",
+        "you aren’t",
+        "Are you …?"
+      ],
+      [
+        "he / she / it",
+        "he is (he’s)",
+        "he isn’t",
+        "Is he …?"
+      ],
+      [
+        "we",
+        "we are (we’re)",
+        "we aren’t",
+        "Are we …?"
+      ],
+      [
+        "they",
+        "they are (they’re)",
+        "they aren’t",
+        "Are they …?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I am a student.",
+      "tr": "Ben öğrenciyim.",
+      "ru": "Я студент."
+    },
+    {
+      "text": "She is from Turkey.",
+      "tr": "O Türkiye’den.",
+      "ru": "Она из Турции."
+    },
+    {
+      "text": "We are not tired.",
+      "tr": "Yorgun değiliz.",
+      "ru": "Мы не устали."
+    },
+    {
+      "text": "Are they at home?",
+      "tr": "Onlar evde mi?",
+      "ru": "Они дома?"
+    },
+    {
+      "text": "It is cold today.",
+      "tr": "Bugün hava soğuk.",
+      "ru": "Сегодня холодно."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Özneyi bulun: she.",
+      "Doğru biçimi seçin: she → is.",
+      "Cümleyi tamamlayın: She is a teacher."
+    ],
+    "ru": [
+      "Найдите подлежащее: she.",
+      "Выберите нужную форму: she → is.",
+      "Завершите предложение: She is a teacher."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "She are a doctor.",
+      "right": "She is a doctor.",
+      "tr": "she ile is kullanılır.",
+      "ru": "С she используется is."
+    },
+    {
+      "wrong": "I student.",
+      "right": "I am a student.",
+      "tr": "İngilizcede be fiili ve a / an düşürülmez.",
+      "ru": "В английском нельзя пропустить глагол be и артикль a / an."
+    },
+    {
+      "wrong": "You is my friend.",
+      "right": "You are my friend.",
+      "tr": "you her zaman are ile kullanılır.",
+      "ru": "С you всегда используется are."
+    }
+  ],
+  "summary": {
+    "tr": "I am · he / she / it is · you / we / they are. Olumsuz: + not. Soru: fiil öne geçer.",
+    "ru": "I am · he / she / it is · you / we / they are. Отрицание: + not. Вопрос: глагол выходит вперёд."
+  },
+  "requires": [],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "She ___ a teacher.",
+      "options": [
+        "is",
+        "am",
+        "are"
+      ],
+      "answers": [
+        "is"
+      ],
+      "hint": {
+        "tr": "Özne she.",
+        "ru": "Подлежащее — she."
+      },
+      "why": {
+        "tr": "he / she / it → is.",
+        "ru": "he / she / it → is."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ you tired?",
+      "options": [
+        "Are",
+        "Is",
+        "Am"
+      ],
+      "answers": [
+        "Are"
+      ],
+      "hint": {
+        "tr": "Soru cümlesi, özne you.",
+        "ru": "Вопрос, подлежащее — you."
+      },
+      "why": {
+        "tr": "you → are; soruda fiil öne geçer.",
+        "ru": "you → are; в вопросе глагол впереди."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "We ___ not at home.",
+      "cue": {
+        "tr": "biz evde değiliz",
+        "ru": "мы не дома"
+      },
+      "answers": [
+        "are"
+      ],
+      "hint": {
+        "tr": "we ile hangi biçim?",
+        "ru": "Какая форма с we?"
+      },
+      "why": {
+        "tr": "we → are: We are not at home.",
+        "ru": "we → are: We are not at home."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "They are from Russia."
+      ],
+      "hint": {
+        "tr": "Özne, fiil, yer.",
+        "ru": "Подлежащее, глагол, место."
+      },
+      "why": {
+        "tr": "They + are + from Russia.",
+        "ru": "They + are + from Russia."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I is a student.",
+      "answers": [
+        "I am a student.",
+        "I'm a student."
+      ],
+      "hint": {
+        "tr": "I ile hangi biçim?",
+        "ru": "Какая форма с I?"
+      },
+      "why": {
+        "tr": "I → am.",
+        "ru": "I → am."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "O (kadın) bir doktor.",
+        "ru": "Она врач."
+      },
+      "answers": [
+        "She is a doctor.",
+        "She's a doctor."
+      ],
+      "hint": {
+        "tr": "she + is + a + doctor.",
+        "ru": "she + is + a + doctor."
+      },
+      "why": {
+        "tr": "Meslekten önce a gelir: a doctor.",
+        "ru": "Перед профессией нужен a: a doctor."
+      }
+    }
+  ]
+}

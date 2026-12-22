@@ -1,0 +1,249 @@
+{
+  "id": "ru.a2.instrumental",
+  "level": "A2",
+  "title": {
+    "tr": "Araç hâli: с, ile, meslek",
+    "en": "The instrumental: с, by means of, professions"
+  },
+  "goal": {
+    "tr": "Araç hâlini kullanın: Я пишу ручкой. Я иду с другом. Он работает врачом.",
+    "en": "Use the instrumental: Я пишу ручкой. Я иду с другом. Он работает врачом."
+  },
+  "explanation": {
+    "tr": [
+      "Araç hâli (творительный падеж) Кем? Чем? sorularına cevap verir. Sonlar: eril ve nötr -ом / -ем (друг → другом, словарь → словарём, окно → окном); dişil -ой / -ей (ручка → ручкой, неделя → неделей).",
+      "Kullanımlar: araç — Я пишу ручкой (kalemle yazıyorum); birlikte — с + araç hâli: Я иду с другом, кофе с молоком; meslek — работать / быть / стать + araç hâli: Он работает врачом, Я хочу стать инженером.",
+      "Zamirler: мной, тобой, им, ей, нами, вами, ими; с ile: со мной, с тобой, с ним, с ней. Bazı yer edatları da araç hâli ister: над, под, перед, за, между: под столом."
+    ],
+    "en": [
+      "The instrumental (Кем? Чем?) endings: masculine and neuter -ом / -ем (друг → другом, словарь → словарём, окно → окном); feminine -ой / -ей (ручка → ручкой, неделя → неделей).",
+      "Uses: the instrument — Я пишу ручкой (I write with a pen); “with / together” — с + instrumental: Я иду с другом, кофе с молоком; profession — работать / быть / стать + instrumental: Он работает врачом, Я хочу стать инженером.",
+      "Pronouns: мной, тобой, им, ей, нами, вами, ими; with с: со мной, с тобой, с ним, с ней. Some place prepositions also take it: над, под, перед, за, между: под столом."
+    ]
+  },
+  "pattern": {
+    "tr": "он / оно: -ом / -ем · она: -ой / -ей · с + araç hâli · работать / быть / стать + araç hâli",
+    "en": "он / оно: -ом / -ем · она: -ой / -ей · с + instrumental · работать / быть / стать + instrumental"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Yalın",
+        "Araç hâli",
+        "Örnek"
+      ],
+      "en": [
+        "Nominative",
+        "Instrumental",
+        "Example"
+      ]
+    },
+    "rows": [
+      [
+        "друг",
+        "другом",
+        "с другом"
+      ],
+      [
+        "врач",
+        "врачом",
+        "работает врачом"
+      ],
+      [
+        "молоко",
+        "молоком",
+        "кофе с молоком"
+      ],
+      [
+        "ручка",
+        "ручкой",
+        "пишу ручкой"
+      ],
+      [
+        "мама",
+        "мамой",
+        "с мамой"
+      ],
+      [
+        "я / он / она",
+        "мной / им / ей",
+        "со мной, с ним"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Я пишу ручкой.",
+      "tr": "Kalemle yazıyorum.",
+      "en": "I write with a pen."
+    },
+    {
+      "text": "Мы идём в кино с друзьями.",
+      "tr": "Arkadaşlarla sinemaya gidiyoruz.",
+      "en": "We are going to the cinema with friends."
+    },
+    {
+      "text": "Мой брат работает врачом.",
+      "tr": "Kardeşim doktor olarak çalışıyor.",
+      "en": "My brother works as a doctor."
+    },
+    {
+      "text": "Я пью кофе с молоком.",
+      "tr": "Sütlü kahve içerim.",
+      "en": "I drink coffee with milk."
+    },
+    {
+      "text": "Кошка спит под столом.",
+      "tr": "Kedi masanın altında uyuyor.",
+      "en": "The cat is sleeping under the table."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Kiminle? → с + мама.",
+      "Dişil -а → -ой.",
+      "Я иду с мамой."
+    ],
+    "en": [
+      "With whom? → с + мама.",
+      "Feminine -а → -ой.",
+      "Я иду с мамой."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Я иду с друг.",
+      "right": "Я иду с другом.",
+      "tr": "с + araç hâli: -ом.",
+      "en": "с + instrumental: -ом."
+    },
+    {
+      "wrong": "Он работает врач.",
+      "right": "Он работает врачом.",
+      "tr": "Meslek araç hâlinde.",
+      "en": "The profession is instrumental."
+    },
+    {
+      "wrong": "Я пишу с ручкой.",
+      "right": "Я пишу ручкой.",
+      "tr": "Araç bildirirken с kullanılmaz.",
+      "en": "For an instrument, no с."
+    }
+  ],
+  "summary": {
+    "tr": "Araç hâli: -ом / -ем, -ой / -ей. Araç (с yok), birliktelik (с), meslek (работать + …), под / над / перед / за.",
+    "en": "Instrumental: -ом / -ем, -ой / -ей. Instrument (no с), together (с), profession (работать + …), под / над / перед / за."
+  },
+  "requires": [
+    "ru.a2.dative"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Я пишу ___.",
+      "options": [
+        "ручкой",
+        "с ручкой",
+        "ручку"
+      ],
+      "answers": [
+        "ручкой"
+      ],
+      "hint": {
+        "tr": "Araç, birliktelik değil.",
+        "en": "An instrument, not company."
+      },
+      "why": {
+        "tr": "Edatsız araç hâli: ручкой.",
+        "en": "Instrumental without a preposition: ручкой."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Мой брат работает ___.",
+      "options": [
+        "врачом",
+        "врач",
+        "врача"
+      ],
+      "answers": [
+        "врачом"
+      ],
+      "hint": {
+        "tr": "работать + meslek.",
+        "en": "работать + profession."
+      },
+      "why": {
+        "tr": "Araç hâli: врачом.",
+        "en": "Instrumental: врачом."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Я пью кофе с ___.",
+      "cue": {
+        "tr": "молоко",
+        "en": "молоко"
+      },
+      "answers": [
+        "молоком"
+      ],
+      "hint": {
+        "tr": "с + araç hâli, nötr.",
+        "en": "с + instrumental, neuter."
+      },
+      "why": {
+        "tr": "молоко → молоком.",
+        "en": "молоко → молоком."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Кошка спит под столом."
+      ],
+      "hint": {
+        "tr": "Özne, fiil, под + araç hâli.",
+        "en": "Subject, verb, под + instrumental."
+      },
+      "why": {
+        "tr": "Кошка + спит + под столом.",
+        "en": "Кошка + спит + под столом."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Я иду в кино с друг.",
+      "answers": [
+        "Я иду в кино с другом."
+      ],
+      "hint": {
+        "tr": "с’dan sonra hangi hâl?",
+        "en": "Which case after с?"
+      },
+      "why": {
+        "tr": "другом.",
+        "en": "другом."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Benimle gel!",
+        "en": "Come with me!"
+      },
+      "answers": [
+        "Пойдём со мной!",
+        "Иди со мной!"
+      ],
+      "hint": {
+        "tr": "с + мной → со мной.",
+        "en": "с + мной → со мной."
+      },
+      "why": {
+        "tr": "Zamirin araç hâli.",
+        "en": "Instrumental of the pronoun."
+      }
+    }
+  ]
+}

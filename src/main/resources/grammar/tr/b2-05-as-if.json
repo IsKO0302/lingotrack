@@ -1,0 +1,66 @@
+{
+  "id": "tr.b2.as-if",
+  "level": "B2",
+  "title": {"en": "As if: -mış gibi, sanki", "ru": "Как будто: -mış gibi, sanki"},
+  "goal": {"en": "Compare with an imagined situation: Hiçbir şey olmamış gibi davrandı. Sanki beni tanımıyor.", "ru": "Сравнивать с воображаемой ситуацией: Hiçbir şey olmamış gibi davrandı. Sanki beni tanımıyor."},
+  "explanation": {
+    "en": [
+      "-mIş gibi means “as if (something had happened)”: Hiçbir şey olmamış gibi davrandı (He behaved as if nothing had happened). For a situation in progress, -(I)yormuş gibi: Beni duymuyormuş gibi yaptı (She pretended not to hear me). gibi yapmak = to pretend.",
+      "sanki (as if / it seems) stands at the beginning and the verb is often followed by -mIş or a normal tense: Sanki yağmur yağacak (It looks as if it’s going to rain). Sanki beni tanımıyor (It’s as if he doesn’t know me). sanki and -mIş gibi can be combined: Sanki hiç uyumamış gibi görünüyor.",
+      "gibi after a noun means “like”: bir çocuk gibi (like a child), and with personal pronouns the genitive: benim gibi (like me), senin gibi."
+    ],
+    "ru": [
+      "-mIş gibi значит «как будто (что-то произошло)»: Hiçbir şey olmamış gibi davrandı (Он вёл себя так, будто ничего не случилось). Для текущей ситуации — -(I)yormuş gibi: Beni duymuyormuş gibi yaptı (Она сделала вид, что не слышит меня). gibi yapmak = притворяться.",
+      "sanki (будто, словно) ставится в начале, а глагол часто получает -mIş или обычное время: Sanki yağmur yağacak (Похоже, будет дождь). Sanki beni tanımıyor (Словно он меня не знает). sanki и -mIş gibi можно сочетать: Sanki hiç uyumamış gibi görünüyor.",
+      "gibi после существительного значит «как»: bir çocuk gibi (как ребёнок), с личными местоимениями — родительный падеж: benim gibi (как я), senin gibi."
+    ]
+  },
+  "pattern": {"en": "stem + -mIş / -(I)yormuş + gibi + verb · sanki + clause · noun / pronoun-(n)In + gibi", "ru": "основа + -mIş / -(I)yormuş + gibi + глагол · sanki + предложение · сущ. / местоим.-(n)In + gibi"},
+  "table": {
+    "columns": {"en": ["Form", "Meaning", "Example"], "ru": ["Форма", "Значение", "Пример"]},
+    "rows": [
+      ["-mIş gibi", {"en": "as if it had happened", "ru": "как будто произошло"}, "Hiçbir şey olmamış gibi."],
+      ["-(I)yormuş gibi", {"en": "as if it were happening", "ru": "как будто происходит"}, "Uyuyormuş gibi yaptı."],
+      ["sanki …", {"en": "it seems as if", "ru": "словно, будто"}, "Sanki yağmur yağacak."],
+      ["… gibi", {"en": "like", "ru": "как, подобно"}, "Benim gibi düşünüyor."]
+    ]
+  },
+  "examples": [
+    {"text": "Hiçbir şey olmamış gibi davrandı.", "en": "He behaved as if nothing had happened.", "ru": "Он вёл себя так, будто ничего не произошло."},
+    {"text": "Çocuk uyuyormuş gibi yaptı.", "en": "The child pretended to be asleep.", "ru": "Ребёнок притворился спящим."},
+    {"text": "Sanki yağmur yağacak.", "en": "It looks as if it’s going to rain.", "ru": "Похоже, сейчас пойдёт дождь."},
+    {"text": "Bu evi sanki daha önce görmüşüm.", "en": "It’s as if I have seen this house before.", "ru": "Будто я уже видел этот дом раньше."},
+    {"text": "Kardeşim de benim gibi kahve sever.", "en": "My brother likes coffee, like me.", "ru": "Мой брат, как и я, любит кофе."}
+  ],
+  "steps": {
+    "en": ["Imagine the unreal situation: hiç uyumadı (he didn’t sleep at all).", "Change the tense to -mIş: hiç uyumamış.", "Add gibi and the real verb: Hiç uyumamış gibi görünüyor (He looks as if he hadn’t slept)."],
+    "ru": ["Представьте нереальную ситуацию: hiç uyumadı (совсем не спал).", "Замените время на -mIş: hiç uyumamış.", "Добавьте gibi и реальный глагол: Hiç uyumamış gibi görünüyor (Он выглядит так, будто не спал)."]
+  },
+  "mistakes": [
+    {"wrong": "Ben gibi düşünüyor.", "right": "Benim gibi düşünüyor.", "en": "Personal pronouns before gibi take the genitive.", "ru": "Личные местоимения перед gibi стоят в родительном падеже."},
+    {"wrong": "Hiçbir şey oldu gibi davrandı.", "right": "Hiçbir şey olmamış gibi davrandı.", "en": "“As if” uses -mIş gibi; the sentence needs the negative because nothing happened.", "ru": "«Как будто» — это -mIş gibi; нужен отрицательный глагол, потому что ничего не случилось."},
+    {"wrong": "Uyuyor gibi yaptı.", "right": "Uyuyormuş gibi yaptı.", "en": "To pretend: -(I)yormuş gibi yapmak.", "ru": "Притворяться: -(I)yormuş gibi yapmak."}
+  ],
+  "summary": {"en": "As if (it happened): -mış gibi; (it is happening): -yormuş gibi; pretend: … gibi yapmak; sanki = it seems as if; benim gibi = like me.", "ru": "Как будто (произошло): -mış gibi; (происходит): -yormuş gibi; притворяться: … gibi yapmak; sanki = словно; benim gibi = как я."},
+  "requires": ["tr.b1.reported-past"],
+  "exercises": [
+    {"type": "choice", "text": "Hiçbir şey olma___ gibi davrandı.", "options": ["mış", "dı", "yacak"], "answers": ["mış"],
+     "hint": {"en": "“as if” + an imagined past.", "ru": "«как будто» + воображаемое прошлое."},
+     "why": {"en": "-mIş gibi: olmamış gibi = as if it hadn’t happened.", "ru": "-mIş gibi: olmamış gibi = будто не произошло."}},
+    {"type": "choice", "text": "Kardeşim de ___ gibi kahve sever.", "options": ["benim", "ben", "bana"], "answers": ["benim"],
+     "hint": {"en": "A pronoun before gibi.", "ru": "Местоимение перед gibi."},
+     "why": {"en": "Pronouns take the genitive before gibi: benim gibi.", "ru": "Местоимения перед gibi — в родительном: benim gibi."}},
+    {"type": "fill", "text": "Çocuk uyu___ gibi yaptı.", "cue": {"en": "(pretended to be sleeping)", "ru": "(притворился, что спит)"}, "answers": ["yormuş"],
+     "hint": {"en": "Progressive + -mIş + gibi yapmak.", "ru": "Настоящее время + -mIş + gibi yapmak."},
+     "why": {"en": "uyu + yor + muş gibi yaptı.", "ru": "uyu + yor + muş gibi yaptı."}},
+    {"type": "build", "answers": ["Sanki yağmur yağacak."],
+     "hint": {"en": "sanki opens the sentence.", "ru": "sanki начинает предложение."},
+     "why": {"en": "Sanki + yağmur yağacak (it’s going to rain).", "ru": "Sanki + yağmur yağacak (пойдёт дождь)."}},
+    {"type": "correct", "text": "Ben gibi düşünüyor.", "answers": ["Benim gibi düşünüyor.", "O benim gibi düşünüyor."],
+     "hint": {"en": "Which case before gibi?", "ru": "Какой падеж перед gibi?"},
+     "why": {"en": "Genitive: benim gibi.", "ru": "Родительный: benim gibi."}},
+    {"type": "translate", "source": {"en": "He behaved as if nothing had happened.", "ru": "Он вёл себя так, будто ничего не произошло."}, "answers": ["Hiçbir şey olmamış gibi davrandı.", "O hiçbir şey olmamış gibi davrandı."],
+     "hint": {"en": "hiçbir şey = nothing; davranmak = to behave.", "ru": "hiçbir şey = ничего; davranmak = вести себя."},
+     "why": {"en": "olmamış gibi + davrandı.", "ru": "olmamış gibi + davrandı."}}
+  ]
+}

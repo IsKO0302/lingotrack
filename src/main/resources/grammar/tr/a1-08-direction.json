@@ -1,0 +1,69 @@
+{
+  "id": "tr.a1.direction",
+  "level": "A1",
+  "title": {"en": "Where to and where from: -(y)a and -dan", "ru": "Куда и откуда: -(y)a и -dan"},
+  "goal": {"en": "Say where someone goes and where they come from: Okula gidiyorum. Ankara’dan geliyor.", "ru": "Говорить, куда кто-то идёт и откуда приходит: Okula gidiyorum. Ankara’dan geliyor."},
+  "explanation": {
+    "en": [
+      "The dative case answers nereye? (where to?). Its suffix is -a / -e by the two-way harmony; after a vowel a buffer y comes in: okul → okula, ev → eve, araba → arabaya, Ankara → Ankara’ya.",
+      "Before the dative many words soften p, ç, t, k like before other vowels: kitap → kitaba, sokak → sokağa. Verbs of motion such as gitmek (to go) and gelmek (to come) take the dative of the goal: İşe gidiyorum.",
+      "The ablative case answers nereden? (where from?). Its suffix is -dan / -den, and -tan / -ten after f, s, t, k, ç, ş, h, p: okuldan, evden, kitaptan, İzmir’den.",
+      "Together they describe a way: Evden okula yürüyorum (I walk from home to school). The ablative is also used with “to be afraid of”, “to buy from” and similar verbs, which you will meet later."
+    ],
+    "ru": [
+      "Дательный падеж отвечает на вопрос nereye? (куда?). Аффикс -a / -e по двухвариантной гармонии; после гласной появляется связка y: okul → okula, ev → eve, araba → arabaya, Ankara → Ankara’ya.",
+      "Перед дательным падежом многие слова озвончают p, ç, t, k, как и перед другими гласными: kitap → kitaba, sokak → sokağa. Глаголы движения gitmek (идти, ехать) и gelmek (приходить) требуют дательного падежа цели: İşe gidiyorum.",
+      "Исходный падеж отвечает на вопрос nereden? (откуда?). Аффикс -dan / -den, а после f, s, t, k, ç, ş, h, p — -tan / -ten: okuldan, evden, kitaptan, İzmir’den.",
+      "Вместе они описывают путь: Evden okula yürüyorum (Я иду пешком из дома в школу). Исходный падеж нужен и с глаголами «бояться», «покупать у» и подобными — они будут позже."
+    ]
+  },
+  "pattern": {"en": "where to: noun + -(y)A · where from: noun + -DAn (dan / den / tan / ten)", "ru": "куда: сущ. + -(y)A · откуда: сущ. + -DAn (dan / den / tan / ten)"},
+  "table": {
+    "columns": {"en": ["Word", "Where? -DA", "Where to? -(y)A", "Where from? -DAn"], "ru": ["Слово", "Где? -DA", "Куда? -(y)A", "Откуда? -DAn"]},
+    "rows": [
+      ["ev", "evde", "eve", "evden"],
+      ["okul", "okulda", "okula", "okuldan"],
+      ["araba", "arabada", "arabaya", "arabadan"],
+      ["kitap", "kitapta", "kitaba", "kitaptan"],
+      ["Ankara", "Ankara’da", "Ankara’ya", "Ankara’dan"]
+    ]
+  },
+  "examples": [
+    {"text": "Her sabah okula gidiyorum.", "en": "I go to school every morning.", "ru": "Каждое утро я хожу в школу."},
+    {"text": "Bu akşam sinemaya gidiyoruz.", "en": "We are going to the cinema tonight.", "ru": "Сегодня вечером мы идём в кино."},
+    {"text": "Ali İzmir’den geliyor.", "en": "Ali is coming from Izmir.", "ru": "Али едет из Измира."},
+    {"text": "Evden okula yürüyorum.", "en": "I walk from home to school.", "ru": "Я иду пешком из дома в школу."},
+    {"text": "Kedi masadan iniyor.", "en": "The cat is getting down from the table.", "ru": "Кошка спрыгивает со стола."}
+  ],
+  "steps": {
+    "en": ["Ask the question: where to? → dative; where from? → ablative.", "For the dative look at the end: araba ends in a vowel → y + a: arabaya.", "For the ablative look at the last consonant: kitap ends in p → t: kitaptan."],
+    "ru": ["Задайте вопрос: куда? → дательный; откуда? → исходный.", "Для дательного посмотрите на конец: araba на гласную → y + a: arabaya.", "Для исходного посмотрите на последнюю согласную: kitap на p → t: kitaptan."]
+  },
+  "mistakes": [
+    {"wrong": "Ben okulye gidiyorum.", "right": "Ben okula gidiyorum.", "en": "okul has the back vowel u, so the dative is -a; y comes only after a vowel.", "ru": "В okul гласная заднего ряда u, поэтому -a; y нужна только после гласной."},
+    {"wrong": "Okulda gidiyorum.", "right": "Okula gidiyorum.", "en": "With gitmek the goal is in the dative (where to?), not in the locative.", "ru": "С gitmek цель стоит в дательном (куда?), а не в местном падеже."},
+    {"wrong": "kitapdan", "right": "kitaptan", "en": "After p the d of -dan becomes t.", "ru": "После p d в -dan переходит в t."}
+  ],
+  "summary": {"en": "Where to = -(y)a / -(y)e; where from = -dan / -den, -tan / -ten after voiceless consonants. Motion verbs take the dative of the goal.", "ru": "Куда = -(y)a / -(y)e; откуда = -dan / -den, после глухих -tan / -ten. Глаголы движения требуют дательного падежа цели."},
+  "requires": ["tr.a1.locative"],
+  "exercises": [
+    {"type": "choice", "text": "Biz şimdi ev___ gidiyoruz.", "options": ["e", "a", "de"], "answers": ["e"],
+     "hint": {"en": "gitmek needs “where to?”.", "ru": "gitmek требует «куда?»."},
+     "why": {"en": "Where to = dative; ev has the front vowel e: eve. -de would mean “at home”.", "ru": "Куда = дательный; в ev гласная переднего ряда e: eve. -de значило бы «дома»."}},
+    {"type": "choice", "text": "Ayşe Ankara’___ geliyor.", "cue": {"en": "(from Ankara)", "ru": "(из Анкары)"}, "options": ["dan", "ya", "da"], "answers": ["dan"],
+     "hint": {"en": "“From” is the ablative.", "ru": "«Из» — это исходный падеж."},
+     "why": {"en": "Ankara ends in a vowel, a is back: Ankara’dan. Ankara’ya would mean “to Ankara”.", "ru": "Ankara оканчивается на гласную, a — заднего ряда: Ankara’dan. Ankara’ya значило бы «в Анкару»."}},
+    {"type": "fill", "text": "Otobüs İstanbul’___ gidiyor.", "cue": {"en": "(to Istanbul)", "ru": "(в Стамбул)"}, "answers": ["a"],
+     "hint": {"en": "İstanbul ends in a consonant; its last vowel is u.", "ru": "İstanbul оканчивается на согласную; последняя гласная u."},
+     "why": {"en": "After a consonant no y; u is back → a: İstanbul’a.", "ru": "После согласной y не нужна; u заднего ряда → a: İstanbul’a."}},
+    {"type": "build", "answers": ["Ben her gün işe gidiyorum."],
+     "hint": {"en": "Time first, then the goal, then the verb.", "ru": "Сначала время, затем цель, затем глагол."},
+     "why": {"en": "Ben + her gün (every day) + işe (to work) + gidiyorum (I go).", "ru": "Ben + her gün (каждый день) + işe (на работу) + gidiyorum (я иду)."}},
+    {"type": "correct", "text": "Ben okulye gidiyorum.", "answers": ["Ben okula gidiyorum.", "Okula gidiyorum."],
+     "hint": {"en": "Check the vowel and the y in the suffix.", "ru": "Проверьте гласную и y в аффиксе."},
+     "why": {"en": "okul ends in a consonant and has u: okula.", "ru": "okul оканчивается на согласную, гласная u: okula."}},
+    {"type": "translate", "source": {"en": "We are coming from school.", "ru": "Мы идём из школы."}, "answers": ["Biz okuldan geliyoruz.", "Okuldan geliyoruz."], "anyOrder": true,
+     "hint": {"en": "okul + ablative; gelmek = to come.", "ru": "okul + исходный падеж; gelmek = приходить."},
+     "why": {"en": "okul + dan = okuldan; gel + iyor + uz = geliyoruz.", "ru": "okul + dan = okuldan; gel + iyor + uz = geliyoruz."}}
+  ]
+}

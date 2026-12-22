@@ -1,0 +1,245 @@
+{
+  "id": "en.a1.present-simple",
+  "level": "A1",
+  "title": {
+    "tr": "Geniş zaman: Present Simple",
+    "ru": "Настоящее простое: Present Simple"
+  },
+  "goal": {
+    "tr": "Alışkanlıkları ve genel gerçekleri anlatın: I work in a bank. She lives in Ankara.",
+    "ru": "Рассказывать о привычках и фактах: I work in a bank. She lives in Ankara."
+  },
+  "explanation": {
+    "tr": [
+      "Present Simple, alışkanlıklar, tekrarlanan eylemler ve genel gerçekler için kullanılır: I drink tea every morning. Water boils at 100 degrees. Sıklık zarfları (always, usually, often, sometimes, never) fiilin önüne gelir: She often reads.",
+      "Fiil yalın hâliyle kullanılır, sadece he / she / it ile -s alır: I work, he works. -s, -sh, -ch, -x, -o ile biten fiiller -es alır: goes, watches. Ünsüz + y → -ies: study → studies. have → has.",
+      "Olumsuz ve soru cümlelerinde yardımcı fiil do / does kullanılır ve asıl fiil yalın kalır: I don’t like coffee. She doesn’t work. Do you speak English? Does he live here?"
+    ],
+    "ru": [
+      "Present Simple употребляется для привычек, повторяющихся действий и общих фактов: I drink tea every morning. Water boils at 100 degrees. Наречия частоты (always, usually, often, sometimes, never) стоят перед глаголом: She often reads.",
+      "Глагол стоит в начальной форме, только с he / she / it он получает -s: I work, he works. Глаголы на -s, -sh, -ch, -x, -o получают -es: goes, watches. Согласная + y → -ies: study → studies. have → has.",
+      "В отрицании и вопросе используется вспомогательный глагол do / does, а основной глагол остаётся в начальной форме: I don’t like coffee. She doesn’t work. Do you speak English? Does he live here?"
+    ]
+  },
+  "pattern": {
+    "tr": "I / you / we / they + fiil · he / she / it + fiil-s · olumsuz: don’t / doesn’t + fiil · soru: Do / Does + özne + fiil?",
+    "ru": "I / you / we / they + глагол · he / she / it + глагол-s · отрицание: don’t / doesn’t + глагол · вопрос: Do / Does + подлежащее + глагол?"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Cümle türü",
+        "I / you / we / they",
+        "he / she / it"
+      ],
+      "ru": [
+        "Тип предложения",
+        "I / you / we / they",
+        "he / she / it"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "olumlu",
+          "ru": "утверждение"
+        },
+        "I work.",
+        "She works."
+      ],
+      [
+        {
+          "tr": "olumsuz",
+          "ru": "отрицание"
+        },
+        "I don’t work.",
+        "She doesn’t work."
+      ],
+      [
+        {
+          "tr": "soru",
+          "ru": "вопрос"
+        },
+        "Do you work?",
+        "Does she work?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I drink tea every morning.",
+      "tr": "Her sabah çay içerim.",
+      "ru": "Каждое утро я пью чай."
+    },
+    {
+      "text": "She lives in Ankara.",
+      "tr": "O Ankara’da yaşıyor.",
+      "ru": "Она живёт в Анкаре."
+    },
+    {
+      "text": "My brother doesn’t eat meat.",
+      "tr": "Erkek kardeşim et yemez.",
+      "ru": "Мой брат не ест мясо."
+    },
+    {
+      "text": "Do you speak English?",
+      "tr": "İngilizce konuşur musun?",
+      "ru": "Ты говоришь по-английски?"
+    },
+    {
+      "text": "He usually goes to work by bus.",
+      "tr": "O genellikle işe otobüsle gider.",
+      "ru": "Он обычно ездит на работу на автобусе."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Özneyi bulun: he.",
+      "he / she / it → fiil -s alır: go → goes.",
+      "Olumsuzda doesn’t + yalın fiil: He doesn’t go."
+    ],
+    "ru": [
+      "Найдите подлежащее: he.",
+      "he / she / it → глагол получает -s: go → goes.",
+      "В отрицании doesn’t + начальная форма: He doesn’t go."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "She work in a bank.",
+      "right": "She works in a bank.",
+      "tr": "she ile fiil -s alır.",
+      "ru": "С she глагол получает -s."
+    },
+    {
+      "wrong": "He doesn’t likes coffee.",
+      "right": "He doesn’t like coffee.",
+      "tr": "doesn’t’tan sonra fiil yalın kalır.",
+      "ru": "После doesn’t глагол без -s."
+    },
+    {
+      "wrong": "Does you speak English?",
+      "right": "Do you speak English?",
+      "tr": "you ile do kullanılır.",
+      "ru": "С you используется do."
+    }
+  ],
+  "summary": {
+    "tr": "Alışkanlık ve gerçekler. he / she / it → -s. Olumsuz: don’t / doesn’t + yalın fiil. Soru: Do / Does …?",
+    "ru": "Привычки и факты. he / she / it → -s. Отрицание: don’t / doesn’t + глагол. Вопрос: Do / Does …?"
+  },
+  "requires": [
+    "en.a1.to-be"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "She ___ in Ankara.",
+      "options": [
+        "lives",
+        "live",
+        "living"
+      ],
+      "answers": [
+        "lives"
+      ],
+      "hint": {
+        "tr": "Özne she.",
+        "ru": "Подлежащее — she."
+      },
+      "why": {
+        "tr": "he / she / it → -s: lives.",
+        "ru": "he / she / it → -s: lives."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ you speak English?",
+      "options": [
+        "Do",
+        "Does",
+        "Are"
+      ],
+      "answers": [
+        "Do"
+      ],
+      "hint": {
+        "tr": "Özne you, fiil speak.",
+        "ru": "Подлежащее you, глагол speak."
+      },
+      "why": {
+        "tr": "you ile soru → Do.",
+        "ru": "Вопрос с you → Do."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "My brother ___ eat meat.",
+      "cue": {
+        "tr": "olumsuz, he",
+        "ru": "отрицание, he"
+      },
+      "answers": [
+        "doesn't",
+        "does not"
+      ],
+      "hint": {
+        "tr": "he için olumsuz yardımcı fiil.",
+        "ru": "Отрицательный вспомогательный глагол для he."
+      },
+      "why": {
+        "tr": "he → doesn’t + eat.",
+        "ru": "he → doesn’t + eat."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "He usually goes to work by bus."
+      ],
+      "hint": {
+        "tr": "Sıklık zarfı fiilden önce.",
+        "ru": "Наречие частоты перед глаголом."
+      },
+      "why": {
+        "tr": "He + usually + goes + to work + by bus.",
+        "ru": "He + usually + goes + to work + by bus."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "He doesn’t likes coffee.",
+      "answers": [
+        "He doesn't like coffee.",
+        "He does not like coffee."
+      ],
+      "hint": {
+        "tr": "doesn’t’tan sonra fiil nasıl olur?",
+        "ru": "Какой глагол после doesn’t?"
+      },
+      "why": {
+        "tr": "Yalın fiil: like.",
+        "ru": "Начальная форма: like."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Her sabah çay içerim.",
+        "ru": "Каждое утро я пью чай."
+      },
+      "answers": [
+        "I drink tea every morning.",
+        "Every morning I drink tea."
+      ],
+      "hint": {
+        "tr": "drink tea + every morning.",
+        "ru": "drink tea + every morning."
+      },
+      "why": {
+        "tr": "Alışkanlık → Present Simple.",
+        "ru": "Привычка → Present Simple."
+      }
+    }
+  ]
+}

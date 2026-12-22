@@ -1,0 +1,255 @@
+{
+  "id": "en.a2.countable",
+  "level": "A2",
+  "title": {
+    "tr": "Sayılabilen ve sayılamayan isimler: some, any, much, many",
+    "ru": "Исчисляемые и неисчисляемые: some, any, much, many"
+  },
+  "goal": {
+    "tr": "Miktar sorun ve söyleyin: How much water? How many eggs? There is some milk.",
+    "ru": "Спрашивать и говорить о количестве: How much water? How many eggs? There is some milk."
+  },
+  "explanation": {
+    "tr": [
+      "Sayılabilen isimlerin çoğulu vardır: an apple, two apples. Sayılamayan isimler (water, milk, money, information, advice, bread) çoğul olmaz ve a / an almaz: some water, a piece of advice.",
+      "some genelde olumlu cümlelerde, any olumsuz ve soru cümlelerinde kullanılır: I have some friends. I don’t have any money. Have you got any questions? Rica ve tekliflerde some: Would you like some tea?",
+      "many sayılabilenlerle, much sayılamayanlarla kullanılır: How many books? How much time? a lot of her ikisiyle olur: a lot of people, a lot of water."
+    ],
+    "ru": [
+      "У исчисляемых существительных есть множественное число: an apple, two apples. Неисчисляемые (water, milk, money, information, advice, bread) не имеют множественного числа и не употребляются с a / an: some water, a piece of advice.",
+      "some обычно в утверждении, any — в отрицании и вопросе: I have some friends. I don’t have any money. Have you got any questions? В просьбах и предложениях — some: Would you like some tea?",
+      "many — с исчисляемыми, much — с неисчисляемыми: How many books? How much time? a lot of подходит для обоих: a lot of people, a lot of water."
+    ]
+  },
+  "pattern": {
+    "tr": "sayılabilen: many, a few, How many …? · sayılamayan: much, a little, How much …? · some (olumlu) / any (olumsuz, soru)",
+    "ru": "исчисляемые: many, a few, How many …? · неисчисляемые: much, a little, How much …? · some (утв.) / any (отр., вопрос)"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Anlam",
+        "Sayılabilen",
+        "Sayılamayan"
+      ],
+      "ru": [
+        "Значение",
+        "Исчисляемые",
+        "Неисчисляемые"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "örnek",
+          "ru": "пример"
+        },
+        "apple, book, friend",
+        "water, money, advice"
+      ],
+      [
+        {
+          "tr": "çok",
+          "ru": "много"
+        },
+        "many books",
+        "much money"
+      ],
+      [
+        {
+          "tr": "biraz",
+          "ru": "немного"
+        },
+        "a few books",
+        "a little money"
+      ],
+      [
+        {
+          "tr": "soru",
+          "ru": "вопрос"
+        },
+        "How many books?",
+        "How much money?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "How many eggs do we need?",
+      "tr": "Kaç yumurtaya ihtiyacımız var?",
+      "ru": "Сколько яиц нам нужно?"
+    },
+    {
+      "text": "How much water do you drink a day?",
+      "tr": "Günde ne kadar su içiyorsun?",
+      "ru": "Сколько воды ты пьёшь в день?"
+    },
+    {
+      "text": "I don’t have any money.",
+      "tr": "Hiç param yok.",
+      "ru": "У меня нет денег."
+    },
+    {
+      "text": "There is some milk in the fridge.",
+      "tr": "Buzdolabında biraz süt var.",
+      "ru": "В холодильнике есть немного молока."
+    },
+    {
+      "text": "She gave me some good advice.",
+      "tr": "Bana iyi tavsiyeler verdi.",
+      "ru": "Она дала мне хороший совет."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İsim sayılabilir mi? water → hayır.",
+      "Soru → How much.",
+      "Cümle: How much water do you drink?"
+    ],
+    "ru": [
+      "Исчисляемое ли существительное? water → нет.",
+      "Вопрос → How much.",
+      "Предложение: How much water do you drink?"
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "How much books do you have?",
+      "right": "How many books do you have?",
+      "tr": "books sayılabilir → many.",
+      "ru": "books — исчисляемое → many."
+    },
+    {
+      "wrong": "I need an advice.",
+      "right": "I need some advice.",
+      "tr": "advice sayılamaz, a / an almaz.",
+      "ru": "advice — неисчисляемое, без a / an."
+    },
+    {
+      "wrong": "I don’t have some money.",
+      "right": "I don’t have any money.",
+      "tr": "Olumsuz cümlede any kullanılır.",
+      "ru": "В отрицании используется any."
+    }
+  ],
+  "summary": {
+    "tr": "Sayılabilen: many, a few, How many. Sayılamayan: much, a little, How much. some olumlu, any olumsuz ve soru.",
+    "ru": "Исчисляемые: many, a few, How many. Неисчисляемые: much, a little, How much. some — утверждение, any — отрицание и вопрос."
+  },
+  "requires": [
+    "en.a1.there-is"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "How ___ eggs do we need?",
+      "options": [
+        "many",
+        "much",
+        "any"
+      ],
+      "answers": [
+        "many"
+      ],
+      "hint": {
+        "tr": "eggs sayılabilir.",
+        "ru": "eggs — исчисляемое."
+      },
+      "why": {
+        "tr": "Sayılabilen → many.",
+        "ru": "Исчисляемое → many."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "I don’t have ___ money.",
+      "options": [
+        "any",
+        "some",
+        "many"
+      ],
+      "answers": [
+        "any"
+      ],
+      "hint": {
+        "tr": "Cümle olumsuz, money sayılamaz.",
+        "ru": "Отрицание, money — неисчисляемое."
+      },
+      "why": {
+        "tr": "Olumsuz → any.",
+        "ru": "Отрицание → any."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "How ___ water do you drink a day?",
+      "cue": {
+        "tr": "ne kadar",
+        "ru": "сколько"
+      },
+      "answers": [
+        "much"
+      ],
+      "hint": {
+        "tr": "water sayılamaz.",
+        "ru": "water — неисчисляемое."
+      },
+      "why": {
+        "tr": "Sayılamayan → much.",
+        "ru": "Неисчисляемое → much."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "There is some milk in the fridge."
+      ],
+      "hint": {
+        "tr": "There is, some, isim, yer.",
+        "ru": "There is, some, сущ., место."
+      },
+      "why": {
+        "tr": "There is + some milk + in the fridge.",
+        "ru": "There is + some milk + in the fridge."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I need an advice.",
+      "answers": [
+        "I need some advice.",
+        "I need advice.",
+        "I need a piece of advice."
+      ],
+      "hint": {
+        "tr": "advice sayılabilir mi?",
+        "ru": "advice — исчисляемое?"
+      },
+      "why": {
+        "tr": "Sayılamaz → some advice.",
+        "ru": "Неисчисляемое → some advice."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Kaç kardeşin var?",
+        "ru": "Сколько у тебя братьев и сестёр?"
+      },
+      "answers": [
+        "How many brothers and sisters do you have?",
+        "How many siblings do you have?",
+        "How many brothers and sisters have you got?",
+        "How many siblings have you got?"
+      ],
+      "hint": {
+        "tr": "sayılabilen → How many.",
+        "ru": "исчисляемое → How many."
+      },
+      "why": {
+        "tr": "How many + çoğul isim + do you have?",
+        "ru": "How many + мн. ч. + do you have?"
+      }
+    }
+  ]
+}

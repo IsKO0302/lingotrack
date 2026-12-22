@@ -1,0 +1,261 @@
+{
+  "id": "tr.b1.verbal-nouns",
+  "level": "B1",
+  "title": {
+    "en": "Actions as nouns: -mak, -ma",
+    "ru": "Действие как существительное: -mak, -ma"
+  },
+  "goal": {
+    "en": "Use actions as objects and subjects: Yüzmeyi seviyorum. Senin gelmeni istiyorum.",
+    "ru": "Использовать действия как объект и подлежащее: Yüzmeyi seviyorum. Senin gelmeni istiyorum."
+  },
+  "explanation": {
+    "en": [
+      "The infinitive -mAk can work as a noun and take case suffixes. Before a vowel the k drops: yüzmek → yüzmeyi (accusative), okumaya (dative); the ablative keeps it: gitmekten. Each verb asks for its case: sevmek + -I, başlamak + -A, korkmak + -DAn.",
+      "Some verbs such as istemek (want) and bilmek (know how) take the bare infinitive when the subject is the same: Gitmek istiyorum (I want to go). Yüzmek biliyorum is rare; people say Yüzmeyi biliyorum or Yüzebilirim.",
+      "When the action has another subject, -mA + possessive is used: Senin gelmeni istiyorum (I want you to come), Onun geç kalması beni üzdü (His being late upset me). The case comes after the possessive."
+    ],
+    "ru": [
+      "Инфинитив на -mAk может работать как существительное и принимать падежные аффиксы. Перед гласной k выпадает: yüzmek → yüzmeyi (винительный), okumaya (дательный); в исходном падеже сохраняется: gitmekten. Каждый глагол требует своего падежа: sevmek + -I, başlamak + -A, korkmak + -DAn.",
+      "Некоторые глаголы, например istemek (хотеть), при одном и том же подлежащем берут голый инфинитив: Gitmek istiyorum (Я хочу пойти). Yüzmek biliyorum почти не говорят: говорят Yüzmeyi biliyorum или Yüzebilirim.",
+      "Если у действия другое подлежащее, используется -mA + притяжательный аффикс: Senin gelmeni istiyorum (Я хочу, чтобы ты пришёл), Onun geç kalması beni üzdü (Его опоздание меня расстроило). Падеж ставится после притяжательного аффикса."
+    ]
+  },
+  "pattern": {
+    "en": "same subject: stem + -mAk (+ case: -mAyI, -mAyA, -mAktAn) · other subject: stem + -mA + possessive + case",
+    "ru": "то же подлежащее: основа + -mAk (+ падеж: -mAyI, -mAyA, -mAktAn) · другое подлежащее: основа + -mA + притяж. аффикс + падеж"
+  },
+  "table": {
+    "columns": {
+      "en": [
+        "Verb asks for",
+        "Form",
+        "Example"
+      ],
+      "ru": [
+        "Глагол требует",
+        "Форма",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "en": "sevmek: accusative",
+          "ru": "sevmek: винительный"
+        },
+        "-mAyI",
+        "Yüzmeyi seviyorum."
+      ],
+      [
+        {
+          "en": "başlamak: dative",
+          "ru": "başlamak: дательный"
+        },
+        "-mAyA",
+        "Yağmur yağmaya başladı."
+      ],
+      [
+        {
+          "en": "korkmak: ablative",
+          "ru": "korkmak: исходный"
+        },
+        "-mAktAn",
+        "Uçmaktan korkuyorum."
+      ],
+      [
+        {
+          "en": "istemek: same subject",
+          "ru": "istemek: то же подлежащее"
+        },
+        "-mAk",
+        "Gitmek istiyorum."
+      ],
+      [
+        {
+          "en": "istemek: other subject",
+          "ru": "istemek: другое подлежащее"
+        },
+        "-mA + possessive",
+        "Gelmeni istiyorum."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Kitap okumayı çok seviyorum.",
+      "en": "I love reading books.",
+      "ru": "Я очень люблю читать книги."
+    },
+    {
+      "text": "Yağmur yağmaya başladı.",
+      "en": "It started to rain.",
+      "ru": "Начался дождь."
+    },
+    {
+      "text": "Uçmaktan korkuyorum.",
+      "en": "I am afraid of flying.",
+      "ru": "Я боюсь летать."
+    },
+    {
+      "text": "Senin yarın gelmeni istiyorum.",
+      "en": "I want you to come tomorrow.",
+      "ru": "Я хочу, чтобы ты пришёл завтра."
+    },
+    {
+      "text": "Sigara içmek sağlığa zararlı.",
+      "en": "Smoking is harmful to health.",
+      "ru": "Курить вредно для здоровья."
+    }
+  ],
+  "steps": {
+    "en": [
+      "Find the case the main verb needs: başlamak → dative.",
+      "Take the infinitive and drop k before the vowel: okumak → okuma.",
+      "Add the case: okuma + ya = okumaya başladım (I started reading)."
+    ],
+    "ru": [
+      "Определите падеж, которого требует главный глагол: başlamak → дательный.",
+      "Возьмите инфинитив и уберите k перед гласной: okumak → okuma.",
+      "Добавьте падеж: okuma + ya = okumaya başladım (я начал читать)."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Yüzmekyi seviyorum.",
+      "right": "Yüzmeyi seviyorum.",
+      "en": "Before the vowel of a case the k of -mAk drops.",
+      "ru": "Перед гласной падежа k у -mAk выпадает."
+    },
+    {
+      "wrong": "Senin gelmek istiyorum.",
+      "right": "Senin gelmeni istiyorum.",
+      "en": "With another subject use -mA + possessive + case.",
+      "ru": "При другом подлежащем нужно -mA + притяжательный аффикс + падеж."
+    },
+    {
+      "wrong": "Okumayı başladım.",
+      "right": "Okumaya başladım.",
+      "en": "başlamak takes the dative.",
+      "ru": "başlamak требует дательного падежа."
+    }
+  ],
+  "summary": {
+    "en": "-mAk = to do (as a noun); with a case k drops: -mAyI, -mAyA, but -mAktAn. Another subject: -mA + possessive (gelmeni). The main verb decides the case.",
+    "ru": "-mAk = действие как существительное; с падежом k выпадает: -mAyI, -mAyA, но -mAktAn. Другое подлежащее: -mA + притяжательный аффикс (gelmeni). Падеж определяет главный глагол."
+  },
+  "requires": [
+    "tr.b1.object-participle"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Ben yüz___ çok seviyorum.",
+      "options": [
+        "meyi",
+        "mekten",
+        "meye"
+      ],
+      "answers": [
+        "meyi"
+      ],
+      "hint": {
+        "en": "sevmek takes the accusative.",
+        "ru": "sevmek требует винительного падежа."
+      },
+      "why": {
+        "en": "yüzmek + accusative → yüzmeyi (k drops).",
+        "ru": "yüzmek + винительный → yüzmeyi (k выпадает)."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Yağmur yağ___ başladı.",
+      "options": [
+        "maya",
+        "mayı",
+        "maktan"
+      ],
+      "answers": [
+        "maya"
+      ],
+      "hint": {
+        "en": "başlamak takes the dative.",
+        "ru": "başlamak требует дательного падежа."
+      },
+      "why": {
+        "en": "yağmak + dative → yağmaya başladı.",
+        "ru": "yağmak + дательный → yağmaya başladı."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Senin yarın gel___ istiyorum.",
+      "cue": {
+        "en": "(I want you to come)",
+        "ru": "(хочу, чтобы ты пришёл)"
+      },
+      "answers": [
+        "meni"
+      ],
+      "hint": {
+        "en": "-mA + the possessive of sen + accusative.",
+        "ru": "-mA + притяжательный аффикс sen + винительный."
+      },
+      "why": {
+        "en": "gel + me + n + i = gelmeni.",
+        "ru": "gel + me + n + i = gelmeni."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Kitap okumayı çok seviyorum."
+      ],
+      "hint": {
+        "en": "Object of reading, the action as a noun, “very”, verb.",
+        "ru": "Что читать, действие как существительное, «очень», глагол."
+      },
+      "why": {
+        "en": "Kitap okumayı (reading books) + çok seviyorum.",
+        "ru": "Kitap okumayı (чтение книг) + çok seviyorum."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Yüzmekyi seviyorum.",
+      "answers": [
+        "Yüzmeyi seviyorum.",
+        "Ben yüzmeyi seviyorum."
+      ],
+      "hint": {
+        "en": "What happens to k before a vowel?",
+        "ru": "Что происходит с k перед гласной?"
+      },
+      "why": {
+        "en": "-mAk + -I → -mAyI: yüzmeyi.",
+        "ru": "-mAk + -I → -mAyI: yüzmeyi."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "en": "I am afraid of flying.",
+        "ru": "Я боюсь летать."
+      },
+      "answers": [
+        "Uçmaktan korkuyorum.",
+        "Ben uçmaktan korkuyorum."
+      ],
+      "anyOrder": true,
+      "hint": {
+        "en": "korkmak takes the ablative; uçmak = to fly.",
+        "ru": "korkmak требует исходного падежа; uçmak = летать."
+      },
+      "why": {
+        "en": "uçmak + tan = uçmaktan; korkuyorum = I am afraid.",
+        "ru": "uçmak + tan = uçmaktan; korkuyorum = я боюсь."
+      }
+    }
+  ]
+}

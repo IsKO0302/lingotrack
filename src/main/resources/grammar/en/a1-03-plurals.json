@@ -1,0 +1,249 @@
+{
+  "id": "en.a1.plurals",
+  "level": "A1",
+  "title": {
+    "tr": "Çoğul isimler",
+    "ru": "Множественное число существительных"
+  },
+  "goal": {
+    "tr": "İsimleri çoğul yapın: books, boxes, children, people.",
+    "ru": "Образовывать множественное число: books, boxes, children, people."
+  },
+  "explanation": {
+    "tr": [
+      "Çoğu isim -s alır: book → books, car → cars. -s, -ss, -sh, -ch, -x ile biten isimler -es alır: bus → buses, box → boxes, watch → watches.",
+      "Ünsüz + y ile biten isimlerde y → ies olur: city → cities, baby → babies. Ünlü + y ise sadece -s: day → days, boy → boys. -f / -fe ile biten bazı isimler -ves alır: knife → knives, wife → wives.",
+      "Bazı sık kullanılan isimler düzensizdir: man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice. Sayıdan sonra İngilizcede isim çoğul olur: two books (Türkçede: iki kitap)."
+    ],
+    "ru": [
+      "Большинство существительных получает -s: book → books, car → cars. Слова на -s, -ss, -sh, -ch, -x получают -es: bus → buses, box → boxes, watch → watches.",
+      "У слов на согласную + y: y → ies: city → cities, baby → babies. Если перед y гласная — просто -s: day → days, boy → boys. Некоторые слова на -f / -fe получают -ves: knife → knives, wife → wives.",
+      "Несколько частых слов неправильные: man → men, woman → women, child → children, person → people, foot → feet, tooth → teeth, mouse → mice. После числа больше одного существительное стоит во множественном числе: two books."
+    ]
+  },
+  "pattern": {
+    "tr": "isim + -s · -s, -sh, -ch, -x + -es · ünsüz + y → -ies · düzensiz: men, children, people",
+    "ru": "сущ. + -s · -s, -sh, -ch, -x + -es · согласная + y → -ies · неправильные: men, children, people"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Kural",
+        "Tekil",
+        "Çoğul"
+      ],
+      "ru": [
+        "Правило",
+        "Ед. число",
+        "Мн. число"
+      ]
+    },
+    "rows": [
+      [
+        "+ s",
+        "book, car",
+        "books, cars"
+      ],
+      [
+        "+ es",
+        "bus, box, watch",
+        "buses, boxes, watches"
+      ],
+      [
+        {
+          "tr": "ünsüz + y → ies",
+          "ru": "согласная + y → ies"
+        },
+        "city, baby",
+        "cities, babies"
+      ],
+      [
+        "f / fe → ves",
+        "knife, wife",
+        "knives, wives"
+      ],
+      [
+        {
+          "tr": "düzensiz",
+          "ru": "неправильные"
+        },
+        "man, child, person",
+        "men, children, people"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I have two brothers.",
+      "tr": "İki erkek kardeşim var.",
+      "ru": "У меня два брата."
+    },
+    {
+      "text": "Istanbul and Ankara are big cities.",
+      "tr": "İstanbul ve Ankara büyük şehirlerdir.",
+      "ru": "Стамбул и Анкара — большие города."
+    },
+    {
+      "text": "The children are in the garden.",
+      "tr": "Çocuklar bahçede.",
+      "ru": "Дети в саду."
+    },
+    {
+      "text": "Three women are at the door.",
+      "tr": "Kapıda üç kadın var.",
+      "ru": "У двери три женщины."
+    },
+    {
+      "text": "Put the boxes on the table.",
+      "tr": "Kutuları masanın üstüne koy.",
+      "ru": "Поставь коробки на стол."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İsmin sonuna bakın: box → x.",
+      "x ile biten isimler -es alır.",
+      "box + es = boxes."
+    ],
+    "ru": [
+      "Посмотрите на конец слова: box → x.",
+      "Слова на x получают -es.",
+      "box + es = boxes."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I have three childs.",
+      "right": "I have three children.",
+      "tr": "child düzensizdir: children.",
+      "ru": "child — неправильное: children."
+    },
+    {
+      "wrong": "two citys",
+      "right": "two cities",
+      "tr": "ünsüz + y → ies.",
+      "ru": "согласная + y → ies."
+    },
+    {
+      "wrong": "two book",
+      "right": "two books",
+      "tr": "Birden fazla sayıdan sonra isim çoğul olur.",
+      "ru": "После числа больше одного нужно множественное число."
+    }
+  ],
+  "summary": {
+    "tr": "Genelde -s; -s, -sh, -ch, -x sonrası -es; ünsüz + y → -ies; düzensizleri ezberleyin: men, women, children, people, feet, teeth.",
+    "ru": "Обычно -s; после -s, -sh, -ch, -x — -es; согласная + y → -ies; неправильные запомнить: men, women, children, people, feet, teeth."
+  },
+  "requires": [
+    "en.a1.articles"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Put the ___ on the table.",
+      "options": [
+        "boxes",
+        "boxs",
+        "boxies"
+      ],
+      "answers": [
+        "boxes"
+      ],
+      "hint": {
+        "tr": "box x ile biter.",
+        "ru": "box оканчивается на x."
+      },
+      "why": {
+        "tr": "-x → -es: boxes.",
+        "ru": "-x → -es: boxes."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "The ___ are in the garden.",
+      "options": [
+        "children",
+        "childs",
+        "childrens"
+      ],
+      "answers": [
+        "children"
+      ],
+      "hint": {
+        "tr": "child düzensizdir.",
+        "ru": "child — неправильное слово."
+      },
+      "why": {
+        "tr": "child → children.",
+        "ru": "child → children."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Istanbul and Ankara are big ___.",
+      "cue": {
+        "tr": "city, çoğul",
+        "ru": "city, мн. число"
+      },
+      "answers": [
+        "cities"
+      ],
+      "hint": {
+        "tr": "Ünsüz + y.",
+        "ru": "Согласная + y."
+      },
+      "why": {
+        "tr": "city → cities.",
+        "ru": "city → cities."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Three women are at the door."
+      ],
+      "hint": {
+        "tr": "Sayı, isim, fiil, yer.",
+        "ru": "Число, существительное, глагол, место."
+      },
+      "why": {
+        "tr": "Three + women + are + at the door.",
+        "ru": "Three + women + are + at the door."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I have two book.",
+      "answers": [
+        "I have two books."
+      ],
+      "hint": {
+        "tr": "two’dan sonra isim nasıl olmalı?",
+        "ru": "Каким должно быть слово после two?"
+      },
+      "why": {
+        "tr": "two books.",
+        "ru": "two books."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Üç kadın ve iki erkek",
+        "ru": "три женщины и двое мужчин"
+      },
+      "answers": [
+        "three women and two men"
+      ],
+      "hint": {
+        "tr": "woman → women, man → men.",
+        "ru": "woman → women, man → men."
+      },
+      "why": {
+        "tr": "Her ikisi de düzensiz çoğul.",
+        "ru": "Оба слова имеют неправильное множественное число."
+      }
+    }
+  ]
+}

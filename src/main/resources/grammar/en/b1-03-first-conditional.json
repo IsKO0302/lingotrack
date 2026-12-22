@@ -1,0 +1,245 @@
+{
+  "id": "en.b1.first-conditional",
+  "level": "B1",
+  "title": {
+    "tr": "Gerçek koşul: Zero ve First Conditional",
+    "ru": "Реальное условие: Zero и First Conditional"
+  },
+  "goal": {
+    "tr": "Gerçek ve olası koşulları anlatın: If you heat ice, it melts. If it rains, we will stay at home.",
+    "ru": "Говорить о реальных и вероятных условиях: If you heat ice, it melts. If it rains, we will stay at home."
+  },
+  "explanation": {
+    "tr": [
+      "Zero Conditional, her zaman doğru olan genel gerçekler içindir; iki tarafta da Present Simple kullanılır: If you heat ice, it melts. If I drink coffee at night, I can’t sleep.",
+      "First Conditional, gelecekte gerçekleşmesi olası durumlar içindir: if + Present Simple, sonuç will + fiil: If it rains, we will stay at home. If you study, you will pass. if’li tarafta will kullanılmaz.",
+      "unless = if … not: Unless you hurry, you will miss the bus (= If you don’t hurry …). when, as soon as gibi zaman bağlaçlarından sonra da Present Simple gelir: I will call you when I arrive."
+    ],
+    "ru": [
+      "Zero Conditional — для общих истин и закономерностей; в обеих частях Present Simple: If you heat ice, it melts. If I drink coffee at night, I can’t sleep.",
+      "First Conditional — для вероятных ситуаций в будущем: if + Present Simple, результат — will + глагол: If it rains, we will stay at home. If you study, you will pass. В части с if will не ставится, хотя в русском там будущее время («если пойдёт дождь»).",
+      "unless = if … not: Unless you hurry, you will miss the bus (= If you don’t hurry …). После when, as soon as тоже ставится Present Simple: I will call you when I arrive."
+    ]
+  },
+  "pattern": {
+    "tr": "Zero: if + Present Simple, Present Simple · First: if + Present Simple, will + fiil · unless = if not",
+    "ru": "Zero: if + Present Simple, Present Simple · First: if + Present Simple, will + глагол · unless = if not"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Tür",
+        "Koşul",
+        "Sonuç"
+      ],
+      "ru": [
+        "Тип",
+        "Условие",
+        "Результат"
+      ]
+    },
+    "rows": [
+      [
+        "Zero",
+        "If you heat ice,",
+        "it melts."
+      ],
+      [
+        "First",
+        "If it rains,",
+        "we will stay at home."
+      ],
+      [
+        "First",
+        "Unless you hurry,",
+        "you will miss the bus."
+      ],
+      [
+        {
+          "tr": "zaman",
+          "ru": "время"
+        },
+        "When I arrive,",
+        "I will call you."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "If you heat ice, it melts.",
+      "tr": "Buzu ısıtırsan erir.",
+      "ru": "Если нагреть лёд, он тает."
+    },
+    {
+      "text": "If it rains tomorrow, we will stay at home.",
+      "tr": "Yarın yağmur yağarsa evde kalacağız.",
+      "ru": "Если завтра пойдёт дождь, мы останемся дома."
+    },
+    {
+      "text": "If you study hard, you will pass the exam.",
+      "tr": "Çok çalışırsan sınavı geçersin.",
+      "ru": "Если будешь усердно заниматься, сдашь экзамен."
+    },
+    {
+      "text": "Unless you hurry, you will miss the bus.",
+      "tr": "Acele etmezsen otobüsü kaçıracaksın.",
+      "ru": "Если не поторопишься, опоздаешь на автобус."
+    },
+    {
+      "text": "I will call you when I arrive.",
+      "tr": "Varınca seni arayacağım.",
+      "ru": "Я позвоню тебе, когда приеду."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Durum gelecekte olası mı? Evet → First.",
+      "if’li tarafta Present Simple: If it rains,",
+      "Sonuçta will: we will stay at home."
+    ],
+    "ru": [
+      "Ситуация вероятна в будущем? Да → First.",
+      "В части с if — Present Simple: If it rains,",
+      "В результате will: we will stay at home."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "If it will rain, we will stay at home.",
+      "right": "If it rains, we will stay at home.",
+      "tr": "if’li tarafta will kullanılmaz.",
+      "ru": "В части с if will не используется."
+    },
+    {
+      "wrong": "Unless you don’t hurry, you will be late.",
+      "right": "Unless you hurry, you will be late.",
+      "tr": "unless zaten olumsuzdur.",
+      "ru": "unless уже содержит отрицание."
+    },
+    {
+      "wrong": "I will call you when I will arrive.",
+      "right": "I will call you when I arrive.",
+      "tr": "when’den sonra Present Simple.",
+      "ru": "После when — Present Simple."
+    }
+  ],
+  "summary": {
+    "tr": "Genel gerçek: if + Present, Present. Olası gelecek: if + Present, will + fiil. unless = if not. when / as soon as + Present.",
+    "ru": "Общая истина: if + Present, Present. Вероятное будущее: if + Present, will + глагол. unless = if not. when / as soon as + Present."
+  },
+  "requires": [
+    "en.a2.future"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "If it ___ tomorrow, we will stay at home.",
+      "options": [
+        "rains",
+        "will rain",
+        "rained"
+      ],
+      "answers": [
+        "rains"
+      ],
+      "hint": {
+        "tr": "if’li taraf.",
+        "ru": "Часть с if."
+      },
+      "why": {
+        "tr": "if + Present Simple: rains.",
+        "ru": "if + Present Simple: rains."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "If you heat ice, it ___.",
+      "options": [
+        "melts",
+        "will melt",
+        "melted"
+      ],
+      "answers": [
+        "melts"
+      ],
+      "hint": {
+        "tr": "Genel bir gerçek.",
+        "ru": "Общая истина."
+      },
+      "why": {
+        "tr": "Zero Conditional → Present Simple.",
+        "ru": "Zero Conditional → Present Simple."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "___ you hurry, you will miss the bus.",
+      "cue": {
+        "tr": "if not",
+        "ru": "если не"
+      },
+      "answers": [
+        "Unless"
+      ],
+      "hint": {
+        "tr": "if … not anlamında tek kelime.",
+        "ru": "Одно слово со значением if … not."
+      },
+      "why": {
+        "tr": "unless = if not.",
+        "ru": "unless = if not."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "If you study hard, you will pass the exam."
+      ],
+      "hint": {
+        "tr": "Koşul, virgül, sonuç.",
+        "ru": "Условие, запятая, результат."
+      },
+      "why": {
+        "tr": "If you study hard + you will pass the exam.",
+        "ru": "If you study hard + you will pass the exam."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I will call you when I will arrive.",
+      "answers": [
+        "I will call you when I arrive.",
+        "I'll call you when I arrive."
+      ],
+      "hint": {
+        "tr": "when’den sonra hangi zaman?",
+        "ru": "Какое время после when?"
+      },
+      "why": {
+        "tr": "when + Present Simple.",
+        "ru": "when + Present Simple."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Yarın yağmur yağarsa evde kalacağız.",
+        "ru": "Если завтра пойдёт дождь, мы останемся дома."
+      },
+      "answers": [
+        "If it rains tomorrow, we will stay at home.",
+        "If it rains tomorrow, we'll stay at home.",
+        "We will stay at home if it rains tomorrow.",
+        "We'll stay at home if it rains tomorrow."
+      ],
+      "hint": {
+        "tr": "if + rains, will + stay.",
+        "ru": "if + rains, will + stay."
+      },
+      "why": {
+        "tr": "First Conditional.",
+        "ru": "First Conditional."
+      }
+    }
+  ]
+}

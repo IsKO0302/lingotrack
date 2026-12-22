@@ -1,0 +1,250 @@
+{
+  "id": "ru.b2.word-order",
+  "level": "B2",
+  "title": {
+    "tr": "Kelime sırası ve vurgu",
+    "en": "Word order and emphasis"
+  },
+  "goal": {
+    "tr": "Kelime sırasıyla yeni bilgiyi vurgulayın: В комнату вошла девушка. Девушка вошла в комнату.",
+    "en": "Use word order to stress new information: В комнату вошла девушка. Девушка вошла в комнату."
+  },
+  "explanation": {
+    "tr": [
+      "Rusçada hâl ekleri görevleri gösterdiği için kelime sırası serbesttir, ama anlamsız değildir. Genel kural: bilinen bilgi (konu) başta, yeni bilgi (odak) sonda gelir.",
+      "Девушка вошла в комнату — kız biliniyor, yeni bilgi nereye girdiği. В комнату вошла девушка — oda biliniyor, yeni bilgi kimin girdiği (Odaya bir kız girdi). Rusçada tanımlık olmadığı için bu fark İngilizcede a / the ile karşılanır.",
+      "Soru kelimesine cevap genelde sonda gelir: Кто звонил? — Звонил Иван. Когда приедет мама? — Мама приедет завтра. Sıfat isimden önce gelir; ters sıra şiirsel veya vurguludur."
+    ],
+    "en": [
+      "Because case endings show grammatical roles, Russian word order is free, but not meaningless. General rule: known information (the topic) comes first, new information (the focus) comes last.",
+      "Девушка вошла в комнату — the girl is known; the new information is where she went (The girl came into the room). В комнату вошла девушка — the room is known; the new information is who came in (A girl came into the room). English shows this with a / the; Russian uses word order.",
+      "The answer to a question word usually comes last: Кто звонил? — Звонил Иван. Когда приедет мама? — Мама приедет завтра. Adjectives come before the noun; the reverse order is poetic or emphatic."
+    ]
+  },
+  "pattern": {
+    "tr": "bilinen (konu) → yeni (odak) · Кто? → … + kim (sonda) · tanımlık yerine sıra",
+    "en": "known (topic) → new (focus) · Кто? → … + who (at the end) · word order instead of articles"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Cümle",
+        "Yeni bilgi",
+        "İngilizce karşılığı"
+      ],
+      "en": [
+        "Sentence",
+        "New information",
+        "English equivalent"
+      ]
+    },
+    "rows": [
+      [
+        "Девушка вошла в комнату.",
+        {
+          "tr": "nereye",
+          "en": "where"
+        },
+        "The girl came into the room."
+      ],
+      [
+        "В комнату вошла девушка.",
+        {
+          "tr": "kim",
+          "en": "who"
+        },
+        "A girl came into the room."
+      ],
+      [
+        "Иван звонил вчера.",
+        {
+          "tr": "ne zaman",
+          "en": "when"
+        },
+        "Ivan called yesterday."
+      ],
+      [
+        "Вчера звонил Иван.",
+        {
+          "tr": "kim",
+          "en": "who"
+        },
+        "It was Ivan who called yesterday."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "В комнату вошла девушка.",
+      "tr": "Odaya bir kız girdi.",
+      "en": "A girl came into the room."
+    },
+    {
+      "text": "Девушка вошла в комнату.",
+      "tr": "Kız odaya girdi.",
+      "en": "The girl came into the room."
+    },
+    {
+      "text": "Кто звонил? — Звонил Иван.",
+      "tr": "Kim aradı? — İvan aradı.",
+      "en": "Who called? — Ivan did."
+    },
+    {
+      "text": "Мама приедет завтра.",
+      "tr": "Annem yarın gelecek.",
+      "en": "Mum is coming tomorrow."
+    },
+    {
+      "text": "На столе лежит книга.",
+      "tr": "Masanın üstünde bir kitap duruyor.",
+      "en": "There is a book on the table."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Soru: Что лежит на столе? Yeni bilgi: книга.",
+      "Bilinen (на столе) başa.",
+      "Yeni (книга) sona: На столе лежит книга."
+    ],
+    "en": [
+      "Question: Что лежит на столе? New: книга.",
+      "Known (на столе) first.",
+      "New (книга) last: На столе лежит книга."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Кто звонил? — Иван звонил вчера утром по телефону.",
+      "right": "Кто звонил? — Звонил Иван.",
+      "tr": "Soru kelimesinin cevabı sonda ve kısa.",
+      "en": "The answer to the question word goes last."
+    },
+    {
+      "wrong": "Книга лежит на столе. (Masada ne var sorusuna cevap)",
+      "right": "На столе лежит книга.",
+      "tr": "Yeni bilgi (книга) sona gelir.",
+      "en": "New information (книга) goes last."
+    },
+    {
+      "wrong": "Когда приедет мама? — Завтра мама приедет.",
+      "right": "Когда приедет мама? — Мама приедет завтра.",
+      "tr": "Sorulan zaman sona.",
+      "en": "The time asked about goes last."
+    }
+  ],
+  "summary": {
+    "tr": "Bilinen başta, yeni sonda. Soru kelimesinin cevabı sona. Sıra a / the farkını taşır.",
+    "en": "Known first, new last. The answer to the question word goes last. Order carries the a / the difference."
+  },
+  "requires": [
+    "ru.b2.reported-speech"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Что лежит на столе? — ___",
+      "options": [
+        "На столе лежит книга.",
+        "Книга лежит на столе.",
+        "Лежит книга на столе."
+      ],
+      "answers": [
+        "На столе лежит книга."
+      ],
+      "hint": {
+        "tr": "Yeni bilgi: книга.",
+        "en": "New information: книга."
+      },
+      "why": {
+        "tr": "Yeni bilgi sonda.",
+        "en": "New information last."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Кто приедет завтра? — ___",
+      "options": [
+        "Завтра приедет мама.",
+        "Мама приедет завтра.",
+        "Приедет мама завтра."
+      ],
+      "answers": [
+        "Завтра приедет мама."
+      ],
+      "hint": {
+        "tr": "Yeni bilgi: kim geliyor.",
+        "en": "New information: who is coming."
+      },
+      "why": {
+        "tr": "Kişi (мама) sona: Завтра приедет мама.",
+        "en": "The person (мама) goes last: Завтра приедет мама."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Когда приедет мама? — Мама приедет ___.",
+      "cue": {
+        "tr": "yarın",
+        "en": "tomorrow"
+      },
+      "answers": [
+        "завтра"
+      ],
+      "hint": {
+        "tr": "Sorulan zaman.",
+        "en": "The time asked about."
+      },
+      "why": {
+        "tr": "Sonda: завтра.",
+        "en": "Last: завтра."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "В комнату вошла девушка."
+      ],
+      "hint": {
+        "tr": "Bilinen yer başta, yeni kişi sonda.",
+        "en": "Known place first, new person last."
+      },
+      "why": {
+        "tr": "В комнату + вошла + девушка.",
+        "en": "В комнату + вошла + девушка."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Когда приедет мама? — Завтра мама приедет.",
+      "answers": [
+        "Когда приедет мама? — Мама приедет завтра."
+      ],
+      "hint": {
+        "tr": "Yeni bilgi nerede olmalı?",
+        "en": "Where should the new information be?"
+      },
+      "why": {
+        "tr": "Sonda: завтра.",
+        "en": "Last: завтра."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Odaya bir kız girdi.",
+        "en": "A girl came into the room."
+      },
+      "answers": [
+        "В комнату вошла девушка."
+      ],
+      "hint": {
+        "tr": "Yeni kişi (bir kız) sona.",
+        "en": "The new person (a girl) last."
+      },
+      "why": {
+        "tr": "в комнату + вошла + девушка.",
+        "en": "в комнату + вошла + девушка."
+      }
+    }
+  ]
+}

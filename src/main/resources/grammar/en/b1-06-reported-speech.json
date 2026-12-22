@@ -1,0 +1,247 @@
+{
+  "id": "en.b1.reported-speech",
+  "level": "B1",
+  "title": {
+    "tr": "Dolaylı anlatım: Reported Speech",
+    "ru": "Косвенная речь: Reported Speech"
+  },
+  "goal": {
+    "tr": "Başkasının sözlerini aktarın: She said that she was tired. He asked me where I lived.",
+    "ru": "Передавать чужие слова: She said that she was tired. He asked me where I lived."
+  },
+  "explanation": {
+    "tr": [
+      "Aktarma fiili geçmişteyse (said, told), aktarılan cümlenin zamanı genelde bir adım geriye gider: “I am tired” → She said (that) she was tired. “I will help” → He said he would help. “I saw it” → She said she had seen it.",
+      "say + (that) …, tell + kişi + (that) …: She said that … / She told me that … (not: She said me). Zamirler ve zaman ifadeleri de değişir: today → that day, tomorrow → the next day, here → there.",
+      "Dolaylı sorularda soru sırası kullanılmaz, cümle düz sıradadır: “Where do you live?” → He asked me where I lived. Evet / hayır sorularında if veya whether: “Are you busy?” → She asked if I was busy. Rica ve emirler: tell / ask + kişi + to + fiil: He told me to wait."
+    ],
+    "ru": [
+      "Если глагол передачи стоит в прошедшем (said, told), время передаваемой фразы обычно сдвигается на шаг назад: “I am tired” → She said (that) she was tired. “I will help” → He said he would help. “I saw it” → She said she had seen it. В русском такого сдвига нет: «Она сказала, что устала».",
+      "say + (that) …, tell + кому + (that) …: She said that … / She told me that … (а не She said me). Меняются и местоимения и обстоятельства времени: today → that day, tomorrow → the next day, here → there.",
+      "В косвенном вопросе прямой порядок слов, а не вопросительный: “Where do you live?” → He asked me where I lived. Общие вопросы — через if или whether: “Are you busy?” → She asked if I was busy. Просьбы и приказы: tell / ask + кого + to + глагол: He told me to wait."
+    ]
+  },
+  "pattern": {
+    "tr": "said (that) + zaman geri kayar · told + kişi + (that) … · asked + soru kelimesi / if + düz sıra · told / asked + kişi + to + fiil",
+    "ru": "said (that) + сдвиг времени · told + кому + (that) … · asked + вопросительное слово / if + прямой порядок · told / asked + кого + to + глагол"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Doğrudan",
+        "Dolaylı"
+      ],
+      "ru": [
+        "Прямая речь",
+        "Косвенная речь"
+      ]
+    },
+    "rows": [
+      [
+        "“I am tired.”",
+        "She said she was tired."
+      ],
+      [
+        "“I will call you.”",
+        "He said he would call me."
+      ],
+      [
+        "“We saw the film.”",
+        "They said they had seen the film."
+      ],
+      [
+        "“Where do you live?”",
+        "He asked where I lived."
+      ],
+      [
+        "“Are you busy?”",
+        "She asked if I was busy."
+      ],
+      [
+        "“Wait!”",
+        "He told me to wait."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "She said that she was tired.",
+      "tr": "Yorgun olduğunu söyledi.",
+      "ru": "Она сказала, что устала."
+    },
+    {
+      "text": "He told me he would call me later.",
+      "tr": "Bana daha sonra arayacağını söyledi.",
+      "ru": "Он сказал мне, что позвонит позже."
+    },
+    {
+      "text": "They asked me where I lived.",
+      "tr": "Bana nerede yaşadığımı sordular.",
+      "ru": "Они спросили меня, где я живу."
+    },
+    {
+      "text": "She asked if I was busy.",
+      "tr": "Meşgul olup olmadığımı sordu.",
+      "ru": "Она спросила, занят ли я."
+    },
+    {
+      "text": "The teacher told us to open our books.",
+      "tr": "Öğretmen bize kitaplarımızı açmamızı söyledi.",
+      "ru": "Учитель велел нам открыть книги."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Doğrudan cümle: “I am hungry.”",
+      "Zamanı geriye kaydırın: am → was; zamiri değiştirin: I → he.",
+      "Aktarın: He said he was hungry."
+    ],
+    "ru": [
+      "Прямая речь: “I am hungry.”",
+      "Сдвиньте время: am → was; замените местоимение: I → he.",
+      "Передайте: He said he was hungry."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "She said me that she was tired.",
+      "right": "She told me that she was tired.",
+      "tr": "Kişi söylenecekse told kullanılır.",
+      "ru": "Если указан адресат — told."
+    },
+    {
+      "wrong": "He asked me where did I live.",
+      "right": "He asked me where I lived.",
+      "tr": "Dolaylı soruda düz sıra kullanılır.",
+      "ru": "В косвенном вопросе прямой порядок слов."
+    },
+    {
+      "wrong": "He told me wait.",
+      "right": "He told me to wait.",
+      "tr": "Emir aktarılırken to + fiil gerekir.",
+      "ru": "При передаче приказа нужен to + глагол."
+    }
+  ],
+  "summary": {
+    "tr": "said / told: zaman bir adım geri. Dolaylı soru: asked + wh- / if + düz sıra. Emir: told + kişi + to + fiil.",
+    "ru": "said / told: время на шаг назад. Косвенный вопрос: asked + wh- / if + прямой порядок. Приказ: told + кого + to + глагол."
+  },
+  "requires": [
+    "en.b1.perfect-vs-past"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "“I am tired.” → She said that she ___ tired.",
+      "options": [
+        "was",
+        "is",
+        "has been"
+      ],
+      "answers": [
+        "was"
+      ],
+      "hint": {
+        "tr": "said geçmiştedir.",
+        "ru": "said — в прошедшем времени."
+      },
+      "why": {
+        "tr": "am → was.",
+        "ru": "am → was."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "She ___ me that she was busy.",
+      "options": [
+        "told",
+        "said",
+        "asked"
+      ],
+      "answers": [
+        "told"
+      ],
+      "hint": {
+        "tr": "Kişi (me) belirtilmiş.",
+        "ru": "Указан адресат (me)."
+      },
+      "why": {
+        "tr": "told + kişi.",
+        "ru": "told + адресат."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "“Wait!” → He told me ___ wait.",
+      "cue": {
+        "tr": "emir",
+        "ru": "приказ"
+      },
+      "answers": [
+        "to"
+      ],
+      "hint": {
+        "tr": "told + kişi + ? + fiil.",
+        "ru": "told + кого + ? + глагол."
+      },
+      "why": {
+        "tr": "told me to wait.",
+        "ru": "told me to wait."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "They asked me where I lived."
+      ],
+      "hint": {
+        "tr": "asked + kişi + soru kelimesi + düz sıra.",
+        "ru": "asked + кого + вопр. слово + прямой порядок."
+      },
+      "why": {
+        "tr": "They asked me + where + I lived.",
+        "ru": "They asked me + where + I lived."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "He asked me where did I live.",
+      "answers": [
+        "He asked me where I lived."
+      ],
+      "hint": {
+        "tr": "Dolaylı soruda sıra nasıl?",
+        "ru": "Какой порядок в косвенном вопросе?"
+      },
+      "why": {
+        "tr": "Düz sıra: where I lived.",
+        "ru": "Прямой порядок: where I lived."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Meşgul olup olmadığımı sordu.",
+        "ru": "Она спросила, занят ли я."
+      },
+      "answers": [
+        "She asked if I was busy.",
+        "She asked whether I was busy.",
+        "She asked me if I was busy.",
+        "She asked me whether I was busy.",
+        "He asked if I was busy.",
+        "He asked whether I was busy.",
+        "He asked me if I was busy.",
+        "He asked me whether I was busy."
+      ],
+      "hint": {
+        "tr": "asked + if + I was busy.",
+        "ru": "asked + if + I was busy."
+      },
+      "why": {
+        "tr": "Evet / hayır sorusu → if / whether.",
+        "ru": "Общий вопрос → if / whether."
+      }
+    }
+  ]
+}

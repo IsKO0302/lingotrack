@@ -1,0 +1,253 @@
+{
+  "id": "ru.a1.gender",
+  "level": "A1",
+  "title": {
+    "tr": "İsimlerin cinsiyeti: он, она, оно",
+    "en": "Noun gender: он, она, оно"
+  },
+  "goal": {
+    "tr": "İsmin cinsiyetini sonundan tanıyın: стол — он, книга — она, окно — оно.",
+    "en": "Tell a noun’s gender from its ending: стол — он, книга — она, окно — оно."
+  },
+  "explanation": {
+    "tr": [
+      "Rusçada her ismin bir cinsiyeti vardır: eril (он), dişil (она) veya nötr (оно). Türkçede böyle bir ayrım yoktur, ama Rusçada sıfatlar, zamirler ve geçmiş zaman fiilleri cinsiyete göre değişir.",
+      "Cinsiyet çoğu zaman sondan anlaşılır: ünsüz veya -й → eril (стол, дом, музей); -а, -я → dişil (книга, неделя); -о, -е → nötr (окно, море).",
+      "-ь ile biten isimler eril (день, словарь) veya dişil (ночь, дверь) olabilir; sözlükle öğrenilmelidir. Erkekleri gösteren -а / -я ile biten isimler erildir: папа, дядя, Саша (erkek)."
+    ],
+    "en": [
+      "Every Russian noun has a gender: masculine (он), feminine (она) or neuter (оно). Grammatical gender is not just about people: adjectives, pronouns and past-tense verbs change with it.",
+      "Gender is usually shown by the ending: a consonant or -й → masculine (стол, дом, музей); -а, -я → feminine (книга, неделя); -о, -е → neuter (окно, море).",
+      "Nouns ending in -ь can be masculine (день, словарь) or feminine (ночь, дверь); learn them with the dictionary. Nouns for men ending in -а / -я are masculine: папа, дядя, Саша (a man)."
+    ]
+  },
+  "pattern": {
+    "tr": "ünsüz / -й → он · -а / -я → она · -о / -е → оно · -ь → sözlükten",
+    "en": "consonant / -й → он · -а / -я → она · -о / -е → оно · -ь → check the dictionary"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Cinsiyet",
+        "Son",
+        "Örnek"
+      ],
+      "en": [
+        "Gender",
+        "Ending",
+        "Examples"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "eril (он)",
+          "en": "masculine (он)"
+        },
+        {
+          "tr": "ünsüz, -й",
+          "en": "consonant, -й"
+        },
+        "стол, дом, музей"
+      ],
+      [
+        {
+          "tr": "dişil (она)",
+          "en": "feminine (она)"
+        },
+        "-а, -я",
+        "книга, мама, неделя"
+      ],
+      [
+        {
+          "tr": "nötr (оно)",
+          "en": "neuter (оно)"
+        },
+        "-о, -е",
+        "окно, море, письмо"
+      ],
+      [
+        {
+          "tr": "eril veya dişil",
+          "en": "masc. or fem."
+        },
+        "-ь",
+        "день (он), ночь (она)"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Это стол. Он большой.",
+      "tr": "Bu bir masa. O büyük.",
+      "en": "This is a table. It is big."
+    },
+    {
+      "text": "Где книга? Вот она.",
+      "tr": "Kitap nerede? İşte orada.",
+      "en": "Where is the book? Here it is."
+    },
+    {
+      "text": "Это окно. Оно открыто.",
+      "tr": "Bu bir pencere. Açık.",
+      "en": "This is a window. It is open."
+    },
+    {
+      "text": "Это мой папа.",
+      "tr": "Bu benim babam.",
+      "en": "This is my dad."
+    },
+    {
+      "text": "Ночь тёмная.",
+      "tr": "Gece karanlık.",
+      "en": "The night is dark."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İsmin son harfine bakın: письмо → -о.",
+      "-о → nötr.",
+      "Zamir: оно. Где письмо? Вот оно."
+    ],
+    "en": [
+      "Look at the last letter: письмо → -о.",
+      "-о → neuter.",
+      "Pronoun: оно. Где письмо? Вот оно."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Где книга? Вот он.",
+      "right": "Где книга? Вот она.",
+      "tr": "книга -а ile biter → dişil → она.",
+      "en": "книга ends in -а → feminine → она."
+    },
+    {
+      "wrong": "Это окно. Она большая.",
+      "right": "Это окно. Оно большое.",
+      "tr": "окно -о ile biter → nötr.",
+      "en": "окно ends in -о → neuter."
+    },
+    {
+      "wrong": "Папа дома? Да, она дома.",
+      "right": "Папа дома? Да, он дома.",
+      "tr": "папа bir erkektir → он.",
+      "en": "папа is a man → он."
+    }
+  ],
+  "summary": {
+    "tr": "Ünsüz / -й → он; -а / -я → она; -о / -е → оно; -ь → ezberle. Erkekler -а ile bitse de он.",
+    "en": "Consonant / -й → он; -а / -я → она; -о / -е → оно; -ь → learn it. Men are он even with -а."
+  },
+  "requires": [
+    "ru.a1.alphabet"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Где книга? Вот ___.",
+      "options": [
+        "она",
+        "он",
+        "оно"
+      ],
+      "answers": [
+        "она"
+      ],
+      "hint": {
+        "tr": "книга -а ile biter.",
+        "en": "книга ends in -а."
+      },
+      "why": {
+        "tr": "-а → dişil → она.",
+        "en": "-а → feminine → она."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Это окно. ___ большое.",
+      "options": [
+        "Оно",
+        "Он",
+        "Она"
+      ],
+      "answers": [
+        "Оно"
+      ],
+      "hint": {
+        "tr": "окно -о ile biter.",
+        "en": "окно ends in -о."
+      },
+      "why": {
+        "tr": "-о → nötr → оно.",
+        "en": "-о → neuter → оно."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Папа дома? Да, ___ дома.",
+      "cue": {
+        "tr": "papa için zamir",
+        "en": "pronoun for папа"
+      },
+      "answers": [
+        "он"
+      ],
+      "hint": {
+        "tr": "папа bir erkektir.",
+        "en": "папа is a man."
+      },
+      "why": {
+        "tr": "Erkek → он.",
+        "en": "A man → он."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Это стол. Он большой."
+      ],
+      "hint": {
+        "tr": "İki cümle: Это + isim. Zamir + sıfat.",
+        "en": "Two sentences: Это + noun. Pronoun + adjective."
+      },
+      "why": {
+        "tr": "стол → он; большой = büyük / big.",
+        "en": "стол → он; большой = big."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Где книга? Вот он.",
+      "answers": [
+        "Где книга? Вот она."
+      ],
+      "hint": {
+        "tr": "книга’nın cinsiyeti?",
+        "en": "What gender is книга?"
+      },
+      "why": {
+        "tr": "Dişil → она.",
+        "en": "Feminine → она."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Deniz nerede? İşte orada.",
+        "en": "Where is the sea? There it is."
+      },
+      "answers": [
+        "Где море? Вот оно."
+      ],
+      "hint": {
+        "tr": "море -е ile biter.",
+        "en": "море ends in -е."
+      },
+      "why": {
+        "tr": "-е → nötr → оно.",
+        "en": "-е → neuter → оно."
+      }
+    }
+  ]
+}

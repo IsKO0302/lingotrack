@@ -1,0 +1,244 @@
+{
+  "id": "ru.b2.passive-participles",
+  "level": "B2",
+  "title": {
+    "tr": "Edilgen ortaçlar: прочитанная книга, дверь закрыта",
+    "en": "Passive participles: прочитанная книга, дверь закрыта"
+  },
+  "goal": {
+    "tr": "Edilgen ortaçları kullanın: прочитанная книга, Магазин закрыт. Дом построен в 1900 году.",
+    "en": "Use passive participles: прочитанная книга, Магазин закрыт. Дом построен в 1900 году."
+  },
+  "explanation": {
+    "tr": [
+      "Geçmiş edilgen ortaç (страдательное причастие) üzerinde eylem yapılmış şeyi tanımlar ve çoğunlukla СВ fiillerden yapılır: -ать / -ять → -анный / -янный (прочитать → прочитанный, написать → написанный); -ить → -енный (купить → купленный, решить → решённый); bazı fiiller -тый (открыть → открытый, закрыть → закрытый).",
+      "Uzun biçim sıfat gibi ismin önüne gelir: прочитанная книга (okunmuş kitap). Kısa biçim yüklem olarak kullanılır ve tek н ile yazılır: Книга прочитана. Магазин закрыт. Письмо написано. Дома построены.",
+      "Kısa biçimle edilgen cümle kurulur; zaman быть ile verilir: Дом был построен в 1900 году. Работа будет закончена завтра. Yapan araç hâlinde: Роман написан Толстым."
+    ],
+    "en": [
+      "The past passive participle describes something an action was done to and is mostly formed from perfective verbs: -ать / -ять → -анный / -янный (прочитать → прочитанный, написать → написанный); -ить → -енный (купить → купленный, решить → решённый); some verbs take -тый (открыть → открытый, закрыть → закрытый).",
+      "The long form goes before the noun like an adjective: прочитанная книга (a book that has been read). The short form is the predicate and has a single н: Книга прочитана. Магазин закрыт. Письмо написано. Дома построены.",
+      "The short form makes passive sentences; tense comes from быть: Дом был построен в 1900 году. Работа будет закончена завтра. The doer is instrumental: Роман написан Толстым."
+    ]
+  },
+  "pattern": {
+    "tr": "uzun: -анный / -енный / -тый + isim · kısa: -ан(а), -ен(а), -т(а) + (был / будет) · yapan: araç hâli",
+    "en": "long: -анный / -енный / -тый + noun · short: -ан(а), -ен(а), -т(а) + (был / будет) · doer: instrumental"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Fiil",
+        "Uzun",
+        "Kısa (он / она / оно / они)"
+      ],
+      "en": [
+        "Verb",
+        "Long",
+        "Short (он / она / оно / они)"
+      ]
+    },
+    "rows": [
+      [
+        "прочитать",
+        "прочитанный",
+        "прочитан / прочитана / прочитано / прочитаны"
+      ],
+      [
+        "написать",
+        "написанный",
+        "написан / написана / написано / написаны"
+      ],
+      [
+        "построить",
+        "построенный",
+        "построен / построена / построено / построены"
+      ],
+      [
+        "закрыть",
+        "закрытый",
+        "закрыт / закрыта / закрыто / закрыты"
+      ],
+      [
+        "решить",
+        "решённый",
+        "решён / решена / решено / решены"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Это прочитанная книга.",
+      "tr": "Bu okunmuş bir kitap.",
+      "en": "This is a book that has been read."
+    },
+    {
+      "text": "Магазин закрыт.",
+      "tr": "Mağaza kapalı.",
+      "en": "The shop is closed."
+    },
+    {
+      "text": "Этот дом был построен в 1900 году.",
+      "tr": "Bu ev 1900 yılında yapıldı.",
+      "en": "This house was built in 1900."
+    },
+    {
+      "text": "Роман «Война и мир» написан Толстым.",
+      "tr": "“Savaş ve Barış” romanı Tolstoy tarafından yazıldı.",
+      "en": "The novel War and Peace was written by Tolstoy."
+    },
+    {
+      "text": "Задача решена.",
+      "tr": "Problem çözüldü.",
+      "en": "The problem has been solved."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Kısa mı uzun mu? Yüklem → kısa.",
+      "Cinsiyet: дверь → dişil → -а.",
+      "Дверь закрыта."
+    ],
+    "en": [
+      "Short or long? Predicate → short.",
+      "Gender: дверь → feminine → -а.",
+      "Дверь закрыта."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Книга прочитанна.",
+      "right": "Книга прочитана.",
+      "tr": "Kısa biçimde tek н.",
+      "en": "Short form has one н."
+    },
+    {
+      "wrong": "Дверь закрыт.",
+      "right": "Дверь закрыта.",
+      "tr": "дверь dişil → закрыта.",
+      "en": "дверь is feminine → закрыта."
+    },
+    {
+      "wrong": "Роман написан от Толстого.",
+      "right": "Роман написан Толстым.",
+      "tr": "Yapan araç hâlinde.",
+      "en": "The doer is instrumental."
+    }
+  ],
+  "summary": {
+    "tr": "Uzun: -нный / -тый + isim. Kısa: -н(а) / -т(а) yüklem, tek н. Zaman: был / будет. Yapan: araç hâli.",
+    "en": "Long: -нный / -тый + noun. Short: -н(а) / -т(а) as predicate, one н. Tense: был / будет. Doer: instrumental."
+  },
+  "requires": [
+    "ru.b2.active-participles"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Дверь ___.",
+      "options": [
+        "закрыта",
+        "закрыт",
+        "закрытая"
+      ],
+      "answers": [
+        "закрыта"
+      ],
+      "hint": {
+        "tr": "Yüklem, dişil.",
+        "en": "Predicate, feminine."
+      },
+      "why": {
+        "tr": "Kısa dişil: закрыта.",
+        "en": "Short feminine: закрыта."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Этот дом был ___ в 1900 году.",
+      "options": [
+        "построен",
+        "построенный",
+        "построена"
+      ],
+      "answers": [
+        "построен"
+      ],
+      "hint": {
+        "tr": "дом eril, yüklem.",
+        "en": "дом is masculine, predicate."
+      },
+      "why": {
+        "tr": "Kısa eril: построен.",
+        "en": "Short masculine: построен."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Роман написан ___.",
+      "cue": {
+        "tr": "Толстой, yapan",
+        "en": "Толстой, doer"
+      },
+      "answers": [
+        "Толстым"
+      ],
+      "hint": {
+        "tr": "Yapan hangi hâlde?",
+        "en": "Which case for the doer?"
+      },
+      "why": {
+        "tr": "Araç hâli: Толстым.",
+        "en": "Instrumental: Толстым."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Работа будет закончена завтра."
+      ],
+      "hint": {
+        "tr": "Özne, будет, kısa ortaç, zaman.",
+        "en": "Subject, будет, short participle, time."
+      },
+      "why": {
+        "tr": "Работа + будет закончена + завтра.",
+        "en": "Работа + будет закончена + завтра."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Книга прочитанна.",
+      "answers": [
+        "Книга прочитана."
+      ],
+      "hint": {
+        "tr": "Kısa biçimde kaç н?",
+        "en": "How many н in the short form?"
+      },
+      "why": {
+        "tr": "Tek н: прочитана.",
+        "en": "One н: прочитана."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Problem çözüldü.",
+        "en": "The problem has been solved."
+      },
+      "answers": [
+        "Задача решена.",
+        "Проблема решена."
+      ],
+      "hint": {
+        "tr": "решить → решена (dişil).",
+        "en": "решить → решена (feminine)."
+      },
+      "why": {
+        "tr": "Kısa edilgen ortaç.",
+        "en": "Short passive participle."
+      }
+    }
+  ]
+}

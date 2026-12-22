@@ -1,0 +1,259 @@
+{
+  "id": "en.a2.obligation",
+  "level": "A2",
+  "title": {
+    "tr": "Zorunluluk ve tavsiye: must, have to, should",
+    "ru": "Долженствование и совет: must, have to, should"
+  },
+  "goal": {
+    "tr": "Kural, zorunluluk ve tavsiye bildirin: You must wear a seat belt. I have to work. You should rest.",
+    "ru": "Выражать правила, обязанности и советы: You must wear a seat belt. I have to work. You should rest."
+  },
+  "explanation": {
+    "tr": [
+      "must, konuşanın gerekli gördüğü güçlü zorunluluk ve kurallar içindir: You must stop at a red light. I must call my mother. must değişmez ve yalın fiil alır.",
+      "have to, dışarıdan gelen zorunluluk içindir ve özneye göre değişir: I have to work on Saturdays. She has to wear a uniform. Geçmişte: had to.",
+      "Olumsuzlar farklı anlam taşır: mustn’t = yasak (You mustn’t smoke here), don’t have to = gerek yok (You don’t have to come). should / shouldn’t tavsiye bildirir: You should see a doctor."
+    ],
+    "ru": [
+      "must выражает сильную необходимость, которую считает нужной говорящий, и правила: You must stop at a red light. I must call my mother. must не изменяется, после него глагол без to.",
+      "have to — обязанность, вызванная внешними обстоятельствами; меняется по лицам: I have to work on Saturdays. She has to wear a uniform. В прошлом: had to.",
+      "Отрицания различаются по смыслу: mustn’t = нельзя, запрещено (You mustn’t smoke here), don’t have to = не обязательно (You don’t have to come). should / shouldn’t — совет: You should see a doctor."
+    ]
+  },
+  "pattern": {
+    "tr": "must / should + yalın fiil · have / has to + yalın fiil · mustn’t = yasak · don’t have to = gerek yok",
+    "ru": "must / should + глагол · have / has to + глагол · mustn’t = нельзя · don’t have to = не обязательно"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Biçim",
+        "Anlam",
+        "Örnek"
+      ],
+      "ru": [
+        "Форма",
+        "Значение",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        "must",
+        {
+          "tr": "güçlü zorunluluk, kural",
+          "ru": "сильная необходимость, правило"
+        },
+        "You must wear a helmet."
+      ],
+      [
+        "have to",
+        {
+          "tr": "dış zorunluluk",
+          "ru": "внешняя обязанность"
+        },
+        "I have to get up at six."
+      ],
+      [
+        "mustn’t",
+        {
+          "tr": "yasak",
+          "ru": "запрет"
+        },
+        "You mustn’t park here."
+      ],
+      [
+        "don’t have to",
+        {
+          "tr": "gerek yok",
+          "ru": "нет необходимости"
+        },
+        "You don’t have to pay."
+      ],
+      [
+        "should",
+        {
+          "tr": "tavsiye",
+          "ru": "совет"
+        },
+        "You should sleep more."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "You must wear a seat belt.",
+      "tr": "Emniyet kemeri takmalısın.",
+      "ru": "Ты должен пристегнуть ремень."
+    },
+    {
+      "text": "I have to work on Saturdays.",
+      "tr": "Cumartesileri çalışmak zorundayım.",
+      "ru": "По субботам мне приходится работать."
+    },
+    {
+      "text": "You mustn’t use your phone during the exam.",
+      "tr": "Sınav sırasında telefon kullanmamalısın.",
+      "ru": "Во время экзамена нельзя пользоваться телефоном."
+    },
+    {
+      "text": "You don’t have to bring anything.",
+      "tr": "Bir şey getirmene gerek yok.",
+      "ru": "Ничего приносить не нужно."
+    },
+    {
+      "text": "You look tired. You should rest.",
+      "tr": "Yorgun görünüyorsun. Dinlenmelisin.",
+      "ru": "Ты выглядишь усталым. Тебе стоит отдохнуть."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Anlamı belirleyin: gerek yok.",
+      "Gerek yok → don’t have to.",
+      "Cümle: You don’t have to wait."
+    ],
+    "ru": [
+      "Определите смысл: нет необходимости.",
+      "Не обязательно → don’t have to.",
+      "Предложение: You don’t have to wait."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "She have to work.",
+      "right": "She has to work.",
+      "tr": "she ile has to kullanılır.",
+      "ru": "С she используется has to."
+    },
+    {
+      "wrong": "You must to go.",
+      "right": "You must go.",
+      "tr": "must’tan sonra to gelmez.",
+      "ru": "После must не ставится to."
+    },
+    {
+      "wrong": "You mustn’t come tomorrow, it’s a holiday.",
+      "right": "You don’t have to come tomorrow, it’s a holiday.",
+      "tr": "Gerek yok anlamı için don’t have to.",
+      "ru": "Для «не обязательно» нужно don’t have to."
+    }
+  ],
+  "summary": {
+    "tr": "must = gerekli, kural; have to = dış zorunluluk; mustn’t = yasak; don’t have to = gerek yok; should = tavsiye.",
+    "ru": "must = необходимо, правило; have to = внешняя обязанность; mustn’t = нельзя; don’t have to = не обязательно; should = совет."
+  },
+  "requires": [
+    "en.a1.can"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "It’s Sunday. You ___ get up early.",
+      "options": [
+        "don’t have to",
+        "mustn’t",
+        "must"
+      ],
+      "answers": [
+        "don’t have to"
+      ],
+      "hint": {
+        "tr": "Pazar günü erken kalkmak gerekli değil.",
+        "ru": "В воскресенье вставать рано не нужно."
+      },
+      "why": {
+        "tr": "Gerek yok → don’t have to.",
+        "ru": "Не обязательно → don’t have to."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "You ___ smoke in the hospital.",
+      "options": [
+        "mustn’t",
+        "don’t have to",
+        "should"
+      ],
+      "answers": [
+        "mustn’t"
+      ],
+      "hint": {
+        "tr": "Hastanede sigara yasaktır.",
+        "ru": "В больнице курить запрещено."
+      },
+      "why": {
+        "tr": "Yasak → mustn’t.",
+        "ru": "Запрет → mustn’t."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "She ___ to wear a uniform at work.",
+      "cue": {
+        "tr": "zorunda",
+        "ru": "обязана"
+      },
+      "answers": [
+        "has"
+      ],
+      "hint": {
+        "tr": "have to, she.",
+        "ru": "have to, she."
+      },
+      "why": {
+        "tr": "she → has to.",
+        "ru": "she → has to."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "You should see a doctor."
+      ],
+      "hint": {
+        "tr": "Özne, should, yalın fiil, nesne.",
+        "ru": "Подлежащее, should, глагол, объект."
+      },
+      "why": {
+        "tr": "You + should + see + a doctor.",
+        "ru": "You + should + see + a doctor."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "You must to wear a seat belt.",
+      "answers": [
+        "You must wear a seat belt."
+      ],
+      "hint": {
+        "tr": "must’tan sonra to olur mu?",
+        "ru": "Ставится ли to после must?"
+      },
+      "why": {
+        "tr": "must + yalın fiil.",
+        "ru": "must + глагол без to."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Cumartesileri çalışmak zorundayım.",
+        "ru": "По субботам мне приходится работать."
+      },
+      "answers": [
+        "I have to work on Saturdays.",
+        "On Saturdays I have to work."
+      ],
+      "hint": {
+        "tr": "Dış zorunluluk → have to.",
+        "ru": "Внешняя обязанность → have to."
+      },
+      "why": {
+        "tr": "I have to + work + on Saturdays.",
+        "ru": "I have to + work + on Saturdays."
+      }
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "tr.a1.alphabet",
+  "level": "A1",
+  "title": {"en": "The Turkish alphabet and vowel harmony", "ru": "Турецкий алфавит и гармония гласных"},
+  "goal": {"en": "Read Turkish letters correctly and tell front vowels from back vowels: every later suffix depends on it.", "ru": "Правильно читать турецкие буквы и отличать гласные переднего ряда от заднего: от этого зависят все суффиксы."},
+  "explanation": {
+    "en": [
+      "The Turkish alphabet has 29 letters and is read exactly as it is written. Six letters do not exist in English: ç [tʃ] as in “church”, ş [ʃ] as in “shoe”, ğ (it never starts a word and lengthens the vowel before it), ı (a dotless i, said with spread lips and the tongue pulled back), ö and ü (as in German). The letter c is always [dʒ] as in “jam”: cami = mosque.",
+      "Turkish has eight vowels. They form two groups: back vowels a, ı, o, u and front vowels e, i, ö, ü. Inside one Turkish word the vowels usually belong to the same group: kitap, okul, göz, ekmek.",
+      "This is vowel harmony, the most important rule of Turkish. A suffix changes its vowel to match the last vowel of the word: a back last vowel takes a back vowel in the suffix, a front last vowel takes a front one. Words borrowed from other languages may break the harmony inside (kitap, saat), but suffixes still follow the last vowel.",
+      "Capital letters: the dotted i has a dotted capital İ, the dotless ı has the capital I. So İstanbul is written with İ, and ılık (lukewarm) at the start of a sentence becomes Ilık."
+    ],
+    "ru": [
+      "В турецком алфавите 29 букв, и слова читаются так, как пишутся. Шести букв нет в английском: ç [ч], ş [ш], ğ (не стоит в начале слова и удлиняет предыдущую гласную), ı (i без точки, похожа на русскую «ы»), ö и ü (как в немецком). Буква c всегда читается как [дж]: cami = мечеть.",
+      "Гласных восемь. Они делятся на две группы: заднего ряда a, ı, o, u и переднего ряда e, i, ö, ü. Внутри исконно турецкого слова гласные обычно из одной группы: kitap, okul, göz, ekmek.",
+      "Это гармония гласных — главное правило турецкого языка. Суффикс меняет гласную по последней гласной слова: после гласной заднего ряда в суффиксе стоит гласная заднего ряда, после переднего — переднего. Заимствованные слова могут нарушать гармонию внутри себя (kitap, saat), но суффиксы всё равно смотрят на последнюю гласную.",
+      "Заглавные буквы: у i с точкой заглавная İ, у ı без точки — I. Поэтому İstanbul пишется с İ, а ılık (тёплый) в начале предложения — Ilık."
+    ]
+  },
+  "pattern": {"en": "last vowel a, ı, o, u → back suffix · last vowel e, i, ö, ü → front suffix", "ru": "последняя гласная a, ı, o, u → суффикс заднего ряда · e, i, ö, ü → переднего ряда"},
+  "table": {
+    "columns": {"en": ["Group", "Vowels", "Words"], "ru": ["Группа", "Гласные", "Слова"]},
+    "rows": [
+      [{"en": "back", "ru": "задний ряд"}, "a, ı, o, u", "araba, kız, okul, kuş"],
+      [{"en": "front", "ru": "передний ряд"}, "e, i, ö, ü", "ev, bir, göz, üzüm"]
+    ]
+  },
+  "examples": [
+    {"text": "Merhaba!", "en": "Hello!", "ru": "Здравствуйте!"},
+    {"text": "Günaydın!", "en": "Good morning!", "ru": "Доброе утро!"},
+    {"text": "Çay çok sıcak.", "en": "The tea is very hot.", "ru": "Чай очень горячий."},
+    {"text": "İstanbul çok güzel.", "en": "Istanbul is very beautiful.", "ru": "Стамбул очень красивый."},
+    {"text": "Dağ yüksek.", "en": "The mountain is high.", "ru": "Гора высокая."}
+  ],
+  "steps": {
+    "en": ["Find the last vowel of the word: in “okul” it is u.", "Decide its group: u is a back vowel.", "So a suffix after “okul” will have a back vowel: okul + -da → okulda (at school)."],
+    "ru": ["Найдите последнюю гласную слова: в «okul» это u.", "Определите её ряд: u — гласная заднего ряда.", "Значит, суффикс после «okul» будет с гласной заднего ряда: okul + -da → okulda (в школе)."]
+  },
+  "mistakes": [
+    {"wrong": "Istanbul", "right": "İstanbul", "en": "The capital of i keeps its dot: İ. Capital I without a dot belongs to ı.", "ru": "Заглавная от i сохраняет точку: İ. Заглавная I без точки — это ı."},
+    {"wrong": "çay = [kaj]", "right": "çay = [tʃaj]", "en": "ç is always [tʃ], never [k] or [s].", "ru": "ç всегда читается [ч], а не [к] или [с]."},
+    {"wrong": "dağ = [dag]", "right": "dağ = [daː]", "en": "ğ is not pronounced as g; it lengthens the vowel before it.", "ru": "ğ не читается как г: она удлиняет предыдущую гласную."}
+  ],
+  "summary": {"en": "29 letters, read as written. Eight vowels in two groups: back a, ı, o, u and front e, i, ö, ü. Suffixes follow the group of the last vowel. İ/i and I/ı are different letters.", "ru": "29 букв, читаем как пишем. Восемь гласных в двух группах: задний ряд a, ı, o, u и передний e, i, ö, ü. Суффиксы следуют за последней гласной. İ/i и I/ı — разные буквы."},
+  "requires": [],
+  "exercises": [
+    {"type": "choice", "text": "Türk alfabesinde ___ harf var.", "options": ["26", "29", "33"], "answers": ["29"],
+     "hint": {"en": "Count the 21 consonants and the 8 vowels.", "ru": "Сложите 21 согласную и 8 гласных."},
+     "why": {"en": "Turkish has 29 letters: 8 vowels and 21 consonants. It has no q, w or x.", "ru": "В турецком 29 букв: 8 гласных и 21 согласная. Букв q, w и x нет."}},
+    {"type": "choice", "text": "“Okul” kelimesinin son ünlüsü ___.", "cue": {"en": "(the last vowel of “okul”)", "ru": "(последняя гласная слова «okul»)"}, "options": ["o", "u"], "answers": ["u"],
+     "hint": {"en": "Read the word from the end.", "ru": "Читайте слово с конца."},
+     "why": {"en": "o-k-u-l: the last vowel is u, a back vowel. The first vowel does not decide the suffix.", "ru": "o-k-u-l: последняя гласная — u, заднего ряда. Первая гласная на суффикс не влияет."}},
+    {"type": "fill", "text": "Kalın ünlüler: a, ı, o, ___", "cue": {"en": "(the fourth back vowel)", "ru": "(четвёртая гласная заднего ряда)"}, "answers": ["u"],
+     "hint": {"en": "The front partner of this vowel is ü.", "ru": "Её пара переднего ряда — ü."},
+     "why": {"en": "The back vowels are a, ı, o, u. Their front partners are e, i, ö, ü.", "ru": "Гласные заднего ряда: a, ı, o, u. Их пары переднего ряда: e, i, ö, ü."}},
+    {"type": "build", "answers": ["Çay çok sıcak."],
+     "hint": {"en": "Start with the thing you talk about: the tea.", "ru": "Начните с того, о чём речь: чай."},
+     "why": {"en": "Çay (tea) + çok (very) + sıcak (hot). In a Turkish sentence the description comes at the end.", "ru": "Çay (чай) + çok (очень) + sıcak (горячий). Описание в турецком предложении стоит в конце."}},
+    {"type": "correct", "text": "Istanbul çok güzel.", "answers": ["İstanbul çok güzel."],
+     "hint": {"en": "Look at the first letter.", "ru": "Посмотрите на первую букву."},
+     "why": {"en": "İstanbul starts with i, so its capital keeps the dot: İ. I without a dot is the capital of ı.", "ru": "İstanbul начинается с i, поэтому заглавная пишется с точкой: İ. I без точки — заглавная от ı."}},
+    {"type": "translate", "source": {"en": "Good morning!", "ru": "Доброе утро!"}, "answers": ["Günaydın!"],
+     "hint": {"en": "One word with ü and the dotless ı.", "ru": "Одно слово с ü и ı без точки."},
+     "why": {"en": "Günaydın = gün (day) + aydın (bright). Note ü and the dotless ı.", "ru": "Günaydın = gün (день) + aydın (светлый). Обратите внимание на ü и ı без точки."}}
+  ]
+}

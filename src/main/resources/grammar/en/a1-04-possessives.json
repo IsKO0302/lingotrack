@@ -1,0 +1,253 @@
+{
+  "id": "en.a1.possessives",
+  "level": "A1",
+  "title": {
+    "tr": "İyelik: my, your ve ’s",
+    "ru": "Притяжательность: my, your и ’s"
+  },
+  "goal": {
+    "tr": "Bir şeyin kime ait olduğunu söyleyin: my book, her car, Tom’s house.",
+    "ru": "Говорить, кому что принадлежит: my book, her car, Tom’s house."
+  },
+  "explanation": {
+    "tr": [
+      "İyelik sıfatları ismin önüne gelir ve değişmez: my (benim), your (senin / sizin), his (onun, erkek), her (onun, kadın), its (onun, eşya), our (bizim), their (onların): my brother, their house.",
+      "Bir kişinin sahip olduğu şey için isim + ’s kullanılır: Tom’s car (Tom’un arabası), my sister’s room. -s ile biten çoğul isimlerde sadece kesme işareti eklenir: my parents’ house.",
+      "its ve it’s farklıdır: its = onun (iyelik), it’s = it is. Aynı şekilde their (onların) ile they’re (they are) karıştırılmamalıdır."
+    ],
+    "ru": [
+      "Притяжательные местоимения стоят перед существительным и не изменяются: my (мой), your (твой / ваш), his (его), her (её), its (его / её — о предмете), our (наш), their (их): my brother, their house. Русское «свой» переводится по лицу: I love my mother.",
+      "Принадлежность человеку выражается через существительное + ’s: Tom’s car (машина Тома), my sister’s room. Для множественного числа на -s добавляется только апостроф: my parents’ house.",
+      "Не путайте its (его — притяжательное) и it’s (= it is), their (их) и they’re (= they are)."
+    ]
+  },
+  "pattern": {
+    "tr": "my / your / his / her / its / our / their + isim · kişi + ’s + isim",
+    "ru": "my / your / his / her / its / our / their + сущ. · человек + ’s + сущ."
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Zamir",
+        "İyelik",
+        "Örnek"
+      ],
+      "ru": [
+        "Местоимение",
+        "Притяжательное",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        "I",
+        "my",
+        "my phone"
+      ],
+      [
+        "you",
+        "your",
+        "your bag"
+      ],
+      [
+        "he",
+        "his",
+        "his car"
+      ],
+      [
+        "she",
+        "her",
+        "her car"
+      ],
+      [
+        "it",
+        "its",
+        "its name"
+      ],
+      [
+        "we",
+        "our",
+        "our teacher"
+      ],
+      [
+        "they",
+        "their",
+        "their house"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "This is my brother.",
+      "tr": "Bu benim erkek kardeşim.",
+      "ru": "Это мой брат."
+    },
+    {
+      "text": "Her name is Anna.",
+      "tr": "Onun adı Anna.",
+      "ru": "Её зовут Анна."
+    },
+    {
+      "text": "Tom’s car is red.",
+      "tr": "Tom’un arabası kırmızı.",
+      "ru": "Машина Тома красная."
+    },
+    {
+      "text": "Our teacher is very kind.",
+      "tr": "Öğretmenimiz çok nazik.",
+      "ru": "Наш учитель очень добрый."
+    },
+    {
+      "text": "The cat is in its bed.",
+      "tr": "Kedi yatağında.",
+      "ru": "Кошка в своей лежанке."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Sahibi bulun: Anna → bir kadın.",
+      "Doğru iyelik sözcüğünü seçin: she → her.",
+      "İsmin önüne koyun: her bag."
+    ],
+    "ru": [
+      "Найдите владельца: Анна → женщина.",
+      "Выберите притяжательное слово: she → her.",
+      "Поставьте перед существительным: her bag."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "This is Anna bag.",
+      "right": "This is Anna’s bag.",
+      "tr": "Kişinin sahipliği için ’s gerekir.",
+      "ru": "Для принадлежности человеку нужен ’s."
+    },
+    {
+      "wrong": "She loves his mother.",
+      "right": "She loves her mother.",
+      "tr": "Kadın özne → her.",
+      "ru": "Подлежащее — женщина → her."
+    },
+    {
+      "wrong": "The cat is in it’s bed.",
+      "right": "The cat is in its bed.",
+      "tr": "it’s = it is; iyelik its yazılır.",
+      "ru": "it’s = it is; притяжательное пишется its."
+    }
+  ],
+  "summary": {
+    "tr": "my, your, his, her, its, our, their + isim; kişi + ’s (Tom’s); çoğulda sadece ’ (parents’).",
+    "ru": "my, your, his, her, its, our, their + сущ.; человек + ’s (Tom’s); во множественном числе только ’ (parents’)."
+  },
+  "requires": [
+    "en.a1.to-be"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Anna is my friend. ___ brother is a doctor.",
+      "options": [
+        "Her",
+        "His",
+        "She"
+      ],
+      "answers": [
+        "Her"
+      ],
+      "hint": {
+        "tr": "Anna bir kadındır.",
+        "ru": "Анна — женщина."
+      },
+      "why": {
+        "tr": "Kadın sahibi → her.",
+        "ru": "Владелец — женщина → her."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "This is ___ car.",
+      "options": [
+        "Tom’s",
+        "Tom",
+        "Toms"
+      ],
+      "answers": [
+        "Tom’s"
+      ],
+      "hint": {
+        "tr": "Araba Tom’a ait.",
+        "ru": "Машина принадлежит Тому."
+      },
+      "why": {
+        "tr": "Kişi + ’s: Tom’s car.",
+        "ru": "Человек + ’s: Tom’s car."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "We love ___ teacher.",
+      "cue": {
+        "tr": "bizim öğretmenimiz",
+        "ru": "нашего учителя"
+      },
+      "answers": [
+        "our"
+      ],
+      "hint": {
+        "tr": "we için iyelik.",
+        "ru": "Притяжательное для we."
+      },
+      "why": {
+        "tr": "we → our.",
+        "ru": "we → our."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Their house is very big."
+      ],
+      "hint": {
+        "tr": "İyelik, isim, fiil, sıfat.",
+        "ru": "Притяжательное, сущ., глагол, прил."
+      },
+      "why": {
+        "tr": "Their house + is + very big.",
+        "ru": "Their house + is + very big."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "The cat is in it’s bed.",
+      "answers": [
+        "The cat is in its bed."
+      ],
+      "hint": {
+        "tr": "it’s ne demektir?",
+        "ru": "Что значит it’s?"
+      },
+      "why": {
+        "tr": "it’s = it is; iyelik: its.",
+        "ru": "it’s = it is; притяжательное: its."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Kız kardeşimin odası küçük.",
+        "ru": "Комната моей сестры маленькая."
+      },
+      "answers": [
+        "My sister’s room is small."
+      ],
+      "hint": {
+        "tr": "my sister + ’s + room.",
+        "ru": "my sister + ’s + room."
+      },
+      "why": {
+        "tr": "Sahip + ’s + sahip olunan şey.",
+        "ru": "Владелец + ’s + предмет."
+      }
+    }
+  ]
+}

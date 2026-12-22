@@ -1,0 +1,70 @@
+{
+  "id": "tr.a2.past",
+  "level": "A2",
+  "title": {"en": "The past tense: -dı", "ru": "Прошедшее время: -dı"},
+  "goal": {"en": "Tell what happened: Dün geldim. Sinemaya gittik.", "ru": "Рассказывать, что произошло: Dün geldim. Sinemaya gittik."},
+  "explanation": {
+    "en": [
+      "The past tense -DI describes an action that the speaker saw or knows for certain. Its vowel follows the four-way harmony, and d becomes t after f, s, t, k, ç, ş, h, p: geldi, yaptı, okudu, gördü, gitti.",
+      "The personal endings of this tense are short: -m, -n, —, -k, -nIz, -lAr: geldim, geldin, geldi, geldik, geldiniz, geldiler.",
+      "The negative is -mA before -DI: gelmedim, yapmadın, okumadık. The question particle comes after the whole verb: Geldin mi? Yaptınız mı?",
+      "The same suffix after a noun or adjective means “was / were”: Hastaydım (I was ill), Evdeydik (We were at home). After a vowel y is added."
+    ],
+    "ru": [
+      "Прошедшее время на -DI описывает действие, которое говорящий видел или точно знает. Гласная подчиняется четырёхвариантной гармонии, а d после f, s, t, k, ç, ş, h, p превращается в t: geldi, yaptı, okudu, gördü, gitti.",
+      "Личные окончания этого времени короткие: -m, -n, —, -k, -nIz, -lAr: geldim, geldin, geldi, geldik, geldiniz, geldiler.",
+      "Отрицание — -mA перед -DI: gelmedim, yapmadın, okumadık. Вопросительная частица ставится после всего глагола: Geldin mi? Yaptınız mı?",
+      "Тот же аффикс после существительного или прилагательного значит «был / были»: Hastaydım (Я болел), Evdeydik (Мы были дома). После гласной добавляется y."
+    ]
+  },
+  "pattern": {"en": "stem + -DI + -m / -n / — / -k / -nIz / -lAr · negative: stem + -mA + -DI + ending", "ru": "основа + -DI + -m / -n / — / -k / -nIz / -lAr · отрицание: основа + -mA + -DI + окончание"},
+  "table": {
+    "columns": {"en": ["Person", "gelmek", "yapmak", "gitmek", "negative"], "ru": ["Лицо", "gelmek", "yapmak", "gitmek", "отрицание"]},
+    "rows": [
+      ["ben", "geldim", "yaptım", "gittim", "gelmedim"],
+      ["sen", "geldin", "yaptın", "gittin", "gelmedin"],
+      ["o", "geldi", "yaptı", "gitti", "gelmedi"],
+      ["biz", "geldik", "yaptık", "gittik", "gelmedik"],
+      ["siz", "geldiniz", "yaptınız", "gittiniz", "gelmediniz"],
+      ["onlar", "geldiler", "yaptılar", "gittiler", "gelmediler"]
+    ]
+  },
+  "examples": [
+    {"text": "Dün akşam film izledik.", "en": "We watched a film last night.", "ru": "Вчера вечером мы смотрели фильм."},
+    {"text": "Ben dün sinemaya gittim.", "en": "I went to the cinema yesterday.", "ru": "Вчера я ходил в кино."},
+    {"text": "Kahvaltı yaptın mı?", "en": "Did you have breakfast?", "ru": "Ты позавтракал?"},
+    {"text": "Ali bugün okula gelmedi.", "en": "Ali did not come to school today.", "ru": "Али сегодня не пришёл в школу."},
+    {"text": "Geçen hafta çok yorgundum.", "en": "I was very tired last week.", "ru": "На прошлой неделе я очень устал."}
+  ],
+  "steps": {
+    "en": ["Take the stem: konuşmak → konuş.", "ş is voiceless → t; the vowel u gives u: konuştu.", "Add the ending: biz → -k: konuştuk (we talked)."],
+    "ru": ["Возьмите основу: konuşmak → konuş.", "ş глухая → t; гласная u даёт u: konuştu.", "Добавьте окончание: biz → -k: konuştuk (мы поговорили)."]
+  },
+  "mistakes": [
+    {"wrong": "Ben dün okula gitmadım.", "right": "Ben dün okula gitmedim.", "en": "git has the front vowel i, so the negative is -me and the tense -di.", "ru": "В git гласная переднего ряда i, поэтому отрицание -me и время -di."},
+    {"wrong": "Ben kitabı okudum mi?", "right": "Ben kitabı okudum mu?", "en": "The question particle follows the harmony of the verb: okudum → mu.", "ru": "Частица следует гармонии глагола: okudum → mu."},
+    {"wrong": "Biz yaptık değil.", "right": "Biz yapmadık.", "en": "Verbs are negated with -mA inside the verb, not with değil.", "ru": "Глаголы отрицаются аффиксом -mA внутри слова, а не словом değil."}
+  ],
+  "summary": {"en": "Past = -dı / -di / -du / -dü, -tı… after voiceless consonants, + -m, -n, —, -k, -nız, -lar. Negative -ma / -me before it. Question: geldin mi?", "ru": "Прошедшее = -dı / -di / -du / -dü, после глухих -tı…, + -m, -n, —, -k, -nız, -lar. Отрицание -ma / -me перед ним. Вопрос: geldin mi?"},
+  "requires": ["tr.a1.present"],
+  "exercises": [
+    {"type": "choice", "text": "Ben dün sinemaya git___.", "options": ["tim", "dim", "tik"], "answers": ["tim"],
+     "hint": {"en": "git ends in t; the subject is ben.", "ru": "git оканчивается на t; подлежащее — ben."},
+     "why": {"en": "After t the suffix starts with t: git + ti + m = gittim. -tik is for biz.", "ru": "После t аффикс начинается с t: git + ti + m = gittim. -tik — для biz."}},
+    {"type": "choice", "text": "Biz geçen yıl İzmir’de otur___.", "options": ["duk", "dük", "tuk"], "answers": ["duk"],
+     "hint": {"en": "otur ends in r, its last vowel is u.", "ru": "otur оканчивается на r, последняя гласная u."},
+     "why": {"en": "r is voiced → d; u → u; biz → -k: oturduk (we lived).", "ru": "r звонкая → d; u → u; biz → -k: oturduk (мы жили)."}},
+    {"type": "fill", "text": "Sen kahvaltı yap___ mı?", "cue": {"en": "(did you have breakfast?)", "ru": "(ты позавтракал?)"}, "answers": ["tın"],
+     "hint": {"en": "yap ends in p.", "ru": "yap оканчивается на p."},
+     "why": {"en": "p is voiceless → t; a → ı; sen → -n: yaptın.", "ru": "p глухая → t; a → ı; sen → -n: yaptın."}},
+    {"type": "build", "answers": ["Dün akşam film izledik."],
+     "hint": {"en": "Time, object, verb.", "ru": "Время, объект, глагол."},
+     "why": {"en": "Dün akşam (last night) + film + izledik (we watched).", "ru": "Dün akşam (вчера вечером) + film + izledik (мы смотрели)."}},
+    {"type": "correct", "text": "Ben dün okula gitmadım.", "answers": ["Ben dün okula gitmedim.", "Dün okula gitmedim."],
+     "hint": {"en": "Check the vowels of the negative.", "ru": "Проверьте гласные в отрицании."},
+     "why": {"en": "git → front vowels: git + me + di + m = gitmedim.", "ru": "git → гласные переднего ряда: git + me + di + m = gitmedim."}},
+    {"type": "translate", "source": {"en": "They came yesterday.", "ru": "Они пришли вчера."}, "answers": ["Onlar dün geldiler.", "Onlar dün geldi.", "Dün geldiler."], "anyOrder": true,
+     "hint": {"en": "dün = yesterday; gel + past + onlar.", "ru": "dün = вчера; gel + прошедшее + onlar."},
+     "why": {"en": "gel + di + ler = geldiler. With onlar the -ler may be left out: Onlar dün geldi.", "ru": "gel + di + ler = geldiler. С onlar -ler можно опустить: Onlar dün geldi."}}
+  ]
+}

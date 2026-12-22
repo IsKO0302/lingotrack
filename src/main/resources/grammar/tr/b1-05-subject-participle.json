@@ -1,0 +1,67 @@
+{
+  "id": "tr.b1.subject-participle",
+  "level": "B1",
+  "title": {"en": "“Who does”: the participle -(y)an", "ru": "«Который делает»: причастие -(y)an"},
+  "goal": {"en": "Describe a person or thing by what it does: kitap okuyan çocuk, dün gelen mektup.", "ru": "Описывать человека или предмет через его действие: kitap okuyan çocuk, dün gelen mektup."},
+  "explanation": {
+    "en": [
+      "English uses “who / which / that” for relative clauses; Turkish puts a participle before the noun instead. When the noun is the doer of the action, the participle is -(y)An: kitap okuyan çocuk (the child who reads / is reading a book).",
+      "-(y)An has two-way harmony: gelen, yapan; after a vowel y comes in: okuyan, bekleyen. The negative is -mAyAn: gelmeyen öğrenciler (the students who did not come).",
+      "The participle itself has no tense: the time comes from the context and the main verb: Dün gelen mektup (the letter that came yesterday). With plural or case suffixes it works as a noun: gelenler (those who came), bilenlere (to those who know)."
+    ],
+    "ru": [
+      "Там, где в русском «который», турецкий ставит перед существительным причастие. Если существительное само выполняет действие, причастие на -(y)An: kitap okuyan çocuk (ребёнок, который читает книгу).",
+      "У -(y)An двухвариантная гармония: gelen, yapan; после гласной появляется y: okuyan, bekleyen. Отрицание — -mAyAn: gelmeyen öğrenciler (студенты, которые не пришли).",
+      "Само причастие времени не выражает: время понятно из контекста и главного глагола: Dün gelen mektup (письмо, которое пришло вчера). С аффиксами множественного числа и падежей оно работает как существительное: gelenler (пришедшие), bilenlere (тем, кто знает)."
+    ]
+  },
+  "pattern": {"en": "(object / place …) + stem + -(y)An + noun · negative: stem + -mAyAn + noun", "ru": "(объект / место …) + основа + -(y)An + сущ. · отрицание: основа + -mAyAn + сущ."},
+  "table": {
+    "columns": {"en": ["Verb", "Participle", "Example"], "ru": ["Глагол", "Причастие", "Пример"]},
+    "rows": [
+      ["okumak", "okuyan", "kitap okuyan çocuk"],
+      ["çalışmak", "çalışan", "burada çalışan adam"],
+      ["gelmek", "gelen", "dün gelen mektup"],
+      ["beklemek", "bekleyen", "otobüs bekleyen insanlar"],
+      [{"en": "negative", "ru": "отрицание"}, "gelmeyen", "sınava gelmeyen öğrenciler"]
+    ]
+  },
+  "examples": [
+    {"text": "Kitap okuyan çocuk benim kardeşim.", "en": "The child who is reading a book is my brother.", "ru": "Мальчик, который читает книгу, — мой брат."},
+    {"text": "Burada çalışan adam çok nazik.", "en": "The man who works here is very kind.", "ru": "Мужчина, который здесь работает, очень вежливый."},
+    {"text": "Dün gelen mektubu okudun mu?", "en": "Did you read the letter that came yesterday?", "ru": "Ты прочитал письмо, которое пришло вчера?"},
+    {"text": "Sınava gelmeyen öğrenciler tekrar girecek.", "en": "The students who did not come to the exam will take it again.", "ru": "Студенты, которые не пришли на экзамен, будут сдавать его снова."},
+    {"text": "Türkçe bilenler bu kitabı okuyabilir.", "en": "Those who know Turkish can read this book.", "ru": "Те, кто знает турецкий, могут прочитать эту книгу."}
+  ],
+  "steps": {
+    "en": ["Start from a sentence: Kadın burada yaşıyor (The woman lives here).", "Turn the verb into the participle: yaşa + yan = yaşayan.", "Put the participle group before the noun: burada yaşayan kadın (the woman who lives here)."],
+    "ru": ["Начните с предложения: Kadın burada yaşıyor (Женщина живёт здесь).", "Превратите глагол в причастие: yaşa + yan = yaşayan.", "Поставьте причастный оборот перед существительным: burada yaşayan kadın (женщина, которая здесь живёт)."]
+  },
+  "mistakes": [
+    {"wrong": "Türkçe konuşyan turist", "right": "Türkçe konuşan turist", "en": "konuş ends in a consonant, so no y: konuşan.", "ru": "konuş оканчивается на согласную, поэтому без y: konuşan."},
+    {"wrong": "çocuk kitap okuyan", "right": "kitap okuyan çocuk", "en": "The participle group comes before the noun.", "ru": "Причастный оборот стоит перед существительным."},
+    {"wrong": "Gelmiyen öğrenciler", "right": "Gelmeyen öğrenciler", "en": "The negative participle is -mAyAn: gel + me + yen.", "ru": "Отрицательное причастие — -mAyAn: gel + me + yen."}
+  ],
+  "summary": {"en": "Doer + action as a description: stem + -(y)an / -(y)en before the noun. Negative -mayan / -meyen. Without a noun it means “those who …”.", "ru": "Описание через действие самого предмета: основа + -(y)an / -(y)en перед существительным. Отрицание -mayan / -meyen. Без существительного — «те, кто …»."},
+  "requires": ["tr.a2.accusative"],
+  "exercises": [
+    {"type": "choice", "text": "Kitap oku___ çocuk benim kardeşim.", "options": ["yan", "an", "yen"], "answers": ["yan"],
+     "hint": {"en": "oku- ends in a vowel; its last vowel is u.", "ru": "oku- оканчивается на гласную; последняя гласная u."},
+     "why": {"en": "After a vowel y + an (back harmony): okuyan.", "ru": "После гласной y + an (задний ряд): okuyan."}},
+    {"type": "choice", "text": "Dün gel___ mektubu okudun mu?", "options": ["en", "an", "yen"], "answers": ["en"],
+     "hint": {"en": "gel- ends in a consonant and has e.", "ru": "gel- на согласную, гласная e."},
+     "why": {"en": "Front harmony, no y after a consonant: gelen.", "ru": "Передний ряд, после согласной без y: gelen."}},
+    {"type": "fill", "text": "Sınava gel___ öğrenciler tekrar girecek.", "cue": {"en": "(who did not come)", "ru": "(которые не пришли)"}, "answers": ["meyen"],
+     "hint": {"en": "Negative -mA + participle -(y)An.", "ru": "Отрицание -mA + причастие -(y)An."},
+     "why": {"en": "gel + me + yen = gelmeyen.", "ru": "gel + me + yen = gelmeyen."}},
+    {"type": "build", "answers": ["Burada çalışan adam çok nazik."],
+     "hint": {"en": "Participle group, noun, then the description.", "ru": "Причастный оборот, существительное, затем описание."},
+     "why": {"en": "Burada çalışan (who works here) + adam + çok nazik.", "ru": "Burada çalışan (работающий здесь) + adam + çok nazik."}},
+    {"type": "correct", "text": "Türkçe konuşyan turist kayboldu.", "answers": ["Türkçe konuşan turist kayboldu."],
+     "hint": {"en": "Does konuş- end in a vowel?", "ru": "konuş- оканчивается на гласную?"},
+     "why": {"en": "After a consonant the participle is -an: konuşan.", "ru": "После согласной причастие -an: konuşan."}},
+    {"type": "translate", "source": {"en": "The woman who lives here is a doctor.", "ru": "Женщина, которая здесь живёт, — врач."}, "answers": ["Burada yaşayan kadın doktor.", "Burada oturan kadın doktor."],
+     "hint": {"en": "yaşamak or oturmak = to live; kadın = woman.", "ru": "yaşamak или oturmak = жить; kadın = женщина."},
+     "why": {"en": "Burada yaşayan kadın (the woman who lives here) + doktor.", "ru": "Burada yaşayan kadın (живущая здесь женщина) + doktor."}}
+  ]
+}

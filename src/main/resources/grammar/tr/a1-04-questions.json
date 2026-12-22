@@ -1,0 +1,70 @@
+{
+  "id": "tr.a1.questions",
+  "level": "A1",
+  "title": {"en": "Questions with mı and negation with değil", "ru": "Вопрос с mı и отрицание с değil"},
+  "goal": {"en": "Ask yes/no questions and say what someone is not: Yorgun musun? Ben doktor değilim.", "ru": "Задавать вопросы «да/нет» и говорить, кем кто-то не является: Yorgun musun? Ben doktor değilim."},
+  "explanation": {
+    "en": [
+      "A yes/no question is made with the particle mı / mi / mu / mü. It is written as a separate word but follows the four-way harmony of the word before it: sıcak mı?, iyi mi?, yorgun mu?, büyük mü?",
+      "The personal ending of “to be” moves onto the particle: Sen yorgun musun? (Are you tired?), Siz öğretmen misiniz? (Are you a teacher?). After mı the buffer y is needed for ben and biz: miyim, miyiz.",
+      "The negation of a sentence with “to be” is değil (not). The personal endings go onto değil: Ben doktor değilim. Sen hasta değilsin. O mutlu değil.",
+      "değil mi? at the end makes a question tag like “isn’t it?”: Bu kahve sıcak, değil mi? The particle mı is placed right after the word the question is about."
+    ],
+    "ru": [
+      "Вопрос «да/нет» строится с частицей mı / mi / mu / mü. Она пишется отдельно, но подчиняется четырёхвариантной гармонии предыдущего слова: sıcak mı?, iyi mi?, yorgun mu?, büyük mü?",
+      "Личное окончание «быть» переходит на частицу: Sen yorgun musun? (Ты устал?), Siz öğretmen misiniz? (Вы учитель?). Для ben и biz после mı нужна y: miyim, miyiz.",
+      "Отрицание в предложении с «быть» — слово değil (не). Личные окончания присоединяются к değil: Ben doktor değilim. Sen hasta değilsin. O mutlu değil.",
+      "değil mi? в конце работает как «не так ли?»: Bu kahve sıcak, değil mi? Частица mı ставится сразу после слова, о котором спрашивают."
+    ]
+  },
+  "pattern": {"en": "word + mI + personal ending ? · word + değil + personal ending", "ru": "слово + mI + личное окончание ? · слово + değil + личное окончание"},
+  "table": {
+    "columns": {"en": ["Person", "Question", "Negative"], "ru": ["Лицо", "Вопрос", "Отрицание"]},
+    "rows": [
+      ["ben", "öğrenci miyim?", "öğrenci değilim"],
+      ["sen", "öğrenci misin?", "öğrenci değilsin"],
+      ["o", "öğrenci mi?", "öğrenci değil"],
+      ["biz", "öğrenci miyiz?", "öğrenci değiliz"],
+      ["siz", "öğrenci misiniz?", "öğrenci değilsiniz"],
+      ["onlar", "öğrenci(ler) mi?", "öğrenci değil(ler)"]
+    ]
+  },
+  "examples": [
+    {"text": "Bu çay sıcak mı?", "en": "Is this tea hot?", "ru": "Этот чай горячий?"},
+    {"text": "Sen yorgun musun?", "en": "Are you tired?", "ru": "Ты устал?"},
+    {"text": "Ben doktor değilim.", "en": "I am not a doctor.", "ru": "Я не врач."},
+    {"text": "Ev büyük değil.", "en": "The house is not big.", "ru": "Дом не большой."},
+    {"text": "Siz Türk müsünüz?", "en": "Are you Turkish?", "ru": "Вы турок?"}
+  ],
+  "steps": {
+    "en": ["Start with the statement: Sen mutlusun.", "Take the ending away from the word and write mI after it with the right vowel: mutlu → mu.", "Put the ending onto the particle: Sen mutlu musun?"],
+    "ru": ["Начните с утверждения: Sen mutlusun.", "Снимите окончание со слова и поставьте после него mI с нужной гласной: mutlu → mu.", "Перенесите окончание на частицу: Sen mutlu musun?"]
+  },
+  "mistakes": [
+    {"wrong": "Siz öğretmenmisiniz?", "right": "Siz öğretmen misiniz?", "en": "The question particle is written as a separate word.", "ru": "Вопросительная частица пишется отдельно."},
+    {"wrong": "Sen yorgunsun mu?", "right": "Sen yorgun musun?", "en": "The personal ending moves onto the particle.", "ru": "Личное окончание переходит на частицу."},
+    {"wrong": "Ben değil doktor.", "right": "Ben doktor değilim.", "en": "değil comes after the word it negates and takes the personal ending.", "ru": "değil стоит после отрицаемого слова и принимает личное окончание."}
+  ],
+  "summary": {"en": "Question: word + mı/mi/mu/mü (separate) + personal ending. Negative: word + değil + personal ending. değil mi? = “isn’t it?”.", "ru": "Вопрос: слово + mı/mi/mu/mü (отдельно) + личное окончание. Отрицание: слово + değil + личное окончание. değil mi? = «не так ли?»."},
+  "requires": ["tr.a1.to-be"],
+  "exercises": [
+    {"type": "choice", "text": "Bu çay sıcak ___?", "options": ["mı", "mi", "mu"], "answers": ["mı"],
+     "hint": {"en": "The last vowel of sıcak is a.", "ru": "Последняя гласная в sıcak — a."},
+     "why": {"en": "After a the four-way vowel is ı: sıcak mı?", "ru": "После a четырёхвариантная гласная — ı: sıcak mı?"}},
+    {"type": "choice", "text": "Sen yorgun ___?", "options": ["musun", "misin", "mısın"], "answers": ["musun"],
+     "hint": {"en": "yorgun ends with the vowel u; sen needs -sIn.", "ru": "В yorgun последняя гласная u; для sen нужно -sIn."},
+     "why": {"en": "mu (after u) + sun (sen): yorgun musun?", "ru": "mu (после u) + sun (sen): yorgun musun?"}},
+    {"type": "fill", "text": "Ben doktor ___.", "cue": {"en": "(I am not a doctor)", "ru": "(я не врач)"}, "answers": ["değilim"],
+     "hint": {"en": "The negative word takes the ending of ben.", "ru": "Отрицательное слово получает окончание для ben."},
+     "why": {"en": "değil + im = değilim. The ending of ben goes onto değil, not onto doktor.", "ru": "değil + im = değilim. Окончание ben присоединяется к değil, а не к doktor."}},
+    {"type": "build", "answers": ["Bu ev büyük mü?"],
+     "hint": {"en": "The particle comes right after the adjective.", "ru": "Частица идёт сразу после прилагательного."},
+     "why": {"en": "Bu ev (this house) + büyük (big) + mü (question, ü after ü).", "ru": "Bu ev (этот дом) + büyük (большой) + mü (вопрос, ü после ü)."}},
+    {"type": "correct", "text": "Siz öğretmenmisiniz?", "answers": ["Siz öğretmen misiniz?", "Öğretmen misiniz?"],
+     "hint": {"en": "Check how the question particle is written.", "ru": "Проверьте, как пишется вопросительная частица."},
+     "why": {"en": "mı / mi / mu / mü is always a separate word: öğretmen misiniz?", "ru": "mı / mi / mu / mü всегда пишется отдельно: öğretmen misiniz?"}},
+    {"type": "translate", "source": {"en": "Is the coffee hot?", "ru": "Кофе горячий?"}, "answers": ["Kahve sıcak mı?"],
+     "hint": {"en": "kahve = coffee, sıcak = hot.", "ru": "kahve = кофе, sıcak = горячий."},
+     "why": {"en": "Kahve sıcak + mı (after a): Kahve sıcak mı?", "ru": "Kahve sıcak + mı (после a): Kahve sıcak mı?"}}
+  ]
+}

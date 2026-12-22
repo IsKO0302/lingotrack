@@ -1,0 +1,244 @@
+{
+  "id": "ru.b2.active-participles",
+  "level": "B2",
+  "title": {
+    "tr": "Etken ortaçlar: читающий, читавший",
+    "en": "Active participles: читающий, читавший"
+  },
+  "goal": {
+    "tr": "Etken ortaçları anlayın ve kullanın: студент, читающий книгу; человек, написавший письмо.",
+    "en": "Understand and use active participles: студент, читающий книгу; человек, написавший письмо."
+  },
+  "explanation": {
+    "tr": [
+      "Etken ortaç (действительное причастие) eylemi yapan kişiyi tanımlar ve который cümleciğinin yerini alır: студент, который читает книгу = студент, читающий книгу (kitap okuyan öğrenci). Sıfat gibi çekilir ve isimle uyar.",
+      "Şimdiki zaman ortacı: они biçiminden -т atılır, -щий eklenir: читают → читающий, говорят → говорящий, пишут → пишущий. Geçmiş zaman ortacı: geçmiş kök + -вший (ünsüzden sonra -ший): читал → читавший, написал → написавший, принёс → принёсший.",
+      "Ortaçlar çoğunlukla yazı dilinde ve resmî metinlerde kullanılır; konuşmada который daha doğaldır. -ся fiillerinde -ся her zaman kalır: улыбающийся ребёнок."
+    ],
+    "en": [
+      "An active participle describes the doer and replaces a который clause: студент, который читает книгу = студент, читающий книгу (the student reading a book). It declines like an adjective and agrees with the noun.",
+      "Present participle: take the они form, drop -т, add -щий: читают → читающий, говорят → говорящий, пишут → пишущий. Past participle: past stem + -вший (-ший after a consonant): читал → читавший, написал → написавший, принёс → принёсший.",
+      "Participles are mostly written and formal; in speech который is more natural. With -ся verbs it is always -ся: улыбающийся ребёнок."
+    ]
+  },
+  "pattern": {
+    "tr": "şimdiki: они-kök + -щий · geçmiş: geçmiş kök + -вший / -ший · sıfat gibi çekilir",
+    "en": "present: они-stem + -щий · past: past stem + -вший / -ший · declines like an adjective"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Fiil",
+        "Şimdiki",
+        "Geçmiş"
+      ],
+      "en": [
+        "Verb",
+        "Present",
+        "Past"
+      ]
+    },
+    "rows": [
+      [
+        "читать",
+        "читающий",
+        "читавший"
+      ],
+      [
+        "говорить",
+        "говорящий",
+        "говоривший"
+      ],
+      [
+        "писать",
+        "пишущий",
+        "писавший"
+      ],
+      [
+        "написать (СВ)",
+        "—",
+        "написавший"
+      ],
+      [
+        "улыбаться",
+        "улыбающийся",
+        "улыбавшийся"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Студент, читающий книгу, — мой друг.",
+      "tr": "Kitap okuyan öğrenci benim arkadaşım.",
+      "en": "The student reading a book is my friend."
+    },
+    {
+      "text": "Человек, написавший это письмо, живёт в Сибири.",
+      "tr": "Bu mektubu yazan kişi Sibirya’da yaşıyor.",
+      "en": "The person who wrote this letter lives in Siberia."
+    },
+    {
+      "text": "Я знаю женщину, работающую в банке.",
+      "tr": "Bankada çalışan kadını tanıyorum.",
+      "en": "I know the woman who works in the bank."
+    },
+    {
+      "text": "Мы смотрели на улыбающегося ребёнка.",
+      "tr": "Gülümseyen çocuğa bakıyorduk.",
+      "en": "We were looking at the smiling child."
+    },
+    {
+      "text": "Пассажиры, опоздавшие на поезд, ждали следующего.",
+      "tr": "Treni kaçıran yolcular bir sonrakini bekliyordu.",
+      "en": "The passengers who had missed the train waited for the next one."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Cümlecik: девушка, которая поёт.",
+      "они поют → поющ- + -ая.",
+      "поющая девушка."
+    ],
+    "en": [
+      "Clause: девушка, которая поёт.",
+      "они поют → поющ- + -ая.",
+      "поющая девушка."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Студент, читающая книгу…",
+      "right": "Студент, читающий книгу…",
+      "tr": "Ortaç isme uyar: eril.",
+      "en": "The participle agrees: masculine."
+    },
+    {
+      "wrong": "Я знаю женщину, работающая в банке.",
+      "right": "Я знаю женщину, работающую в банке.",
+      "tr": "женщину belirtme hâlinde → ortaç da.",
+      "en": "женщину is accusative → so is the participle."
+    },
+    {
+      "wrong": "Человек, написающий письмо вчера…",
+      "right": "Человек, написавший письмо вчера…",
+      "tr": "СВ’den şimdiki ortaç yapılmaz; geçmiş: написавший.",
+      "en": "No present participle from a perfective; past: написавший."
+    }
+  ],
+  "summary": {
+    "tr": "Etken ortaç = который + fiil. Şimdiki -щий, geçmiş -вший / -ший. İsme cinsiyet, sayı, hâl olarak uyar.",
+    "en": "Active participle = который + verb. Present -щий, past -вший / -ший. Agrees in gender, number and case."
+  },
+  "requires": [
+    "ru.b1.kotoryj"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Студент, ___ книгу, — мой друг.",
+      "options": [
+        "читающий",
+        "читающая",
+        "читающего"
+      ],
+      "answers": [
+        "читающий"
+      ],
+      "hint": {
+        "tr": "студент eril, yalın.",
+        "en": "студент is masculine, nominative."
+      },
+      "why": {
+        "tr": "читающий.",
+        "en": "читающий."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Человек, ___ это письмо, живёт в Сибири.",
+      "options": [
+        "написавший",
+        "написающий",
+        "написанный"
+      ],
+      "answers": [
+        "написавший"
+      ],
+      "hint": {
+        "tr": "Mektubu yazan, geçmiş, etken.",
+        "en": "Who wrote, past, active."
+      },
+      "why": {
+        "tr": "Geçmiş etken: написавший.",
+        "en": "Past active: написавший."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Я знаю женщину, ___ в банке.",
+      "cue": {
+        "tr": "работать, şimdiki",
+        "en": "работать, present"
+      },
+      "answers": [
+        "работающую"
+      ],
+      "hint": {
+        "tr": "женщину → belirtme, dişil.",
+        "en": "женщину → accusative feminine."
+      },
+      "why": {
+        "tr": "работающую.",
+        "en": "работающую."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Мы смотрели на улыбающегося ребёнка."
+      ],
+      "hint": {
+        "tr": "на + belirtme (canlı) + ortaç + isim.",
+        "en": "на + accusative (animate) + participle + noun."
+      },
+      "why": {
+        "tr": "Мы смотрели + на улыбающегося ребёнка.",
+        "en": "Мы смотрели + на улыбающегося ребёнка."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Студент, читающая книгу, — мой друг.",
+      "answers": [
+        "Студент, читающий книгу, — мой друг."
+      ],
+      "hint": {
+        "tr": "Ortaç isme uyuyor mu?",
+        "en": "Does the participle agree?"
+      },
+      "why": {
+        "tr": "читающий.",
+        "en": "читающий."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Treni kaçıran yolcular bekliyordu.",
+        "en": "The passengers who had missed the train were waiting."
+      },
+      "answers": [
+        "Пассажиры, опоздавшие на поезд, ждали.",
+        "Опоздавшие на поезд пассажиры ждали."
+      ],
+      "hint": {
+        "tr": "опоздать → опоздавшие.",
+        "en": "опоздать → опоздавшие."
+      },
+      "why": {
+        "tr": "Geçmiş etken ortaç, çoğul.",
+        "en": "Past active participle, plural."
+      }
+    }
+  ]
+}

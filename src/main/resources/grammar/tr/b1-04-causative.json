@@ -1,0 +1,68 @@
+{
+  "id": "tr.b1.causative",
+  "level": "B1",
+  "title": {"en": "Making someone do: the causative -dır / -t", "ru": "Заставить сделать: понудительный залог -dır / -t"},
+  "goal": {"en": "Say that you make, let or ask someone to do something: Saçımı kestirdim. Öğretmen bize kitap okuttu.", "ru": "Говорить, что вы заставляете, позволяете или поручаете кому-то сделать что-то: Saçımı kestirdim. Öğretmen bize kitap okuttu."},
+  "explanation": {
+    "en": [
+      "The causative suffix shows that the subject makes or lets someone else do the action, or has it done: kesmek (to cut) → kestirmek (to have cut), okumak (to read) → okutmak (to make read).",
+      "Its form: stems of more than one syllable ending in a vowel, l or r take -t (oku-t, bekle-t, anla-t, otur-t). Most other stems take -DIr with four-way harmony and t after voiceless consonants (yap-tır, kes-tir, öl-dür, ye-dir). A few short verbs take -Ir or -Ar: iç-ir, piş-ir, düş-ür, bit-ir, çık-ar.",
+      "The person who does the action is in the dative when the verb already has an object: Arabamı tamirciye yıkattım (I had the mechanic wash my car). Without an object it is in the accusative: Çocuğu güldürdü (He made the child laugh)."
+    ],
+    "ru": [
+      "Понудительный аффикс показывает, что подлежащее заставляет или позволяет кому-то сделать действие, либо поручает его: kesmek (резать) → kestirmek (подстричься у кого-то), okumak (читать) → okutmak (заставить читать).",
+      "Форма: многосложные основы на гласную, l или r получают -t (oku-t, bekle-t, anla-t, otur-t). Большинство других — -DIr с четырёхвариантной гармонией и t после глухих (yap-tır, kes-tir, öl-dür, ye-dir). Несколько коротких глаголов получают -Ir или -Ar: iç-ir, piş-ir, düş-ür, bit-ir, çık-ar.",
+      "Тот, кто выполняет действие, стоит в дательном падеже, если у глагола уже есть объект: Arabamı tamirciye yıkattım (Я попросил механика помыть мою машину). Без объекта — в винительном: Çocuğu güldürdü (Он рассмешил ребёнка)."
+    ]
+  },
+  "pattern": {"en": "long stem in vowel / l / r + -t · most stems + -DIr · iç, piş, düş, bit + -Ir / çık + -Ar", "ru": "многосложная основа на гласную / l / r + -t · большинство основ + -DIr · iç, piş, düş, bit + -Ir / çık + -Ar"},
+  "table": {
+    "columns": {"en": ["Verb", "Causative", "Meaning"], "ru": ["Глагол", "Понудительный", "Значение"]},
+    "rows": [
+      ["okumak", "okutmak", {"en": "make read, teach", "ru": "заставить читать, обучать"}],
+      ["beklemek", "bekletmek", {"en": "keep waiting", "ru": "заставить ждать"}],
+      ["yapmak", "yaptırmak", {"en": "have done", "ru": "поручить сделать"}],
+      ["kesmek", "kestirmek", {"en": "have cut", "ru": "отдать подстричь"}],
+      ["yemek", "yedirmek", {"en": "feed", "ru": "кормить"}],
+      ["içmek", "içirmek", {"en": "give to drink", "ru": "поить"}]
+    ]
+  },
+  "examples": [
+    {"text": "Dün berberde saçımı kestirdim.", "en": "I had my hair cut at the barber’s yesterday.", "ru": "Вчера я подстригся у парикмахера."},
+    {"text": "Öğretmen bize uzun bir metin okuttu.", "en": "The teacher made us read a long text.", "ru": "Учитель дал нам прочитать длинный текст."},
+    {"text": "Annem çocuğa yemek yediriyor.", "en": "My mother is feeding the child.", "ru": "Мама кормит ребёнка."},
+    {"text": "Arabamı her hafta yıkatıyorum.", "en": "I have my car washed every week.", "ru": "Я каждую неделю мою машину на мойке."},
+    {"text": "Bizi çok beklettiniz.", "en": "You kept us waiting a long time.", "ru": "Вы заставили нас долго ждать."}
+  ],
+  "steps": {
+    "en": ["Take the stem and count syllables: yıka (wash) has two syllables and ends in a vowel.", "So the causative is -t: yıka + t = yıkat.", "Add tense and ending: yıkat + ıyor + um = yıkatıyorum (I have it washed)."],
+    "ru": ["Возьмите основу и посчитайте слоги: yıka (мыть) — два слога, на гласную.", "Значит, понудительный аффикс -t: yıka + t = yıkat.", "Добавьте время и окончание: yıkat + ıyor + um = yıkatıyorum (мне моют)."]
+  },
+  "mistakes": [
+    {"wrong": "Öğretmen öğrencilere şiir okudurdu.", "right": "Öğretmen öğrencilere şiir okuttu.", "en": "oku has two syllables and ends in a vowel → -t: okuttu.", "ru": "oku — два слога, на гласную → -t: okuttu."},
+    {"wrong": "Saçımı kesdirdim.", "right": "Saçımı kestirdim.", "en": "After the voiceless s the suffix starts with t.", "ru": "После глухой s аффикс начинается с t."},
+    {"wrong": "Çocuğa süt içtirdim.", "right": "Çocuğa süt içirdim.", "en": "içmek is one of the verbs with -Ir: içirmek.", "ru": "içmek — один из глаголов с -Ir: içirmek."}
+  ],
+  "summary": {"en": "Causative: long stems in vowel / l / r → -t; most others → -DIr (t after voiceless); a few → -Ir / -Ar. The doer goes into the dative if there is an object.", "ru": "Понудительный залог: многосложные на гласную / l / r → -t; большинство → -DIr (t после глухих); несколько → -Ir / -Ar. Исполнитель в дательном падеже, если есть объект."},
+  "requires": ["tr.b1.passive"],
+  "exercises": [
+    {"type": "choice", "text": "Dün berberde saçımı kes___.", "options": ["tirdim", "terdim", "dırdım"], "answers": ["tirdim"],
+     "hint": {"en": "kes ends in the voiceless s; its vowel is e.", "ru": "kes оканчивается на глухую s; гласная e."},
+     "why": {"en": "-DIr → t after s, i after e: kes + tir + di + m = kestirdim.", "ru": "-DIr → t после s, i после e: kes + tir + di + m = kestirdim."}},
+    {"type": "choice", "text": "Öğretmen bize uzun bir metin oku___.", "options": ["ttu", "durdu", "rdu"], "answers": ["ttu"],
+     "hint": {"en": "oku has two syllables and ends in a vowel.", "ru": "oku — два слога, на гласную."},
+     "why": {"en": "→ -t: oku + t + tu = okuttu.", "ru": "→ -t: oku + t + tu = okuttu."}},
+    {"type": "fill", "text": "Annem çocuğa yemek ye___.", "cue": {"en": "(is feeding: makes eat, present)", "ru": "(кормит: заставляет есть, сейчас)"}, "answers": ["diriyor"],
+     "hint": {"en": "ye- has one syllable: -DIr.", "ru": "ye- односложный: -DIr."},
+     "why": {"en": "ye + dir + iyor = yediriyor.", "ru": "ye + dir + iyor = yediriyor."}},
+    {"type": "build", "answers": ["Arabamı her hafta yıkatıyorum."],
+     "hint": {"en": "Object, time, causative verb.", "ru": "Объект, время, понудительный глагол."},
+     "why": {"en": "Arabamı (my car) + her hafta (every week) + yıkatıyorum (I have it washed).", "ru": "Arabamı (мою машину) + her hafta (каждую неделю) + yıkatıyorum (мне моют)."}},
+    {"type": "correct", "text": "Öğretmen öğrencilere şiir okudurdu.", "answers": ["Öğretmen öğrencilere şiir okuttu."],
+     "hint": {"en": "Which causative suffix does oku- take?", "ru": "Какой понудительный аффикс у oku-?"},
+     "why": {"en": "Long vowel stems take -t: okuttu.", "ru": "Многосложные основы на гласную получают -t: okuttu."}},
+    {"type": "translate", "source": {"en": "I had my hair cut.", "ru": "Я подстригся (у парикмахера)."}, "answers": ["Saçımı kestirdim.", "Ben saçımı kestirdim."], "anyOrder": true,
+     "hint": {"en": "saç = hair; kesmek → have cut.", "ru": "saç = волосы; kesmek → отдать подстричь."},
+     "why": {"en": "saç + ım + ı = saçımı; kes + tir + di + m.", "ru": "saç + ım + ı = saçımı; kes + tir + di + m."}}
+  ]
+}

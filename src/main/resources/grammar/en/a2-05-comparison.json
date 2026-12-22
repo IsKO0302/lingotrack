@@ -1,0 +1,249 @@
+{
+  "id": "en.a2.comparison",
+  "level": "A2",
+  "title": {
+    "tr": "Karşılaştırma: -er / more, -est / most",
+    "ru": "Сравнение: -er / more, -est / most"
+  },
+  "goal": {
+    "tr": "İnsanları ve şeyleri karşılaştırın: Ankara is bigger than Izmir. This is the most beautiful city.",
+    "ru": "Сравнивать людей и предметы: Ankara is bigger than Izmir. This is the most beautiful city."
+  },
+  "explanation": {
+    "tr": [
+      "Kısa (tek heceli) sıfatlar -er … than ve the -est alır: old → older than → the oldest. Ünlü + ünsüz ile bitenlerde ünsüz ikilenir: big → bigger → the biggest. -y → -ier / -iest: happy → happier → the happiest.",
+      "Uzun sıfatlar (iki heceden fazla) more … than ve the most kullanır: expensive → more expensive than → the most expensive. Düzensizler: good → better → the best, bad → worse → the worst, far → farther / further.",
+      "Eşitlik için as … as kullanılır: She is as tall as her brother. Olumsuz: not as … as: This film isn’t as good as the book."
+    ],
+    "ru": [
+      "Короткие (односложные) прилагательные получают -er … than и the -est: old → older than → the oldest. Если слово кончается на гласную + согласную, согласная удваивается: big → bigger → the biggest. -y → -ier / -iest: happy → happier → the happiest.",
+      "Длинные прилагательные (больше двух слогов) используют more … than и the most: expensive → more expensive than → the most expensive. Неправильные: good → better → the best, bad → worse → the worst, far → farther / further.",
+      "Равенство выражается через as … as: She is as tall as her brother. Отрицание: not as … as: This film isn’t as good as the book."
+    ]
+  },
+  "pattern": {
+    "tr": "kısa sıfat + -er than / the + -est · uzun sıfat: more … than / the most … · as … as",
+    "ru": "короткое прил. + -er than / the + -est · длинное: more … than / the most … · as … as"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Sıfat",
+        "Karşılaştırma",
+        "En üstünlük"
+      ],
+      "ru": [
+        "Прилагательное",
+        "Сравнительная",
+        "Превосходная"
+      ]
+    },
+    "rows": [
+      [
+        "old",
+        "older",
+        "the oldest"
+      ],
+      [
+        "big",
+        "bigger",
+        "the biggest"
+      ],
+      [
+        "happy",
+        "happier",
+        "the happiest"
+      ],
+      [
+        "expensive",
+        "more expensive",
+        "the most expensive"
+      ],
+      [
+        "good",
+        "better",
+        "the best"
+      ],
+      [
+        "bad",
+        "worse",
+        "the worst"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Ankara is bigger than Izmir.",
+      "tr": "Ankara İzmir’den büyüktür.",
+      "ru": "Анкара больше Измира."
+    },
+    {
+      "text": "This phone is more expensive than that one.",
+      "tr": "Bu telefon şundan daha pahalı.",
+      "ru": "Этот телефон дороже того."
+    },
+    {
+      "text": "Everest is the highest mountain in the world.",
+      "tr": "Everest dünyanın en yüksek dağıdır.",
+      "ru": "Эверест — самая высокая гора в мире."
+    },
+    {
+      "text": "Today is better than yesterday.",
+      "tr": "Bugün dünden daha iyi.",
+      "ru": "Сегодня лучше, чем вчера."
+    },
+    {
+      "text": "My brother is as tall as my father.",
+      "tr": "Erkek kardeşim babam kadar uzun.",
+      "ru": "Мой брат такого же роста, как отец."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Sıfatın uzunluğuna bakın: interesting → uzun.",
+      "Uzun → more … than.",
+      "Cümle: This book is more interesting than that one."
+    ],
+    "ru": [
+      "Посмотрите на длину прилагательного: interesting → длинное.",
+      "Длинное → more … than.",
+      "Предложение: This book is more interesting than that one."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Ankara is more big than Izmir.",
+      "right": "Ankara is bigger than Izmir.",
+      "tr": "Kısa sıfat -er alır.",
+      "ru": "Короткое прилагательное получает -er."
+    },
+    {
+      "wrong": "This is the most cheap hotel.",
+      "right": "This is the cheapest hotel.",
+      "tr": "cheap kısa: the cheapest.",
+      "ru": "cheap короткое: the cheapest."
+    },
+    {
+      "wrong": "Today is gooder than yesterday.",
+      "right": "Today is better than yesterday.",
+      "tr": "good düzensizdir: better.",
+      "ru": "good — неправильное: better."
+    }
+  ],
+  "summary": {
+    "tr": "Kısa: -er than, the -est. Uzun: more / the most. good → better → best, bad → worse → worst. Eşitlik: as … as.",
+    "ru": "Короткие: -er than, the -est. Длинные: more / the most. good → better → best, bad → worse → worst. Равенство: as … as."
+  },
+  "requires": [
+    "en.a1.to-be"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Ankara is ___ than Izmir.",
+      "options": [
+        "bigger",
+        "more big",
+        "biger"
+      ],
+      "answers": [
+        "bigger"
+      ],
+      "hint": {
+        "tr": "big kısa bir sıfattır.",
+        "ru": "big — короткое прилагательное."
+      },
+      "why": {
+        "tr": "big → bigger (g ikilenir).",
+        "ru": "big → bigger (g удваивается)."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "This is ___ hotel in the city.",
+      "options": [
+        "the most expensive",
+        "the expensivest",
+        "more expensive"
+      ],
+      "answers": [
+        "the most expensive"
+      ],
+      "hint": {
+        "tr": "expensive uzun; en üstünlük.",
+        "ru": "expensive длинное; превосходная степень."
+      },
+      "why": {
+        "tr": "the most expensive.",
+        "ru": "the most expensive."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Today is ___ than yesterday.",
+      "cue": {
+        "tr": "good, karşılaştırma",
+        "ru": "good, сравнительная"
+      },
+      "answers": [
+        "better"
+      ],
+      "hint": {
+        "tr": "good düzensizdir.",
+        "ru": "good — неправильное."
+      },
+      "why": {
+        "tr": "good → better.",
+        "ru": "good → better."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "My brother is as tall as my father."
+      ],
+      "hint": {
+        "tr": "as … as eşitlik bildirir.",
+        "ru": "as … as выражает равенство."
+      },
+      "why": {
+        "tr": "My brother + is + as tall as + my father.",
+        "ru": "My brother + is + as tall as + my father."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "This is the most cheap hotel.",
+      "answers": [
+        "This is the cheapest hotel."
+      ],
+      "hint": {
+        "tr": "cheap kısa mı uzun mu?",
+        "ru": "cheap короткое или длинное?"
+      },
+      "why": {
+        "tr": "Kısa → the cheapest.",
+        "ru": "Короткое → the cheapest."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Everest dünyanın en yüksek dağıdır.",
+        "ru": "Эверест — самая высокая гора в мире."
+      },
+      "answers": [
+        "Everest is the highest mountain in the world.",
+        "Mount Everest is the highest mountain in the world."
+      ],
+      "hint": {
+        "tr": "high → the highest.",
+        "ru": "high → the highest."
+      },
+      "why": {
+        "tr": "En üstünlük + in the world.",
+        "ru": "Превосходная степень + in the world."
+      }
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "id": "en.b2.inversion",
+  "level": "B2",
+  "title": {
+    "tr": "Vurgu için devrik yapı: Never have I…",
+    "ru": "Инверсия для выразительности: Never have I…"
+  },
+  "goal": {
+    "tr": "Olumsuz zarflarla güçlü vurgu yapın: Never have I seen such a beautiful place. Not only is it cheap, but it is also fast.",
+    "ru": "Усиливать высказывание отрицательными наречиями: Never have I seen such a beautiful place. Not only is it cheap, but it is also fast."
+  },
+  "explanation": {
+    "tr": [
+      "Resmî veya etkileyici dilde olumsuz ya da kısıtlayıcı bir zarf cümlenin başına gelirse, soru cümlesindeki gibi yardımcı fiil özneden önce gelir: I have never seen … → Never have I seen …",
+      "Yardımcı fiil yoksa do / does / did eklenir: I rarely go out → Rarely do I go out. She didn’t only sing… → Not only did she sing, but she also danced. Sık kullanılanlar: never, rarely, seldom, hardly … when, no sooner … than, not only … but also, only then, under no circumstances.",
+      "Devrik yapı sadece zarf cümle başındaysa kullanılır: I have never seen it (normal sıra). Günlük konuşmada nadirdir; yazılı ve resmî metinlerde görülür."
+    ],
+    "ru": [
+      "В официальной или эмоциональной речи, если в начало предложения выносится отрицательное или ограничительное наречие, вспомогательный глагол встаёт перед подлежащим, как в вопросе: I have never seen … → Never have I seen …",
+      "Если вспомогательного глагола нет, добавляется do / does / did: I rarely go out → Rarely do I go out. Not only did she sing, but she also danced. Частые слова: never, rarely, seldom, hardly … when, no sooner … than, not only … but also, only then, under no circumstances.",
+      "Инверсия нужна только тогда, когда наречие стоит в начале: I have never seen it (обычный порядок). В бытовой речи встречается редко, характерна для письменных и официальных текстов."
+    ]
+  },
+  "pattern": {
+    "tr": "olumsuz zarf + yardımcı fiil + özne + fiil (… do / does / did yoksa)",
+    "ru": "отрицательное наречие + вспомогательный глагол + подлежащее + глагол (иначе do / does / did)"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Normal",
+        "Devrik"
+      ],
+      "ru": [
+        "Обычный порядок",
+        "Инверсия"
+      ]
+    },
+    "rows": [
+      [
+        "I have never seen such a view.",
+        "Never have I seen such a view."
+      ],
+      [
+        "I rarely go out.",
+        "Rarely do I go out."
+      ],
+      [
+        "It is not only cheap but also fast.",
+        "Not only is it cheap, but it is also fast."
+      ],
+      [
+        "As soon as I arrived, it rained.",
+        "No sooner had I arrived than it rained."
+      ],
+      [
+        "You must not open it.",
+        "Under no circumstances must you open it."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Never have I seen such a beautiful place.",
+      "tr": "Hiç böyle güzel bir yer görmedim.",
+      "ru": "Никогда я не видел такого красивого места."
+    },
+    {
+      "text": "Rarely do we eat out these days.",
+      "tr": "Bu aralar nadiren dışarıda yemek yiyoruz.",
+      "ru": "В последнее время мы редко едим вне дома."
+    },
+    {
+      "text": "Not only is this phone cheap, but it is also fast.",
+      "tr": "Bu telefon sadece ucuz değil, aynı zamanda hızlı.",
+      "ru": "Этот телефон не только дешёвый, но и быстрый."
+    },
+    {
+      "text": "No sooner had I arrived than it started to rain.",
+      "tr": "Varır varmaz yağmur başladı.",
+      "ru": "Не успел я приехать, как пошёл дождь."
+    },
+    {
+      "text": "Under no circumstances should you open this door.",
+      "tr": "Bu kapıyı hiçbir koşulda açmamalısınız.",
+      "ru": "Ни при каких обстоятельствах не открывайте эту дверь."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Zarfı başa alın: Rarely.",
+      "Yardımcı fiil yok → do ekleyin.",
+      "do + özne + fiil: Rarely do I go out."
+    ],
+    "ru": [
+      "Вынесите наречие вперёд: Rarely.",
+      "Вспомогательного глагола нет → добавьте do.",
+      "do + подлежащее + глагол: Rarely do I go out."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Never I have seen such a view.",
+      "right": "Never have I seen such a view.",
+      "tr": "Zarftan sonra yardımcı fiil özneden önce gelir.",
+      "ru": "После наречия вспомогательный глагол ставится перед подлежащим."
+    },
+    {
+      "wrong": "Rarely I go out.",
+      "right": "Rarely do I go out.",
+      "tr": "Yardımcı fiil yoksa do eklenir.",
+      "ru": "Без вспомогательного глагола добавляется do."
+    },
+    {
+      "wrong": "Not only she sang, but she also danced.",
+      "right": "Not only did she sing, but she also danced.",
+      "tr": "Geçmişte did + yalın fiil.",
+      "ru": "В прошлом did + глагол."
+    }
+  ],
+  "summary": {
+    "tr": "Olumsuz zarf başta → yardımcı fiil + özne (soru sırası). Yardımcı yoksa do / does / did. Resmî ve vurgulu dil.",
+    "ru": "Отрицательное наречие в начале → вспомогательный глагол + подлежащее (вопросительный порядок). Нет вспомогательного — do / does / did. Книжный, выразительный стиль."
+  },
+  "requires": [
+    "en.b2.narrative-tenses"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Never ___ such a beautiful place.",
+      "options": [
+        "have I seen",
+        "I have seen",
+        "I saw"
+      ],
+      "answers": [
+        "have I seen"
+      ],
+      "hint": {
+        "tr": "Never başta.",
+        "ru": "Never в начале."
+      },
+      "why": {
+        "tr": "Devrik: have + I + seen.",
+        "ru": "Инверсия: have + I + seen."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Rarely ___ out these days.",
+      "options": [
+        "do we eat",
+        "we eat",
+        "we do eat"
+      ],
+      "answers": [
+        "do we eat"
+      ],
+      "hint": {
+        "tr": "Yardımcı fiil yok.",
+        "ru": "Вспомогательного глагола нет."
+      },
+      "why": {
+        "tr": "do + we + eat.",
+        "ru": "do + we + eat."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "No sooner ___ I arrived than it started to rain.",
+      "cue": {
+        "tr": "daha önceki olay",
+        "ru": "более раннее"
+      },
+      "answers": [
+        "had"
+      ],
+      "hint": {
+        "tr": "No sooner + Past Perfect devrik.",
+        "ru": "No sooner + инверсия в Past Perfect."
+      },
+      "why": {
+        "tr": "No sooner had I arrived.",
+        "ru": "No sooner had I arrived."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Not only is this phone cheap, but it is also fast."
+      ],
+      "hint": {
+        "tr": "Not only + is + özne …, but … also.",
+        "ru": "Not only + is + подлежащее …, but … also."
+      },
+      "why": {
+        "tr": "Not only is this phone cheap + but it is also fast.",
+        "ru": "Not only is this phone cheap + but it is also fast."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Never I have seen such a view.",
+      "answers": [
+        "Never have I seen such a view."
+      ],
+      "hint": {
+        "tr": "Zarftan sonra sıra nasıl?",
+        "ru": "Какой порядок после наречия?"
+      },
+      "why": {
+        "tr": "have + I.",
+        "ru": "have + I."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Nadiren dışarı çıkarım.",
+        "ru": "Я редко выхожу из дома."
+      },
+      "answers": [
+        "Rarely do I go out.",
+        "I rarely go out."
+      ],
+      "hint": {
+        "tr": "Rarely + do + I + go out.",
+        "ru": "Rarely + do + I + go out."
+      },
+      "why": {
+        "tr": "Devrik veya normal sıra; ikisi de doğru.",
+        "ru": "Инверсия или обычный порядок — оба верны."
+      }
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "tr.a2.future",
+  "level": "A2",
+  "title": {"en": "The future: -(y)acak", "ru": "Будущее время: -(y)acak"},
+  "goal": {"en": "Talk about plans and predictions: Yarın geleceğim. Hava güzel olacak.", "ru": "Говорить о планах и прогнозах: Yarın geleceğim. Hava güzel olacak."},
+  "explanation": {
+    "en": [
+      "The future suffix is -(y)AcAk with two-way harmony: yapacak, gelecek. After a vowel y comes in: okuyacak, bekleyecek.",
+      "Before an ending that starts with a vowel the final k softens to ğ: yapacağım, yapacağız. Before a consonant it stays: yapacaksın, yapacaksınız, yapacaklar.",
+      "git- and et- change t to d before the vowel: gideceğim, edeceğim. The negative is -mAyAcAk: gelmeyeceğim, yapmayacaksın.",
+      "The future is used for plans and for predictions. A question puts mı after the verb: Gelecek misin? (Will you come?)"
+    ],
+    "ru": [
+      "Аффикс будущего времени — -(y)AcAk с двухвариантной гармонией: yapacak, gelecek. После гласной появляется y: okuyacak, bekleyecek.",
+      "Перед окончанием на гласную конечное k озвончается в ğ: yapacağım, yapacağız. Перед согласной оно сохраняется: yapacaksın, yapacaksınız, yapacaklar.",
+      "У git- и et- перед гласной t переходит в d: gideceğim, edeceğim. Отрицание — -mAyAcAk: gelmeyeceğim, yapmayacaksın.",
+      "Будущее время используется для планов и прогнозов. В вопросе mı ставится после глагола: Gelecek misin? (Ты придёшь?)"
+    ]
+  },
+  "pattern": {"en": "stem + -(y)AcAk + ending (k → ğ before a vowel) · negative: stem + -mAyAcAk + ending", "ru": "основа + -(y)AcAk + окончание (k → ğ перед гласной) · отрицание: основа + -mAyAcAk + окончание"},
+  "table": {
+    "columns": {"en": ["Person", "yapmak", "gelmek", "negative of gelmek"], "ru": ["Лицо", "yapmak", "gelmek", "отрицание gelmek"]},
+    "rows": [
+      ["ben", "yapacağım", "geleceğim", "gelmeyeceğim"],
+      ["sen", "yapacaksın", "geleceksin", "gelmeyeceksin"],
+      ["o", "yapacak", "gelecek", "gelmeyecek"],
+      ["biz", "yapacağız", "geleceğiz", "gelmeyeceğiz"],
+      ["siz", "yapacaksınız", "geleceksiniz", "gelmeyeceksiniz"],
+      ["onlar", "yapacaklar", "gelecekler", "gelmeyecekler"]
+    ]
+  },
+  "examples": [
+    {"text": "Yarın sana telefon edeceğim.", "en": "I will call you tomorrow.", "ru": "Завтра я тебе позвоню."},
+    {"text": "Yarın hava güzel olacak.", "en": "The weather will be nice tomorrow.", "ru": "Завтра будет хорошая погода."},
+    {"text": "Bu akşam ne yapacaksın?", "en": "What will you do tonight?", "ru": "Что ты будешь делать сегодня вечером?"},
+    {"text": "Biz gelecek yıl Türkiye’ye gideceğiz.", "en": "We will go to Turkey next year.", "ru": "В следующем году мы поедем в Турцию."},
+    {"text": "Onlar partiye gelmeyecek.", "en": "They will not come to the party.", "ru": "Они не придут на вечеринку."}
+  ],
+  "steps": {
+    "en": ["Take the stem: okumak → oku.", "It ends in a vowel, so add y: oku + yacak.", "ben → -Im; k becomes ğ before the vowel: okuyacağım."],
+    "ru": ["Возьмите основу: okumak → oku.", "Она на гласную, поэтому добавьте y: oku + yacak.", "ben → -Im; перед гласной k → ğ: okuyacağım."]
+  },
+  "mistakes": [
+    {"wrong": "Ben yarın gelecekim.", "right": "Ben yarın geleceğim.", "en": "Before the vowel of -im the k softens to ğ.", "ru": "Перед гласной окончания -im k переходит в ğ."},
+    {"wrong": "Yarın gitacağım.", "right": "Yarın gideceğim.", "en": "git has front harmony and t → d: gideceğim.", "ru": "У git гармония переднего ряда и t → d: gideceğim."},
+    {"wrong": "Ben okuacağım.", "right": "Ben okuyacağım.", "en": "Between two vowels the buffer y is needed.", "ru": "Между двумя гласными нужна связка y."}
+  ],
+  "summary": {"en": "Future = -(y)acak / -(y)ecek; k → ğ before a vowel ending. git/et → gid/ed. Negative -mayacak / -meyecek.", "ru": "Будущее = -(y)acak / -(y)ecek; k → ğ перед окончанием на гласную. git/et → gid/ed. Отрицание -mayacak / -meyecek."},
+  "requires": ["tr.a2.past"],
+  "exercises": [
+    {"type": "choice", "text": "Yarın sana telefon ed___.", "options": ["eceğim", "ecekim", "acağım"], "answers": ["eceğim"],
+     "hint": {"en": "et- has the front vowel e; the ending starts with a vowel.", "ru": "В et- гласная переднего ряда e; окончание начинается с гласной."},
+     "why": {"en": "-ecek + im → eceğim: k softens before the vowel.", "ru": "-ecek + im → eceğim: перед гласной k озвончается."}},
+    {"type": "choice", "text": "Biz gelecek yıl Türkiye’ye gid___.", "options": ["eceğiz", "eceğim", "ecekler"], "answers": ["eceğiz"],
+     "hint": {"en": "The subject is biz.", "ru": "Подлежащее — biz."},
+     "why": {"en": "biz → -Iz: gideceğiz. -eceğim is ben, -ecekler is onlar.", "ru": "biz → -Iz: gideceğiz. -eceğim — для ben, -ecekler — для onlar."}},
+    {"type": "fill", "text": "Bu akşam ne yap___?", "cue": {"en": "(what will you do, sen)", "ru": "(что ты будешь делать)"}, "answers": ["acaksın"],
+     "hint": {"en": "The ending of sen starts with a consonant.", "ru": "Окончание sen начинается с согласной."},
+     "why": {"en": "yap + acak + sın: before s the k stays.", "ru": "yap + acak + sın: перед s k сохраняется."}},
+    {"type": "build", "answers": ["Yarın hava güzel olacak."],
+     "hint": {"en": "Time, subject, adjective, verb.", "ru": "Время, подлежащее, прилагательное, глагол."},
+     "why": {"en": "Yarın (tomorrow) + hava (weather) + güzel (nice) + olacak (will be).", "ru": "Yarın (завтра) + hava (погода) + güzel (хорошая) + olacak (будет)."}},
+    {"type": "correct", "text": "Ben yarın gelecekim.", "answers": ["Ben yarın geleceğim.", "Yarın geleceğim."],
+     "hint": {"en": "What happens to k before a vowel?", "ru": "Что происходит с k перед гласной?"},
+     "why": {"en": "gelecek + im → geleceğim.", "ru": "gelecek + im → geleceğim."}},
+    {"type": "translate", "source": {"en": "We will not wait.", "ru": "Мы не будем ждать."}, "answers": ["Biz beklemeyeceğiz.", "Beklemeyeceğiz."],
+     "hint": {"en": "bekle- + negative + future + biz.", "ru": "bekle- + отрицание + будущее + biz."},
+     "why": {"en": "bekle + me + yecek + iz → beklemeyeceğiz.", "ru": "bekle + me + yecek + iz → beklemeyeceğiz."}}
+  ]
+}

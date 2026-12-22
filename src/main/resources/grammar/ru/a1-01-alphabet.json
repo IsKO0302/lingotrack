@@ -1,0 +1,278 @@
+{
+  "id": "ru.a1.alphabet",
+  "level": "A1",
+  "title": {
+    "tr": "Kiril alfabesi ve okuma",
+    "en": "The Cyrillic alphabet and reading"
+  },
+  "goal": {
+    "tr": "Rus harflerini tanıyın ve kelimeleri okuyun: мама, дом, кот, чай.",
+    "en": "Recognise Russian letters and read words: мама, дом, кот, чай."
+  },
+  "explanation": {
+    "tr": [
+      "Rus alfabesinde 33 harf vardır. Bazıları Latin harflerine benzer ve aynı okunur: А, К, М, О, Т (мама, кот). Bazıları benzer görünür ama farklı okunur: В = v, Н = n, Р = r, С = s, У = u, Х = h (хор).",
+      "Yeni harfler: Б = b, Г = g, Д = d, Ж = j (жена), З = z, И = i, Й = y (чай), Л = l, П = p, Ф = f, Ц = ts, Ч = ç (чай), Ш = ş (шко́ла), Щ = şç, Ы (kalın ı), Э = e, Ю = yu, Я = ya. Ь (yumuşatma işareti) ve Ъ (sertlik işareti) ses değildir.",
+      "Rusçada her kelimenin bir vurgulu hecesi vardır. Vurgusuz О genelde “a” gibi okunur: молоко́ → [malakó], вода́ → [vadá]. Ё her zaman vurgulu ve “yo” okunur, ama yazıda çoğu zaman Е olarak yazılır."
+    ],
+    "en": [
+      "The Russian alphabet has 33 letters. Some look and sound like Latin letters: А, К, М, О, Т (мама, кот). Some look familiar but sound different: В = v, Н = n, Р = r, С = s, У = u, Х = kh (хор).",
+      "New letters: Б = b, Г = g, Д = d, Ж = zh (жена), З = z, И = i, Й = y (чай), Л = l, П = p, Ф = f, Ц = ts, Ч = ch (чай), Ш = sh (школа), Щ = shch, Ы (a hard “i”), Э = e, Ю = yu, Я = ya. Ь (soft sign) and Ъ (hard sign) are not sounds of their own.",
+      "Every Russian word has one stressed syllable. Unstressed О usually sounds like “a”: молоко́ → [malakó], вода́ → [vadá]. Ё is always stressed and sounds “yo”, but in print it is often written as Е."
+    ]
+  },
+  "pattern": {
+    "tr": "harf → ses · vurgusuz о → [a] · ь önceki ünsüzü yumuşatır",
+    "en": "letter → sound · unstressed о → [a] · ь softens the consonant before it"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Harf",
+        "Ses",
+        "Örnek"
+      ],
+      "en": [
+        "Letter",
+        "Sound",
+        "Example"
+      ]
+    },
+    "rows": [
+      [
+        "В в",
+        "v",
+        "вода"
+      ],
+      [
+        "Н н",
+        "n",
+        "нос"
+      ],
+      [
+        "Р р",
+        "r",
+        "рука"
+      ],
+      [
+        "С с",
+        "s",
+        "сок"
+      ],
+      [
+        "Ж ж",
+        {
+          "tr": "j",
+          "en": "zh"
+        },
+        "жена"
+      ],
+      [
+        "Ч ч",
+        {
+          "tr": "ç",
+          "en": "ch"
+        },
+        "чай"
+      ],
+      [
+        "Ш ш",
+        {
+          "tr": "ş",
+          "en": "sh"
+        },
+        "школа"
+      ],
+      [
+        "Ы ы",
+        {
+          "tr": "kalın ı",
+          "en": "hard i"
+        },
+        "сын"
+      ],
+      [
+        "Я я",
+        "ya",
+        "я"
+      ],
+      [
+        "Ю ю",
+        "yu",
+        "юг"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Это мама.",
+      "tr": "Bu annem.",
+      "en": "This is Mum."
+    },
+    {
+      "text": "Это дом.",
+      "tr": "Bu bir ev.",
+      "en": "This is a house."
+    },
+    {
+      "text": "Вот кот.",
+      "tr": "İşte bir kedi.",
+      "en": "Here is a cat."
+    },
+    {
+      "text": "Это чай и сок.",
+      "tr": "Bu çay ve meyve suyu.",
+      "en": "This is tea and juice."
+    },
+    {
+      "text": "Это вода.",
+      "tr": "Bu su.",
+      "en": "This is water."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Harfleri tek tek okuyun: Д-О-М.",
+      "Sesleri birleştirin: дом [dom].",
+      "Vurguyu bulun ve vurgusuz о’yu a gibi okuyun: вода́ [vadá]."
+    ],
+    "en": [
+      "Read the letters one by one: Д-О-М.",
+      "Join the sounds: дом [dom].",
+      "Find the stress and read unstressed о like a: вода́ [vadá]."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "син (oğul / son)",
+      "right": "сын",
+      "tr": "“Oğul” kelimesi kalın ы ile yazılır.",
+      "en": "The word for “son” is written with the hard ы."
+    },
+    {
+      "wrong": "[moloko]",
+      "right": "[malakó]",
+      "tr": "Vurgusuz о “a” gibi okunur.",
+      "en": "Unstressed о is pronounced like a."
+    },
+    {
+      "wrong": "чаи (bir çay)",
+      "right": "чай",
+      "tr": "Kısa “y” sesi й ile yazılır.",
+      "en": "The short “y” sound is written with й."
+    }
+  ],
+  "summary": {
+    "tr": "33 harf. В = v, Н = n, Р = r, С = s, У = u, Х = h. Vurgusuz о → a. Ь ve Ъ ses değil.",
+    "en": "33 letters. В = v, Н = n, Р = r, С = s, У = u, Х = kh. Unstressed о → a. Ь and Ъ are not sounds."
+  },
+  "requires": [],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Я пью ___.",
+      "options": [
+        "сок",
+        "дом",
+        "кот"
+      ],
+      "answers": [
+        "сок"
+      ],
+      "hint": {
+        "tr": "Я пью = içiyorum. İçilebilen şey hangisi?",
+        "en": "Я пью = I drink. Which one can you drink?"
+      },
+      "why": {
+        "tr": "сок = meyve suyu; дом = ev, кот = kedi.",
+        "en": "сок = juice; дом = house, кот = cat."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Мама пьёт ___.",
+      "options": [
+        "чай",
+        "чяй",
+        "шай"
+      ],
+      "answers": [
+        "чай"
+      ],
+      "hint": {
+        "tr": "Ч = ç / ch; kısa y = й.",
+        "en": "Ч = ch; short y = й."
+      },
+      "why": {
+        "tr": "чай: ч + а + й.",
+        "en": "чай: ч + а + й."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Это ___.",
+      "cue": {
+        "tr": "anne / mum",
+        "en": "anne / mum"
+      },
+      "answers": [
+        "мама"
+      ],
+      "hint": {
+        "tr": "İki hece: ма-ма.",
+        "en": "Two syllables: ма-ма."
+      },
+      "why": {
+        "tr": "мама = anne / mum.",
+        "en": "мама = anne / mum."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Это чай и сок."
+      ],
+      "hint": {
+        "tr": "Это + isim + и + isim.",
+        "en": "Это + noun + и + noun."
+      },
+      "why": {
+        "tr": "Это (bu / this) + чай + и (ve / and) + сок.",
+        "en": "Это (bu / this) + чай + и (ve / and) + сок."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Это вада.",
+      "answers": [
+        "Это вода."
+      ],
+      "hint": {
+        "tr": "Okunuşu [vadá] ama yazılışı?",
+        "en": "It sounds [vadá], but how is it spelled?"
+      },
+      "why": {
+        "tr": "Yazıda о: вода.",
+        "en": "Spelled with о: вода."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bu bir kedi.",
+        "en": "This is a cat."
+      },
+      "answers": [
+        "Это кот."
+      ],
+      "hint": {
+        "tr": "Это + кот.",
+        "en": "Это + кот."
+      },
+      "why": {
+        "tr": "Rusçada “bir” ve “is” yoktur.",
+        "en": "Russian has no word for “a” or “is” here."
+      }
+    }
+  ]
+}

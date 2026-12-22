@@ -1,0 +1,44 @@
+/* Project document: A4, cover page, contents, running header */
+@page { size: A4; margin: 20mm 18mm 20mm 18mm;
+  @top-left { content: "LingoTrack · Proje Tanıtımı"; font: 600 8pt "Manrope"; color: #8B91A8; }
+  @top-right { content: "Nesne Tabanlı Programlama · Final Projesi"; font: 600 8pt "Manrope"; color: #8B91A8; }
+  @bottom-center { content: "Sayfa " counter(page) " / " counter(pages); font: 600 8.5pt "Manrope"; color: #5F657B; }
+}
+@page cover { margin: 0; @top-left { content: none; } @top-right { content: none; } @bottom-center { content: none; } }
+body { font-size: 10.3pt; }
+.cover { page: cover; height: 297mm; padding: 34mm 22mm 20mm; color: #fff; position: relative;
+  background: linear-gradient(150deg, #3F5BD0 0%, #6A4FD0 58%, #927BE8 100%); break-after: page; }
+.cover .logo { width: 64px; height: 64px; border-radius: 16px; background: rgba(255,255,255,0.16);
+  border: 1px solid rgba(255,255,255,0.4); display: flex; align-items: center; justify-content: center;
+  font-size: 26pt; font-weight: 800; }
+.cover h1 { font-size: 40pt; font-weight: 800; margin: 14mm 0 2mm; color: #fff; }
+.cover .subtitle { font-size: 16pt; font-weight: 600; color: #F0ECFD; margin: 0 0 12mm; max-width: 150mm; }
+.cover .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; max-width: 160mm; }
+.cover .fact { background: rgba(255,255,255,0.13); border: 1px solid rgba(255,255,255,0.3); border-radius: 10px;
+  padding: 3mm 4mm; }
+.cover .fact b { display: block; font-size: 15pt; font-weight: 800; color: #fff; }
+.cover .fact span { font-size: 9pt; color: #E9EDFD; }
+.cover .shot { margin-top: 12mm; max-width: 166mm; border-radius: 10px; border: 1px solid rgba(255,255,255,0.45);
+  box-shadow: 0 6mm 14mm rgba(20, 20, 60, 0.35); }
+.cover .foot { position: absolute; left: 22mm; right: 22mm; bottom: 16mm; font-size: 9pt; color: #E9EDFD;
+  border-top: 1px solid rgba(255,255,255,0.35); padding-top: 3mm; }
+.toc { break-after: page; }
+.toc-title { font-size: 22pt; margin: 0 0 6mm; }
+.toc ol { list-style: none; padding: 0; margin: 0; }
+.toc li { display: flex; align-items: baseline; padding: 1.7mm 0; border-bottom: 1px dotted #CDD2E6; font-size: 11pt; }
+.toc-link { flex: 1; font-weight: 600; }
+.toc-page { font-weight: 800; color: var(--blue-strong); min-width: 10mm; text-align: right; }
+h2 { font-size: 17pt; margin: 1.6em 0 0.6em; padding-bottom: 0.25em; border-bottom: 2px solid var(--blue-soft); }
+h2.section-start { break-before: page; margin-top: 0; }
+h3 { font-size: 12pt; margin: 1.1em 0 0.4em; }
+.diagram { break-inside: avoid; margin: 0.6em 0 1.2em; text-align: center; }
+.diagram svg { max-width: 100%; height: auto; }
+.diagram figcaption { font-size: 0.82em; color: var(--text-soft); margin-top: 0.4em; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+.two figure { margin: 0.3em 0 0.8em; }
+.stat-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3mm; margin: 0.6em 0 1em; break-inside: avoid; }
+.stat { border: 1px solid var(--line); border-radius: 10px; padding: 3mm; background: var(--quiet); }
+.stat b { display: block; font-size: 17pt; font-weight: 800; color: var(--blue-strong); }
+.stat span { font-size: 8.5pt; color: var(--text-soft); }
+
+td:first-child code { white-space: nowrap; }

@@ -1,0 +1,244 @@
+{
+  "id": "en.a1.there-is",
+  "level": "A1",
+  "title": {
+    "tr": "Var / yok: there is, there are",
+    "ru": "Есть / нет: there is, there are"
+  },
+  "goal": {
+    "tr": "Bir yerde ne olduğunu söyleyin: There is a park near my house. There are two beds in the room.",
+    "ru": "Говорить, что где находится: There is a park near my house. There are two beds in the room."
+  },
+  "explanation": {
+    "tr": [
+      "Türkçedeki “var” anlamı için İngilizcede there is (tekil) ve there are (çoğul) kullanılır: There is a book on the table. There are three books on the table. Kısa biçim: there’s.",
+      "Olumsuz: There isn’t a …, There aren’t any …: There aren’t any chairs. Soru: Is there a …? Are there any …? Kısa cevap: Yes, there is. / No, there aren’t.",
+      "Sayılamayan isimler tekil gibi davranır: There is some milk in the fridge. Yer bilgisi genelde cümlenin sonuna gelir."
+    ],
+    "ru": [
+      "Для русского «есть / находится» в значении наличия используется there is (ед. ч.) и there are (мн. ч.): There is a book on the table. There are three books on the table. Краткая форма: there’s. Русское предложение часто начинается с места («На столе книга»), английское — с there.",
+      "Отрицание: There isn’t a …, There aren’t any …: There aren’t any chairs. Вопрос: Is there a …? Are there any …? Краткий ответ: Yes, there is. / No, there aren’t.",
+      "Неисчисляемые существительные ведут себя как единственное число: There is some milk in the fridge. Место обычно ставится в конец предложения."
+    ]
+  },
+  "pattern": {
+    "tr": "There is + tekil / sayılamayan · There are + çoğul · soru: Is / Are there …?",
+    "ru": "There is + ед. ч. / неисчисляемое · There are + мн. ч. · вопрос: Is / Are there …?"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Cümle türü",
+        "Tekil",
+        "Çoğul"
+      ],
+      "ru": [
+        "Тип предложения",
+        "Ед. число",
+        "Мн. число"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "olumlu",
+          "ru": "утверждение"
+        },
+        "There is a cat.",
+        "There are two cats."
+      ],
+      [
+        {
+          "tr": "olumsuz",
+          "ru": "отрицание"
+        },
+        "There isn’t a cat.",
+        "There aren’t any cats."
+      ],
+      [
+        {
+          "tr": "soru",
+          "ru": "вопрос"
+        },
+        "Is there a cat?",
+        "Are there any cats?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "There is a park near my house.",
+      "tr": "Evimin yakınında bir park var.",
+      "ru": "Рядом с моим домом есть парк."
+    },
+    {
+      "text": "There are two beds in the room.",
+      "tr": "Odada iki yatak var.",
+      "ru": "В комнате две кровати."
+    },
+    {
+      "text": "Is there a bank near here?",
+      "tr": "Buralarda banka var mı?",
+      "ru": "Здесь поблизости есть банк?"
+    },
+    {
+      "text": "There aren’t any eggs in the fridge.",
+      "tr": "Buzdolabında hiç yumurta yok.",
+      "ru": "В холодильнике нет яиц."
+    },
+    {
+      "text": "There is some milk in the glass.",
+      "tr": "Bardakta biraz süt var.",
+      "ru": "В стакане есть немного молока."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Ne olduğunu belirleyin: two chairs → çoğul.",
+      "Çoğul → There are.",
+      "Yeri sona ekleyin: There are two chairs in the kitchen."
+    ],
+    "ru": [
+      "Определите, что есть: two chairs → множественное число.",
+      "Множественное → There are.",
+      "Добавьте место в конец: There are two chairs in the kitchen."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "There is two cats in the garden.",
+      "right": "There are two cats in the garden.",
+      "tr": "Çoğul isim → there are.",
+      "ru": "Множественное число → there are."
+    },
+    {
+      "wrong": "In the room has a bed.",
+      "right": "There is a bed in the room.",
+      "tr": "“var” anlamı için there is kullanılır.",
+      "ru": "Наличие выражается через there is."
+    },
+    {
+      "wrong": "Are there a bank near here?",
+      "right": "Is there a bank near here?",
+      "tr": "a bank tekildir → Is there.",
+      "ru": "a bank — единственное число → Is there."
+    }
+  ],
+  "summary": {
+    "tr": "Var = there is (tekil) / there are (çoğul). Yok = there isn’t / there aren’t any. Soru: Is there …? Are there …?",
+    "ru": "Есть = there is (ед.) / there are (мн.). Нет = there isn’t / there aren’t any. Вопрос: Is there …? Are there …?"
+  },
+  "requires": [
+    "en.a1.plurals"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "___ two beds in the room.",
+      "options": [
+        "There are",
+        "There is",
+        "It is"
+      ],
+      "answers": [
+        "There are"
+      ],
+      "hint": {
+        "tr": "two beds çoğuldur.",
+        "ru": "two beds — множественное число."
+      },
+      "why": {
+        "tr": "Çoğul → There are.",
+        "ru": "Множественное → There are."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ a bank near here?",
+      "options": [
+        "Is there",
+        "Are there",
+        "There is"
+      ],
+      "answers": [
+        "Is there"
+      ],
+      "hint": {
+        "tr": "Soru, tekil.",
+        "ru": "Вопрос, единственное число."
+      },
+      "why": {
+        "tr": "Tekil soru → Is there …?",
+        "ru": "Вопрос в ед. ч. → Is there …?"
+      }
+    },
+    {
+      "type": "fill",
+      "text": "There ___ any eggs in the fridge.",
+      "cue": {
+        "tr": "olumsuz, çoğul",
+        "ru": "отрицание, мн. ч."
+      },
+      "answers": [
+        "aren't",
+        "are not"
+      ],
+      "hint": {
+        "tr": "eggs çoğul, cümle olumsuz.",
+        "ru": "eggs — мн. ч., предложение отрицательное."
+      },
+      "why": {
+        "tr": "There aren’t any eggs.",
+        "ru": "There aren’t any eggs."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "There is a park near my house."
+      ],
+      "hint": {
+        "tr": "There is, isim, yer.",
+        "ru": "There is, сущ., место."
+      },
+      "why": {
+        "tr": "There is + a park + near my house.",
+        "ru": "There is + a park + near my house."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "There is two cats in the garden.",
+      "answers": [
+        "There are two cats in the garden."
+      ],
+      "hint": {
+        "tr": "İsim tekil mi çoğul mu?",
+        "ru": "Существительное в ед. или мн. числе?"
+      },
+      "why": {
+        "tr": "two cats → there are.",
+        "ru": "two cats → there are."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Odada bir masa var.",
+        "ru": "В комнате есть стол."
+      },
+      "answers": [
+        "There is a table in the room.",
+        "There's a table in the room."
+      ],
+      "hint": {
+        "tr": "there is + a table + in the room.",
+        "ru": "there is + a table + in the room."
+      },
+      "why": {
+        "tr": "Tekil → there is; yer sonda.",
+        "ru": "Ед. ч. → there is; место в конце."
+      }
+    }
+  ]
+}

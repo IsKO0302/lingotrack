@@ -1,0 +1,68 @@
+{
+  "id": "tr.b2.unreal-conditional",
+  "level": "B2",
+  "title": {"en": "Unreal conditions: -saydı … -ırdı", "ru": "Нереальное условие: -saydı … -ırdı"},
+  "goal": {"en": "Talk about what would be or would have been: Zamanım olsaydı gelirdim. Keşke çalışsaydım.", "ru": "Говорить о том, что было бы: Zamanım olsaydı gelirdim. Keşke çalışsaydım."},
+  "explanation": {
+    "en": [
+      "An unreal condition — something that did not or does not happen — is formed with -sA + -(y)DI: olsaydı, gelseydim, yapsaydın. The result clause has the aorist + -DI: gelirdim, yapardık, olmazdı.",
+      "The same form covers the present and the past: Param olsaydı bu evi alırdım (If I had money, I would buy this house / If I had had money, I would have bought it). For the present Turkish also uses bare -sA: Zengin olsam dünyayı gezerdim.",
+      "keşke + -sAydI expresses regret about the past: Keşke daha çok çalışsaydım (I wish I had studied more). The negatives are -mAsAydI and -mAzdI: Gelmeseydin üzülürdüm. Bilseydim söylerdim, ama bilmiyordum."
+    ],
+    "ru": [
+      "Нереальное условие — то, чего не было или нет, — строится с -sA + -(y)DI: olsaydı, gelseydim, yapsaydın. В главной части широкое время + -DI: gelirdim, yapardık, olmazdı.",
+      "Одна форма покрывает и настоящее, и прошлое: Param olsaydı bu evi alırdım (Если бы у меня были деньги, я бы купил этот дом / купил бы тогда). Для настоящего используется и простое -sA: Zengin olsam dünyayı gezerdim.",
+      "keşke + -sAydI выражает сожаление о прошлом: Keşke daha çok çalışsaydım (Жаль, что я мало занимался). Отрицание — -mAsAydI и -mAzdI: Gelmeseydin üzülürdüm. Bilseydim söylerdim, ama bilmiyordum."
+    ]
+  },
+  "pattern": {"en": "condition: stem + -sAydI + ending · result: stem + aorist + -DI + ending", "ru": "условие: основа + -sAydI + окончание · результат: основа + широкое + -DI + окончание"},
+  "table": {
+    "columns": {"en": ["Person", "condition (gelmek)", "result (gelmek)"], "ru": ["Лицо", "условие (gelmek)", "результат (gelmek)"]},
+    "rows": [
+      ["ben", "gelseydim", "gelirdim"],
+      ["sen", "gelseydin", "gelirdin"],
+      ["o", "gelseydi", "gelirdi"],
+      ["biz", "gelseydik", "gelirdik"],
+      ["siz", "gelseydiniz", "gelirdiniz"],
+      ["onlar", "gelselerdi", "gelirlerdi"]
+    ]
+  },
+  "examples": [
+    {"text": "Zamanım olsaydı sana yardım ederdim.", "en": "If I had had time, I would have helped you.", "ru": "Если бы у меня было время, я бы тебе помог."},
+    {"text": "Erken kalksaydın otobüsü kaçırmazdın.", "en": "If you had got up early, you wouldn’t have missed the bus.", "ru": "Если бы ты встал рано, ты бы не опоздал на автобус."},
+    {"text": "Keşke daha çok çalışsaydım.", "en": "I wish I had studied more.", "ru": "Жаль, что я мало занимался."},
+    {"text": "Zengin olsam dünyayı gezerdim.", "en": "If I were rich, I would travel the world.", "ru": "Если бы я был богат, я бы путешествовал по миру."},
+    {"text": "Bilseydim söylerdim.", "en": "If I had known, I would have told you.", "ru": "Если бы я знал, я бы сказал."}
+  ],
+  "steps": {
+    "en": ["Take the unreal condition: kalkmak (get up), sen → kalk + saydı + n = kalksaydın.", "Put the result into the aorist: kaçırmak → negative kaçırmaz.", "Add -DI and the ending: kaçırmazdın → Erken kalksaydın otobüsü kaçırmazdın."],
+    "ru": ["Возьмите нереальное условие: kalkmak (вставать), sen → kalk + saydı + n = kalksaydın.", "Поставьте результат в широкое время: kaçırmak → отрицание kaçırmaz.", "Добавьте -DI и окончание: kaçırmazdın → Erken kalksaydın otobüsü kaçırmazdın."]
+  },
+  "mistakes": [
+    {"wrong": "Bilseydim söylerim.", "right": "Bilseydim söylerdim.", "en": "The result of an unreal condition is aorist + -DI.", "ru": "Результат нереального условия — широкое время + -DI."},
+    {"wrong": "Zamanım olursa gelirdim.", "right": "Zamanım olsaydı gelirdim.", "en": "-ırsa is for real conditions; an unreal one needs -saydı.", "ru": "-ırsa — для реального условия, для нереального нужно -saydı."},
+    {"wrong": "Keşke çalıştım.", "right": "Keşke çalışsaydım.", "en": "Regret with keşke takes -sAydI.", "ru": "Сожаление с keşke требует -sAydI."}
+  ],
+  "summary": {"en": "Unreal if = -saydı / -seydi + ending; result = aorist + -dı (gelirdim, yapmazdık). Regret: keşke + -saydım.", "ru": "Нереальное «если бы» = -saydı / -seydi + окончание; результат = широкое + -dı (gelirdim, yapmazdık). Сожаление: keşke + -saydım."},
+  "requires": ["tr.b1.conditional"],
+  "exercises": [
+    {"type": "choice", "text": "Zamanım ol___ sana yardım ederdim.", "options": ["saydı", "ursa", "acaktı"], "answers": ["saydı"],
+     "hint": {"en": "The result ederdim shows that it did not happen.", "ru": "Результат ederdim показывает, что этого не было."},
+     "why": {"en": "Unreal condition: olsaydı + ederdim. olursa belongs to real conditions.", "ru": "Нереальное условие: olsaydı + ederdim. olursa — для реального условия."}},
+    {"type": "choice", "text": "Erken kalksaydın otobüsü kaçır___.", "options": ["mazdın", "mazsın", "madın"], "answers": ["mazdın"],
+     "hint": {"en": "Negative aorist + -DI + sen.", "ru": "Отрицание широкого + -DI + sen."},
+     "why": {"en": "kaçır + maz + dı + n = kaçırmazdın (you wouldn’t have missed).", "ru": "kaçır + maz + dı + n = kaçırmazdın (ты бы не опоздал)."}},
+    {"type": "fill", "text": "Keşke daha çok çalış___.", "cue": {"en": "(I wish I had studied more)", "ru": "(жаль, что я мало занимался)"}, "answers": ["saydım"],
+     "hint": {"en": "Regret: -sAydI + the ending of ben.", "ru": "Сожаление: -sAydI + окончание ben."},
+     "why": {"en": "çalış + sa + y + dı + m = çalışsaydım.", "ru": "çalış + sa + y + dı + m = çalışsaydım."}},
+    {"type": "build", "answers": ["Param olsaydı bu evi alırdım."],
+     "hint": {"en": "Condition first, then object and result.", "ru": "Сначала условие, затем объект и результат."},
+     "why": {"en": "Param olsaydı (if I had money) + bu evi alırdım (I would buy this house).", "ru": "Param olsaydı (если бы у меня были деньги) + bu evi alırdım (я бы купил этот дом)."}},
+    {"type": "correct", "text": "Bilseydim söylerim.", "answers": ["Bilseydim söylerdim."],
+     "hint": {"en": "The result must also be unreal.", "ru": "Результат тоже должен быть нереальным."},
+     "why": {"en": "söyle + r + di + m = söylerdim.", "ru": "söyle + r + di + m = söylerdim."}},
+    {"type": "translate", "source": {"en": "If I were rich, I would travel the world.", "ru": "Если бы я был богат, я бы путешествовал по миру."}, "answers": ["Zengin olsaydım dünyayı gezerdim.", "Zengin olsam dünyayı gezerdim."],
+     "hint": {"en": "zengin = rich; dünyayı gezmek = to travel the world.", "ru": "zengin = богатый; dünyayı gezmek = путешествовать по миру."},
+     "why": {"en": "olsaydım / olsam + gezerdim.", "ru": "olsaydım / olsam + gezerdim."}}
+  ]
+}

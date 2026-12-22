@@ -1,0 +1,269 @@
+{
+  "id": "en.a2.past-simple",
+  "level": "A2",
+  "title": {
+    "tr": "Geçmiş zaman: Past Simple",
+    "ru": "Прошедшее простое: Past Simple"
+  },
+  "goal": {
+    "tr": "Geçmişte biten olayları anlatın: I visited Izmir last year. She didn’t call me.",
+    "ru": "Рассказывать о завершённых событиях прошлого: I visited Izmir last year. She didn’t call me."
+  },
+  "explanation": {
+    "tr": [
+      "Past Simple, geçmişte belli bir zamanda bitmiş eylemler içindir: yesterday, last week, in 2020, two days ago. Düzenli fiiller -ed alır: work → worked, live → lived, study → studied, stop → stopped.",
+      "Düzensiz fiillerin ayrı biçimi vardır ve ezberlenmelidir: go → went, see → saw, buy → bought, have → had, make → made. be fiili: I / he / she / it was, you / we / they were.",
+      "Olumsuz ve soru cümlelerinde did kullanılır, asıl fiil yalın kalır: I didn’t go. Did you see the film? (not: Did you saw)."
+    ],
+    "ru": [
+      "Past Simple описывает действие, завершённое в определённый момент прошлого: yesterday, last week, in 2020, two days ago. Правильные глаголы получают -ed: work → worked, live → lived, study → studied, stop → stopped.",
+      "У неправильных глаголов особая форма, её нужно запомнить: go → went, see → saw, buy → bought, have → had, make → made. Глагол be: I / he / she / it was, you / we / they were.",
+      "В отрицании и вопросе используется did, а основной глагол возвращается в начальную форму: I didn’t go. Did you see the film? (а не Did you saw)."
+    ]
+  },
+  "pattern": {
+    "tr": "özne + fiil-ed / 2. hâl · olumsuz: didn’t + yalın fiil · soru: Did + özne + yalın fiil?",
+    "ru": "подлежащее + глагол-ed / 2-я форма · отрицание: didn’t + глагол · вопрос: Did + подлежащее + глагол?"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Yalın",
+        "Past Simple",
+        "Tür"
+      ],
+      "ru": [
+        "Начальная форма",
+        "Past Simple",
+        "Тип"
+      ]
+    },
+    "rows": [
+      [
+        "work",
+        "worked",
+        {
+          "tr": "düzenli",
+          "ru": "правильный"
+        }
+      ],
+      [
+        "study",
+        "studied",
+        {
+          "tr": "y → ied",
+          "ru": "y → ied"
+        }
+      ],
+      [
+        "go",
+        "went",
+        {
+          "tr": "düzensiz",
+          "ru": "неправильный"
+        }
+      ],
+      [
+        "see",
+        "saw",
+        {
+          "tr": "düzensiz",
+          "ru": "неправильный"
+        }
+      ],
+      [
+        "buy",
+        "bought",
+        {
+          "tr": "düzensiz",
+          "ru": "неправильный"
+        }
+      ],
+      [
+        "be",
+        "was / were",
+        {
+          "tr": "düzensiz",
+          "ru": "неправильный"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I visited Izmir last year.",
+      "tr": "Geçen yıl İzmir’i ziyaret ettim.",
+      "ru": "В прошлом году я побывал в Измире."
+    },
+    {
+      "text": "We went to the cinema yesterday.",
+      "tr": "Dün sinemaya gittik.",
+      "ru": "Вчера мы ходили в кино."
+    },
+    {
+      "text": "She didn’t call me.",
+      "tr": "Beni aramadı.",
+      "ru": "Она мне не позвонила."
+    },
+    {
+      "text": "Did you buy bread?",
+      "tr": "Ekmek aldın mı?",
+      "ru": "Ты купил хлеб?"
+    },
+    {
+      "text": "The weather was beautiful.",
+      "tr": "Hava çok güzeldi.",
+      "ru": "Погода была прекрасной."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Zamanı belirleyin: yesterday → geçmiş.",
+      "Fiilin düzenli olup olmadığına bakın: go → went.",
+      "Cümleyi kurun: I went home yesterday."
+    ],
+    "ru": [
+      "Определите время: yesterday → прошлое.",
+      "Проверьте, правильный ли глагол: go → went.",
+      "Постройте предложение: I went home yesterday."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I goed to school.",
+      "right": "I went to school.",
+      "tr": "go düzensizdir: went.",
+      "ru": "go — неправильный глагол: went."
+    },
+    {
+      "wrong": "Did you saw the film?",
+      "right": "Did you see the film?",
+      "tr": "did’den sonra fiil yalın olur.",
+      "ru": "После did глагол в начальной форме."
+    },
+    {
+      "wrong": "They was at home.",
+      "right": "They were at home.",
+      "tr": "they ile were kullanılır.",
+      "ru": "С they используется were."
+    }
+  ],
+  "summary": {
+    "tr": "Bitmiş geçmiş: -ed veya düzensiz biçim. was / were. Olumsuz didn’t + yalın fiil. Soru Did …?",
+    "ru": "Завершённое прошлое: -ed или неправильная форма. was / were. Отрицание didn’t + глагол. Вопрос Did …?"
+  },
+  "requires": [
+    "en.a1.present-simple"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "We ___ to the cinema yesterday.",
+      "options": [
+        "went",
+        "goed",
+        "go"
+      ],
+      "answers": [
+        "went"
+      ],
+      "hint": {
+        "tr": "go düzensiz bir fiildir.",
+        "ru": "go — неправильный глагол."
+      },
+      "why": {
+        "tr": "go → went.",
+        "ru": "go → went."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ you buy bread?",
+      "options": [
+        "Did",
+        "Do",
+        "Were"
+      ],
+      "answers": [
+        "Did"
+      ],
+      "hint": {
+        "tr": "Geçmişte bir soru.",
+        "ru": "Вопрос о прошлом."
+      },
+      "why": {
+        "tr": "Geçmiş soru → Did + yalın fiil.",
+        "ru": "Вопрос в прошлом → Did + глагол."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "They ___ at home last night.",
+      "cue": {
+        "tr": "be, geçmiş",
+        "ru": "be, прошедшее"
+      },
+      "answers": [
+        "were"
+      ],
+      "hint": {
+        "tr": "they ile be’nin geçmişi.",
+        "ru": "Прошедшая форма be для they."
+      },
+      "why": {
+        "tr": "they → were.",
+        "ru": "they → were."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "I visited Izmir last year."
+      ],
+      "hint": {
+        "tr": "Özne, fiil, yer, zaman.",
+        "ru": "Подлежащее, глагол, место, время."
+      },
+      "why": {
+        "tr": "I + visited + Izmir + last year.",
+        "ru": "I + visited + Izmir + last year."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Did you saw the film?",
+      "answers": [
+        "Did you see the film?"
+      ],
+      "hint": {
+        "tr": "did’den sonra hangi biçim?",
+        "ru": "Какая форма после did?"
+      },
+      "why": {
+        "tr": "Yalın fiil: see.",
+        "ru": "Начальная форма: see."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Beni aramadı.",
+        "ru": "Она мне не позвонила."
+      },
+      "answers": [
+        "She didn't call me.",
+        "She did not call me.",
+        "He didn't call me.",
+        "He did not call me."
+      ],
+      "hint": {
+        "tr": "didn’t + call.",
+        "ru": "didn’t + call."
+      },
+      "why": {
+        "tr": "Olumsuz geçmiş: didn’t + yalın fiil.",
+        "ru": "Отрицание в прошлом: didn’t + глагол."
+      }
+    }
+  ]
+}

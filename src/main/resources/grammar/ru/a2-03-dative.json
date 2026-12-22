@@ -1,0 +1,244 @@
+{
+  "id": "ru.a2.dative",
+  "level": "A2",
+  "title": {
+    "tr": "Yönelme hâli: Кому? Чему?",
+    "en": "The dative: Кому? Чему?"
+  },
+  "goal": {
+    "tr": "Kime verdiğinizi ve yaşınızı söyleyin: Я дал книгу брату. Мне двадцать лет. Мне нравится музыка.",
+    "en": "Say to whom and talk about age and likes: Я дал книгу брату. Мне двадцать лет. Мне нравится музыка."
+  },
+  "explanation": {
+    "tr": [
+      "Yönelme hâli (дательный падеж) dolaylı nesneyi, yani bir şeyin kime verildiğini gösterir: Я дал книгу брату. Sonlar: eril ve nötr -у / -ю (брат → брату, учитель → учителю); dişil -е (мама → маме), -ия → -ии, -ь → -и.",
+      "Zamirler: мне, тебе, ему, ей, нам, вам, им. Yaş, duygu ve durum bildirirken kişi yönelme hâlinde olur: Мне двадцать лет. Мне холодно (Üşüyorum). Ему нравится футбол (Futbolu seviyor).",
+      "нравиться fiili sevilen şeyle uyar: Мне нравится книга, Мне нравятся книги. Edatlar: к (-e doğru): к врачу, по (boyunca, üzerinden): по улице, по телефону."
+    ],
+    "en": [
+      "The dative (Кому? Чему?) marks the indirect object, the person something is given to: Я дал книгу брату. Endings: masculine and neuter -у / -ю (брат → брату, учитель → учителю); feminine -е (мама → маме), -ия → -ии, -ь → -и.",
+      "Pronouns: мне, тебе, ему, ей, нам, вам, им. Age, feelings and states put the person in the dative: Мне двадцать лет (I am twenty). Мне холодно (I’m cold). Ему нравится футбол (He likes football).",
+      "нравиться agrees with the thing liked: Мне нравится книга, Мне нравятся книги. Prepositions: к (towards): к врачу, по (along, by): по улице, по телефону."
+    ]
+  },
+  "pattern": {
+    "tr": "он / оно: -у / -ю · она: -е (-ии, -и) · мне, тебе, ему, ей, нам, вам, им",
+    "en": "он / оно: -у / -ю · она: -е (-ии, -и) · мне, тебе, ему, ей, нам, вам, им"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Yalın",
+        "Yönelme",
+        "Örnek"
+      ],
+      "en": [
+        "Nominative",
+        "Dative",
+        "Example"
+      ]
+    },
+    "rows": [
+      [
+        "брат",
+        "брату",
+        "Я звоню брату."
+      ],
+      [
+        "учитель",
+        "учителю",
+        "Скажи учителю."
+      ],
+      [
+        "мама",
+        "маме",
+        "подарок маме"
+      ],
+      [
+        "Мария",
+        "Марии",
+        "письмо Марии"
+      ],
+      [
+        "я / он / она",
+        "мне / ему / ей",
+        "Мне нравится."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Я звоню маме каждый день.",
+      "tr": "Her gün annemi ararım.",
+      "en": "I call my mum every day."
+    },
+    {
+      "text": "Мне двадцать лет.",
+      "tr": "Yirmi yaşındayım.",
+      "en": "I am twenty years old."
+    },
+    {
+      "text": "Ему нравится футбол.",
+      "tr": "Futbolu seviyor.",
+      "en": "He likes football."
+    },
+    {
+      "text": "Нам нравятся эти песни.",
+      "tr": "Bu şarkıları seviyoruz.",
+      "en": "We like these songs."
+    },
+    {
+      "text": "Завтра я иду к врачу.",
+      "tr": "Yarın doktora gidiyorum.",
+      "en": "Tomorrow I am going to the doctor."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Kime? → брат.",
+      "Eril → -у: брату.",
+      "Я дал книгу брату."
+    ],
+    "en": [
+      "To whom? → брат.",
+      "Masculine → -у: брату.",
+      "Я дал книгу брату."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Я двадцать лет.",
+      "right": "Мне двадцать лет.",
+      "tr": "Yaş yönelme hâliyle söylenir.",
+      "en": "Age uses the dative."
+    },
+    {
+      "wrong": "Мне нравится эти книги.",
+      "right": "Мне нравятся эти книги.",
+      "tr": "Çoğul nesne → нравятся.",
+      "en": "Plural thing → нравятся."
+    },
+    {
+      "wrong": "Я звоню мама.",
+      "right": "Я звоню маме.",
+      "tr": "звонить + yönelme hâli.",
+      "en": "звонить + dative."
+    }
+  ],
+  "summary": {
+    "tr": "Kime / neye: -у / -ю, -е (-ии, -и). мне, тебе, ему, ей… Yaş, duygu, нравиться; к, по.",
+    "en": "To whom: -у / -ю, -е (-ии, -и). мне, тебе, ему, ей… Age, feelings, нравиться; к, по."
+  },
+  "requires": [
+    "ru.a2.genitive"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Я звоню ___ каждый день.",
+      "options": [
+        "маме",
+        "мама",
+        "маму"
+      ],
+      "answers": [
+        "маме"
+      ],
+      "hint": {
+        "tr": "звонить kime?",
+        "en": "звонить whom (dative)?"
+      },
+      "why": {
+        "tr": "Dişil → -е.",
+        "en": "Feminine → -е."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Нам ___ эти песни.",
+      "options": [
+        "нравятся",
+        "нравится",
+        "нравлюсь"
+      ],
+      "answers": [
+        "нравятся"
+      ],
+      "hint": {
+        "tr": "песни çoğul.",
+        "en": "песни is plural."
+      },
+      "why": {
+        "tr": "нравятся.",
+        "en": "нравятся."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "___ двадцать лет.",
+      "cue": {
+        "tr": "ben / I",
+        "en": "я"
+      },
+      "answers": [
+        "Мне"
+      ],
+      "hint": {
+        "tr": "Yaş için zamir hangi hâlde?",
+        "en": "Which case for age?"
+      },
+      "why": {
+        "tr": "я → мне.",
+        "en": "я → мне."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Завтра я иду к врачу."
+      ],
+      "hint": {
+        "tr": "Zaman, özne, fiil, к + yönelme.",
+        "en": "Time, subject, verb, к + dative."
+      },
+      "why": {
+        "tr": "Завтра + я иду + к врачу.",
+        "en": "Завтра + я иду + к врачу."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Я двадцать лет.",
+      "answers": [
+        "Мне двадцать лет."
+      ],
+      "hint": {
+        "tr": "Yaş nasıl söylenir?",
+        "en": "How is age expressed?"
+      },
+      "why": {
+        "tr": "Мне.",
+        "en": "Мне."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Futbolu seviyor (erkek).",
+        "en": "He likes football."
+      },
+      "answers": [
+        "Ему нравится футбол.",
+        "Он любит футбол."
+      ],
+      "hint": {
+        "tr": "Ему + нравится + футбол.",
+        "en": "Ему + нравится + футбол."
+      },
+      "why": {
+        "tr": "нравиться + yönelme hâli.",
+        "en": "нравиться + dative."
+      }
+    }
+  ]
+}

@@ -1,0 +1,428 @@
+key	size	screen	description	scene
+core/hero-learning	1280x720	Dashboard	Kitaplar ve konuşma balonlarıyla dil öğrenme	A generous language learning still life that fills the right two thirds of a wide picture. A large open notebook with a blue cover lies in front, five blank paper cards with simple abstract shapes in blue, violet and mint rise from it in a lively arc, two big rounded plain speech bubbles, blue and violet, float above, a stack of four thick books and a small green potted plant stand behind. The left third of the picture is quiet empty space.
+core/illustration-vocabulary	1024x768	Kelimelerim	Düzenli kelime kartları	An open cool white card-index drawer filled with neat upright rounded paper cards that have blue, violet and mint tabs. One blank card is lifted slightly above the others.
+core/illustration-flashcards	1024x768	Kelime Kartları	Dönen kelime kartı	Three thick rounded rectangular flashcards with equal straight edges and soft corners, completely blank. The large blue one in front floats upright and is turned slightly to the side, so its thick mint edge is visible. A violet card stands behind it on the left and a mint card behind it on the right. One thin curved white arrow circles the front card and shows that it turns over.
+core/illustration-practice	1024x768	Alıştırma	Birbirini tamamlayan iki yapboz parçası	Two large puzzle pieces, one blue and one violet, standing side by side and about to lock together, with a small gap between them. A mint pencil and one small blank paper card lie in front of them.
+core/illustration-review	1024x768	Tekrar Planı	Beş kutuluk tekrar rafı	Exactly five rounded open boxes in one row like ascending stairs, each box taller than the one before from left to right. Colors from left to right: violet, light violet, blue, light blue, mint. A few blank white paper cards stick out of the boxes and one blank card jumps in an arc to the next box.
+core/empty-vocabulary	800x800	Kelimelerim (boş)	Boş defter ve kalem	One open notebook with a blue cover and completely blank cool white pages. A short violet pencil rests beside it and one small blank paper card hovers above the pages. Quiet and inviting.
+core/empty-review	800x800	Tekrar Planı (boş)	Tamamlanmış kartlar ve bir fincan	A neat finished stack of blank rounded paper cards tied with a mint ribbon bow, next to a small cool white cup on a saucer. The feeling of finished work and rest.
+core/illustration-achievements	800x800	Başarılarım	Madalya ve kitaplar	One big shiny award medal in the center, hanging from a wide violet ribbon with two folded ends: a thick round mint disc with a periwinkle blue rim and one raised smooth white star in the middle of the disc. A low stack of two blue books lies behind it on the right.
+categories/travel	800x600	Kategori: Seyahat	Açık bavul, harita ve pusula	An open blue travel suitcase with folded violet and mint clothes inside, a folded paper map made of a few large plain color shapes and a small round compass next to it.
+categories/food	800x600	Kategori: Yiyecek	Tabakta ekmek, elma ve kâse	A round cool white plate with two slices of bread and a soft red apple, next to a small blue bowl of soup with a spoon and a mint folded napkin.
+categories/home	800x600	Kategori: Ev	Koltuk, lamba ve bitki	A cozy living room corner: a rounded blue armchair with a violet cushion, a tall floor lamp with a cool white shade, a small side table and a green potted plant, on a round mint rug.
+categories/nature	800x600	Kategori: Doğa	Tepeler, ağaçlar ve dere	A miniature landscape: two soft mint hills with three rounded trees, a calm blue stream flowing between them, three smooth stones and a pale violet mountain behind.
+categories/education	800x600	Kategori: Eğitim	Kitapların üzerinde mezuniyet kepi	A blue graduation cap with a violet tassel resting on a stack of three thick books in mint, violet and cool white. One pencil and a small globe without labels stand beside the stack.
+categories/technology	800x600	Kategori: Teknoloji	Dizüstü bilgisayar, fare ve telefon	An open laptop with a plain glowing violet to blue gradient screen, a wireless mouse, a small smartphone with a plain blank screen and a mint smart speaker.
+categories/people	800x600	Kategori: İnsanlar	Yan yana duran üç kişi	Three friendly stylized clay people of different heights standing close together as friends: simple smooth faces with small calm smiles, one in a blue sweater, one in a violet dress, one in a mint jacket, shown from the waist up.
+categories/emotions	800x600	Kategori: Duygular	Mutlu, sakin ve şaşkın üç yüz	Three smooth rounded spheres with minimal elegant faces standing in a row: a blue one with a happy smile, a violet one calm with closed eyes, a mint one surprised with a small round mouth.
+categories/transport	800x600	Kategori: Ulaşım	Otobüs, tren ve yol	A rounded blue city bus and a sleek violet and white train side by side on a gently curved pale road and rail, with two small mint trees behind them.
+categories/work	800x600	Kategori: İş	Çalışma masası, evrak çantası ve lamba	A tidy office desk scene: a closed violet briefcase, a mint desk lamp, a neat stack of blank papers with a blue binder clip, and a pen.
+categories/communication	800x600	Kategori: İletişim	Konuşma balonları ve zarf	Two large overlapping rounded speech bubbles, one blue and one violet, both plain and empty, with a white paper envelope with a mint seal and a small paper plane flying beside them.
+categories/everyday-life	800x600	Kategori: Günlük Hayat	Alışveriş çantası, anahtarlar ve şemsiye	Everyday objects arranged with care: a violet paper shopping bag with a loaf of bread and green leaves sticking out, a ring with two keys, a folded blue umbrella and a mint water bottle.
+vocabulary/apple	640x640	Kelime kartı	elma	A single glossy soft red apple with a short stem and one mint green leaf.
+vocabulary/book	640x640	Kelime kartı	kitap	A single thick closed hardcover book standing upright at a three-quarter angle, plain blue cover without any marks, cool white pages and a violet ribbon bookmark.
+vocabulary/bicycle	640x640	Kelime kartı	bisiklet	A single complete city bicycle seen exactly from the side: two equal wheels with thin spokes, blue frame, violet saddle, curved handlebar, pedals, chain and a mint front basket.
+vocabulary/cat	640x640	Kelime kartı	kedi	A single elegant sitting cat with smooth cool white fur and soft blue-grey patches, green eyes, small pink nose, tail curled around its paws.
+vocabulary/house	640x640	Kelime kartı	ev	A single small two-storey house with cool white walls, a blue pitched roof, a violet front door, rounded windows, a chimney and two small mint bushes.
+vocabulary/computer	640x640	Kelime kartı	bilgisayar	A single desktop computer: a large monitor with a plain blue to violet gradient screen on a cool white stand, a slim keyboard with blank keys and a mouse in front.
+vocabulary/headphones	640x640	Kelime kartı	kulaklık	A single pair of large over-ear wireless headphones standing upright, blue headband, violet ear cups with soft cool white cushions.
+vocabulary/car	640x640	Kelime kartı	araba	A single compact modern car in soft blue with rounded shape, cool white roof, dark windows and a blank licence plate, three-quarter front view.
+vocabulary/coffee	640x640	Kelime kartı	kahve	A single violet cup of coffee on a cool white saucer, dark brown coffee with light foam inside, a gentle wisp of steam and two coffee beans on the saucer.
+vocabulary/flower	640x640	Kelime kartı	çiçek	A single large flower with layered rounded violet petals and a soft yellow center, on a green stem with two mint leaves.
+vocabulary/airplane	640x640	Kelime kartı	uçak	A single small passenger airplane with a warm white body, blue tail and violet belly in gentle upward flight above two soft rounded clouds, three-quarter side view.
+vocabulary/student	640x640	Kelime kartı	öğrenci	A single stylized clay university student, adult, with short dark hair and a calm friendly smile, wearing a blue hoodie and a violet backpack, holding two books against the chest, shown from the waist up.
+vocabulary/telephone	640x640	Kelime kartı	telefon	A single modern smartphone standing upright at a slight angle, thin cool white frame, plain blank violet to blue gradient screen.
+vocabulary/clock	640x640	Kelime kartı	duvar saati	A single round wall clock with a thick blue rim, a cool white face with twelve simple evenly spaced small dots instead of numerals, and two violet hands showing ten past ten.
+vocabulary/tree	640x640	Kelime kartı	ağaç	A single full tree with a soft rounded mint green crown made of several smooth leafy volumes and a warm brown trunk, on a small round patch of grass.
+vocabulary/backpack	640x640	Kelime kartı	sırt çantası	A single school backpack standing upright, soft violet fabric, blue front pocket with a zipper, mint zipper pulls, top handle and padded straps.
+categories/family	800x600	Kategori: Seyahat	Aile	A stylized clay family portrait: grandmother, father, mother and a small child standing close together with warm smiles, simple clothes in blue, violet and mint, shown from the waist up.
+categories/university	800x600	Kategori: Seyahat	Üniversite	A small modern campus scene: a white building with tall windows and a blue roof, a clock tower without numerals, a path with two round mint trees and a bench.
+categories/animals	800x600	Kategori: Seyahat	Hayvanlar	Three friendly animals side by side: a small brown puppy, a white rabbit and a blue parrot standing on a little mint patch of grass.
+categories/health	800x600	Kategori: Seyahat	Sağlık	A soft blue stethoscope curled around a glossy red heart, with a small white first-aid box and a mint leaf beside it.
+categories/weather	800x600	Kategori: Seyahat	Hava Durumu	A golden sun peeking from behind a white cloud with three blue raindrops below it, and a small violet lightning bolt beside the cloud.
+categories/clothing	800x600	Kategori: Seyahat	Giyim	A wooden clothes rail with three hangers: a blue T-shirt, a violet dress and a mint jacket, a pair of white sneakers stands below.
+categories/shopping	800x600	Kategori: Seyahat	Alışveriş	A small shopping trolley in blue wire filled with colourful fruit, a milk bottle and a violet gift box.
+categories/time	800x600	Kategori: Seyahat	Zaman	A large elegant hourglass with violet sand in a blue frame next to a small round mint alarm clock without numerals.
+vocabulary/tr/uyanmak	640x640	Görsel Sözlük	uyanmak	A stylized clay person in violet pajamas sitting up in a cozy bed with a blue blanket and stretching both arms up with a happy yawn, soft morning light.
+vocabulary/tr/semsiye	640x640	Görsel Sözlük	şemsiye	A single open umbrella with alternating blue and violet panels and a curved mint handle, standing on its edge.
+vocabulary/tr/havlu	640x640	Görsel Sözlük	havlu	Three fluffy folded bath towels in blue, violet and mint stacked neatly, the top one slightly unfolded.
+vocabulary/tr/temizlemek	640x640	Görsel Sözlük	temizlemek	A stylized clay woman with brown hair and a blue apron wiping the glass of a large window in a thick white frame with a violet cloth pressed flat against the glass, a spray bottle in her other hand, a mint bucket with soap bubbles on the floor.
+vocabulary/tr/tarak	640x640	Görsel Sözlük	tarak	A single large violet hair comb with even rounded teeth lying at a gentle angle.
+vocabulary/tr/erken	640x640	Görsel Sözlük	erken	A sleepy small rooster with a red comb standing on a wooden fence in front of a soft orange sun that is just rising over a mint hill.
+vocabulary/tr/simit	640x640	Görsel Sözlük	simit	A single golden brown ring-shaped simit bread densely covered with sesame seeds, lying on a small blue plate.
+vocabulary/tr/cay	640x640	Görsel Sözlük	çay	A small tulip-shaped glass of clear red-brown tea on a white saucer with a tiny spoon and two sugar cubes, gentle steam.
+vocabulary/tr/peynir	640x640	Görsel Sözlük	peynir	A block of white feta cheese with two slices cut off on a small wooden board, with a sprig of green mint.
+vocabulary/tr/zeytin	640x640	Görsel Sözlük	zeytin	A small violet bowl full of shiny green and black olives with an olive branch beside it.
+vocabulary/tr/elma	640x640	Görsel Sözlük	elma	One whole glossy red apple with a short stem and a green leaf standing next to one cut red apple wedge with white flesh and brown seeds. Nothing else, no basket and no plate.
+vocabulary/tr/baklava	640x640	Görsel Sözlük	baklava	Four diamond-shaped pieces of golden layered baklava pastry topped with bright green crushed pistachio on a round blue plate.
+vocabulary/tr/pisirmek	640x640	Görsel Sözlük	pişirmek	A stylized clay man with dark hair and a mint apron stirring a blue cooking pot on a stove with a wooden spoon, steam rising.
+vocabulary/tr/aci	640x640	Görsel Sözlük	acı	Three glossy bright red chili peppers with green stems and a tiny playful flame above them.
+vocabulary/tr/ev	640x640	Görsel Sözlük	ev	A traditional Ottoman style wooden house with a projecting upper floor, cool white walls, blue window frames and a low red tiled roof.
+vocabulary/tr/kapi	640x640	Görsel Sözlük	kapı	One single closed violet front door standing upright in a simple white door frame, seen straight from the front, two rectangular panels on the door, one round brass door knob, a blue doormat on the floor in front of it.
+vocabulary/tr/hali	640x640	Görsel Sözlük	halı	A partly rolled out woven carpet with a simple geometric pattern in blue, violet and cream and short fringes at the edge.
+vocabulary/tr/yastik	640x640	Görsel Sözlük	yastık	Two plump soft pillows, one mint and one violet, leaning on each other.
+vocabulary/tr/balkon	640x640	Görsel Sözlük	balkon	A small white balcony with a blue railing, two chairs, a tiny round table and flower pots with pink flowers.
+vocabulary/tr/mutfak	640x640	Görsel Sözlük	mutfak	A compact modern kitchen corner with blue cupboards, a white worktop, an oven, a sink and hanging violet pans.
+vocabulary/tr/sandalye	640x640	Görsel Sözlük	sandalye	A single simple wooden chair with a blue seat cushion, three-quarter view.
+vocabulary/tr/aile	640x640	Görsel Sözlük	aile	A stylized clay family of four having a picnic on a blue blanket: a mother with long brown hair, a father with black hair and a beard, a girl and a boy with brown hair, warm peach skin, smiling, with a small basket.
+vocabulary/tr/anne	640x640	Görsel Sözlük	anne	A stylized clay mother with long dark hair in a violet dress holding the hand of her small child in a mint shirt, both smiling.
+vocabulary/tr/dede	640x640	Görsel Sözlük	dede	A stylized clay grandfather with white hair, a white moustache, round glasses and a blue cardigan sitting in an armchair with a book.
+vocabulary/tr/bebek	640x640	Görsel Sözlük	bebek	A stylized clay baby with rosy peach skin and soft light brown hair in a mint bodysuit sitting on the floor and holding a violet rattle, big smile.
+vocabulary/tr/kardes	640x640	Görsel Sözlük	kardeş	A stylized clay girl and a slightly smaller boy with the same curly brown hair standing side by side with arms around each other, matching striped blue shirts.
+vocabulary/tr/evlenmek	640x640	Görsel Sözlük	evlenmek	A stylized clay bride in a white wedding dress with flowers and a groom in a dark blue suit standing hand in hand under a small flower arch.
+vocabulary/tr/komsu	640x640	Görsel Sözlük	komşu	Two stylized clay neighbours talking over a low white garden fence, an elderly man in a blue sweater holds a watering can, a young woman in a violet dress waves.
+vocabulary/tr/misafir	640x640	Görsel Sözlük	misafir	A stylized clay guest in a blue coat standing at an open door with a bouquet of flowers and a wrapped box of sweets.
+vocabulary/tr/cocuk	640x640	Görsel Sözlük	çocuk	A stylized clay child in a mint T-shirt and blue shorts happily sliding down a small violet playground slide.
+vocabulary/tr/yasli	640x640	Görsel Sözlük	yaşlı	A stylized clay elderly woman with grey hair in a bun, leaning on a wooden walking stick, violet shawl, kind smile.
+vocabulary/tr/kalabalik	640x640	Görsel Sözlük	kalabalık	A dense crowd of about twelve stylized clay people with different hair and friendly faces, in blue, violet and mint clothes, standing closely together, seen slightly from above.
+vocabulary/tr/birlikte	640x640	Görsel Sözlük	birlikte	Two stylized clay boys building one tall tower of wooden blocks together, each placing a block, both smiling.
+vocabulary/tr/kitap	640x640	Görsel Sözlük	kitap	An open thick book lying flat with blank cream pages, a violet ribbon and a pair of round reading glasses on top.
+vocabulary/tr/okumak	640x640	Görsel Sözlük	okumak	A stylized clay young woman sitting cross-legged on a large violet cushion and reading an open blue book.
+vocabulary/tr/silgi	640x640	Görsel Sözlük	silgi	A school eraser: a flat rectangular rubber block, one end blue and the other end white, lying on a sheet of paper next to a yellow pencil, with small rubber crumbs and a half erased pencil line.
+vocabulary/tr/sozluk	640x640	Görsel Sözlük	sözlük	A very thick closed book with coloured index tabs along the side of the pages and a small magnifying glass leaning on it, plain violet cover.
+vocabulary/tr/tahta	640x640	Görsel Sözlük	tahta	An empty dark green classroom blackboard on a wooden stand with two pieces of chalk and a sponge on its ledge.
+vocabulary/tr/ogrenmek	640x640	Görsel Sözlük	öğrenmek	A stylized clay young man at a desk with an open book and a glowing yellow light bulb floating above his head, pleased smile.
+vocabulary/tr/universite	640x640	Görsel Sözlük	üniversite	A classical university building with white columns, a triangular roof, wide steps and two small round trees.
+vocabulary/tr/kutuphane	640x640	Görsel Sözlük	kütüphane	A miniature library reading room: three tall parallel bookcases completely filled with violet, blue and mint books, in front of them a long wooden reading table with two green desk lamps and three chairs, and two stylized clay students sitting at the table and quietly reading open books.
+vocabulary/tr/sinav	640x640	Görsel Sözlük	sınav	A large exam paper lying flat with five rows of plain grey lines, each row ends with a thick green check mark, only the last row ends with a red cross, a yellow pencil lies across the corner of the paper. No letters.
+vocabulary/tr/yurt	640x640	Görsel Sözlük	yurt	A small student dormitory room with a bunk bed with violet and blue blankets, a desk, a chair and a backpack on the floor.
+vocabulary/tr/mezuniyet	640x640	Görsel Sözlük	mezuniyet	Three stylized clay graduates in blue gowns throwing their square caps into the air with joy.
+vocabulary/tr/laboratuvar	640x640	Görsel Sözlük	laboratuvar	A stylized clay scientist in a white lab coat and safety goggles holding a test tube with mint liquid above a table with glassware.
+vocabulary/tr/telefon	640x640	Görsel Sözlük	telefon	A hand of a stylized clay person with a natural peach skin tone and a blue sleeve holding a modern smartphone with a plain glowing blue screen.
+vocabulary/tr/bilgisayar	640x640	Görsel Sözlük	bilgisayar	A desktop computer tower with a soft violet light strip next to a wide monitor with a plain mint screen.
+vocabulary/tr/kulaklik	640x640	Görsel Sözlük	kulaklık	One single open rounded blue charging case with two small white wireless earbuds standing in front of it. Only one case.
+vocabulary/tr/sarj-aleti	640x640	Görsel Sözlük	şarj aleti	A white phone charger plug with a neatly coiled blue cable, small green glowing dot on the plug.
+vocabulary/tr/yazici	640x640	Görsel Sözlük	yazıcı	A compact white and blue office printer with a blank sheet of paper coming out of it.
+vocabulary/tr/indirmek	640x640	Görsel Sözlük	indirmek	A soft white cloud with a thick blue arrow pointing straight down from it into an open violet folder.
+vocabulary/tr/deniz	640x640	Görsel Sözlük	deniz	Soft rounded turquoise sea waves with white foam reaching a small strip of golden sand with one seashell.
+vocabulary/tr/dag	640x640	Görsel Sözlük	dağ	A single high blue-grey mountain with a white snowy peak and small green pine trees at its foot.
+vocabulary/tr/lale	640x640	Görsel Sözlük	lale	Three elegant tulips in red, violet and yellow with smooth green leaves.
+vocabulary/tr/orman	640x640	Görsel Sözlük	orman	A dense cluster of tall dark green pine trees with a narrow path leading between them.
+vocabulary/tr/ay	640x640	Görsel Sözlük	ay	A large glowing pale yellow crescent moon resting on a small violet cloud with three tiny stars.
+vocabulary/tr/yaprak	640x640	Görsel Sözlük	yaprak	A single large bright green leaf with clear veins and one drop of water on it.
+vocabulary/tr/gol	640x640	Görsel Sözlük	göl	A calm round blue lake with a small wooden pier and reeds, surrounded by soft mint hills.
+vocabulary/tr/kedi	640x640	Görsel Sözlük	kedi	An orange tabby cat curled up and sleeping on a white window sill next to a small flower pot.
+vocabulary/tr/kaplumbaga	640x640	Görsel Sözlük	kaplumbağa	A single friendly green turtle with a rounded patterned mint shell walking on sand.
+vocabulary/tr/marti	640x640	Görsel Sözlük	martı	A white seagull with grey wings spread wide flying above small blue waves.
+vocabulary/tr/kelebek	640x640	Görsel Sözlük	kelebek	A single butterfly with large blue and violet wings sitting on a yellow daisy.
+vocabulary/tr/at	640x640	Görsel Sözlük	at	A single brown horse with a dark mane standing in profile on a patch of grass.
+vocabulary/tr/ari	640x640	Görsel Sözlük	arı	A single round friendly bee with yellow and black stripes and transparent wings hovering next to a piece of golden honeycomb.
+vocabulary/tr/balik	640x640	Görsel Sözlük	balık	A round glass fishbowl with one bright orange goldfish, clear water, white pebbles and a green water plant.
+vocabulary/tr/bavul	640x640	Görsel Sözlük	bavul	An upright hard-shell violet travel suitcase with four wheels and an extended handle.
+vocabulary/tr/pasaport	640x640	Görsel Sözlük	pasaport	A plain dark blue passport booklet with a simple golden globe shape on the cover and a paper ticket sticking out of it.
+vocabulary/tr/harita	640x640	Görsel Sözlük	harita	An unfolded paper map with plain green and blue areas, a dotted route and one large red location pin standing on it.
+vocabulary/tr/otel	640x640	Görsel Sözlük	otel	A single four-storey hotel building seen from the front at a slight angle: rows of many identical windows with small balconies, a mint striped awning and a revolving glass door above a short violet carpet, two round potted trees at the entrance and five small plain golden stars in a row on the flat roof.
+vocabulary/tr/sicak-hava-balonu	640x640	Görsel Sözlük	sıcak hava balonu	A large striped blue, violet and white hot-air balloon with a wicker basket floating above pale cone-shaped rock formations.
+vocabulary/tr/kopru	640x640	Görsel Sözlük	köprü	A long elegant white suspension bridge with two tall towers over calm blue water.
+vocabulary/tr/bisiklet	640x640	Görsel Sözlük	bisiklet	A single city bicycle standing alone on its kickstand, exact side view, two equal wheels with thin spokes, periwinkle blue frame, brown saddle, curved handlebar, a small bell and a mint rear rack. No person.
+vocabulary/tr/vapur	640x640	Görsel Sözlük	vapur	A classic white passenger ferry with a yellow and black funnel and two decks of windows sailing on blue water.
+vocabulary/tr/dolmus	640x640	Görsel Sözlük	dolmuş	A small rounded light blue passenger minibus with large windows and an open sliding door, side view.
+vocabulary/tr/tramvay	640x640	Görsel Sözlük	tramvay	A small nostalgic red and white tram on curved rails with an overhead cable.
+vocabulary/tr/ucak	640x640	Görsel Sözlük	uçak	View from below of a white airplane with violet wing tips crossing a pale blue sky and leaving a thin white trail.
+vocabulary/tr/trafik-isigi	640x640	Görsel Sözlük	trafik ışığı	A traffic light on a short pole with a dark grey housing and three round lamps one above the other: the top lamp glowing bright red, the middle lamp yellow, the bottom lamp green.
+vocabulary/tr/hizli	640x640	Görsel Sözlük	hızlı	A running brown rabbit stretched in a long leap with three smooth speed lines behind it.
+vocabulary/tr/muhendis	640x640	Görsel Sözlük	mühendis	A stylized clay woman engineer with a white safety helmet and a blue vest holding a rolled drawing and a pair of compasses.
+vocabulary/tr/asci	640x640	Görsel Sözlük	aşçı	A stylized clay chef in a tall white hat and a white jacket with a violet neckerchief proudly holding a covered silver dish.
+vocabulary/tr/toplanti	640x640	Görsel Sözlük	toplantı	Four stylized clay colleagues sitting around an oval white table with laptops and cups, one is speaking. All have warm peach skin; two have dark brown hair, one has black hair, one has red hair; blue, violet and mint shirts.
+vocabulary/tr/calismak	640x640	Görsel Sözlük	çalışmak	A stylized clay man in a blue shirt typing on a laptop at an office desk with a mint lamp and a cup.
+vocabulary/tr/balikci	640x640	Görsel Sözlük	balıkçı	A stylized clay fisherman in a yellow raincoat sitting in a small blue wooden boat with a fishing rod.
+vocabulary/tr/marangoz	640x640	Görsel Sözlük	marangoz	A stylized clay carpenter in a violet apron sawing a wooden plank on a workbench, curled wood shavings on the floor.
+vocabulary/tr/ilac	640x640	Görsel Sözlük	ilaç	A small white medicine bottle with a blue cap and several violet and white capsules in front of it.
+vocabulary/tr/doktor	640x640	Görsel Sözlük	doktor	A stylized clay male doctor in a white coat with a blue stethoscope around his neck, holding a clipboard with a blank sheet.
+vocabulary/tr/kosmak	640x640	Görsel Sözlük	koşmak	A stylized clay woman in sports clothes and blue running shoes jogging, side view, one small tree behind her.
+vocabulary/tr/yuzmek	640x640	Görsel Sözlük	yüzmek	A stylized clay swimmer with a violet swimming cap and goggles swimming front crawl in a rounded block of clear blue water, head and one raised arm above the surface, white splashes around.
+vocabulary/tr/uyumak	640x640	Görsel Sözlük	uyumak	A stylized clay person sleeping peacefully under a thick violet blanket, head on a white pillow, small moon lamp beside the bed.
+vocabulary/tr/bas-agrisi	640x640	Görsel Sözlük	baş ağrısı	A stylized clay man with short brown hair and a blue shirt holding his head with both hands, eyes closed and eyebrows pressed together in pain, a few small red lines radiate above his head.
+vocabulary/tr/mutlu	640x640	Görsel Sözlük	mutlu	A stylized clay girl with rosy peach skin and brown hair in a yellow dress jumping with both arms up and a wide happy smile, small confetti pieces around her.
+vocabulary/tr/uzgun	640x640	Görsel Sözlük	üzgün	A stylized clay boy with warm peach skin, brown hair, a violet shirt and blue trousers sitting on a step with his chin in his hands and a sad face, a small grey rain cloud above him.
+vocabulary/tr/saskin	640x640	Görsel Sözlük	şaşkın	Close-up of a stylized clay man with short dark hair and a blue shirt, raised eyebrows, wide round eyes and an open mouth, both palms turned up in surprise.
+vocabulary/tr/kizgin	640x640	Görsel Sözlük	kızgın	A stylized clay man with black hair, a moustache and a violet shirt, reddened cheeks, frowning eyebrows and crossed arms, two small puffs of steam near his ears.
+vocabulary/tr/yorgun	640x640	Görsel Sözlük	yorgun	A stylized clay woman in office clothes sinking into a blue armchair with half closed eyes, her bag dropped on the floor.
+vocabulary/tr/gulmek	640x640	Görsel Sözlük	gülmek	Two stylized clay friends laughing loudly together, warm peach skin, one with curly black hair and a blue shirt holds his belly, the other with blond hair and a mint shirt wipes a tear of joy.
+vocabulary/tr/gunes	640x640	Görsel Sözlük	güneş	A single large bright golden yellow sun ball with short rounded rays.
+vocabulary/tr/yagmur	640x640	Görsel Sözlük	yağmur	A soft grey-blue cloud with many falling blue raindrops and small ripples on the ground below.
+vocabulary/tr/kar	640x640	Görsel Sözlük	kar	Snowfall: many large soft white and pale blue snowflakes falling from a pale grey-blue cloud onto deep smooth snow drifts, a small bare tree with a thick layer of snow on its branches. No people, no house, no snowman.
+vocabulary/tr/ruzgar	640x640	Görsel Sözlük	rüzgâr	Strong wind: a single slender tree with mint leaves bent far over to the right side, many leaves flying away to the right, three thick curling pale blue swirl lines of moving air blowing past it. No people, no buildings.
+vocabulary/tr/bulut	640x640	Görsel Sözlük	bulut	A single big fluffy white cloud with soft round volumes and a pale blue shadow side.
+vocabulary/tr/gokkusagi	640x640	Görsel Sözlük	gökkuşağı	A complete rainbow arch with seven clear smooth colour bands from the outside to the inside: red, orange, yellow, green, light blue, dark blue and violet. Both ends rest on small white clouds.
+vocabulary/tr/ayakkabi	640x640	Görsel Sözlük	ayakkabı	A pair of classic brown leather lace-up shoes standing side by side.
+vocabulary/tr/atki	640x640	Görsel Sözlük	atkı	A long knitted scarf with blue and white stripes and fringes, loosely looped.
+vocabulary/tr/gomlek	640x640	Görsel Sözlük	gömlek	A light blue long-sleeved button-up shirt on a wooden hanger.
+vocabulary/tr/elbise	640x640	Görsel Sözlük	elbise	An elegant long violet evening dress displayed on a white tailor's mannequin.
+vocabulary/tr/corap	640x640	Görsel Sözlük	çorap	A pair of mint socks with white dots hanging on a clothesline with two wooden pegs.
+vocabulary/tr/terlik	640x640	Görsel Sözlük	terlik	A pair of soft cozy blue house slippers with fluffy white lining, seen from above at an angle.
+vocabulary/tr/pazar	640x640	Görsel Sözlük	pazar	A street market stall with a striped blue and white awning and wooden crates full of tomatoes, oranges, aubergines and peppers.
+vocabulary/tr/sepet	640x640	Görsel Sözlük	sepet	An empty blue plastic shopping basket with two folding handles.
+vocabulary/tr/ucuz	640x640	Görsel Sözlük	ucuz	A folded blue T-shirt with a very large blank mint price tag on a string, a thick green arrow pointing straight down on the tag, and one single small golden coin lying in front.
+vocabulary/tr/hediye	640x640	Görsel Sözlük	hediye	A single square gift box in mint wrapping paper with a large violet ribbon bow.
+vocabulary/tr/satin-almak	640x640	Görsel Sözlük	satın almak	A stylized clay young woman leaving a small shop with two full paper shopping bags in blue and violet, smiling.
+vocabulary/tr/cuzdan	640x640	Görsel Sözlük	cüzdan	An open brown leather wallet with two blank cards and a few green banknotes without any print sticking out.
+vocabulary/tr/merhaba	640x640	Görsel Sözlük	Merhaba!	A friendly stylized clay young woman with short brown hair in a violet sweater, shown from the waist up, smiling straight at the viewer and waving hello with one raised open hand, the other arm relaxed at her side.
+vocabulary/tr/hos-geldiniz	640x640	Görsel Sözlük	Hoş geldiniz!	A stylized clay host couple standing in an open doorway with arms opened wide to welcome, warm light behind them.
+vocabulary/tr/afiyet-olsun	640x640	Görsel Sözlük	Afiyet olsun!	A round dining table seen from above at an angle with several small plates of Turkish breakfast: tomatoes, cucumber, cheese, olives, eggs and bread.
+vocabulary/tr/gecmis-olsun	640x640	Görsel Sözlük	Geçmiş olsun!	A stylized clay woman bringing a bowl of soup and flowers to a friend who lies in bed with a scarf around the neck.
+vocabulary/tr/kolay-gelsin	640x640	Görsel Sözlük	Kolay gelsin!	A stylized clay street cleaner in a mint uniform and cap, warm peach skin and a black moustache, smiling and holding a broom, while a passer-by with brown hair and a violet coat waves to him.
+vocabulary/tr/konusmak	640x640	Görsel Sözlük	konuşmak	Two stylized clay women sitting on a mint bench and talking, one with long black hair and a blue coat, one with short red hair and a violet coat, warm peach skin, plain empty blue and violet speech bubbles above them.
+vocabulary/tr/mektup	640x640	Görsel Sözlük	mektup	A handmade paper envelope with a red wax seal and a dark feather pen beside it.
+vocabulary/tr/saat	640x640	Görsel Sözlük	saat	A classic wristwatch with a brown leather strap and a plain white face with two hands and no numerals.
+vocabulary/tr/takvim	640x640	Görsel Sözlük	takvim	A desk calendar with a blank grid of empty squares, one square is marked with a red circle, violet binding on top.
+vocabulary/tr/gece	640x640	Görsel Sözlük	gece	A small sleeping town with glowing windows under a deep dark blue sky with stars and a full moon.
+vocabulary/tr/sabah	640x640	Görsel Sözlük	sabah	A cozy miniature bedroom corner early in the morning: a neatly made violet bed beside a large open window, a big golden sun rising low behind soft green hills seen through the window, warm sunbeams falling across the bed, a steaming cup on the bedside table.
+vocabulary/tr/uc	640x640	Görsel Sözlük	üç	Exactly three round balloons on strings side by side: one blue, one violet and one mint.
+vocabulary/tr/yarim	640x640	Görsel Sözlük	yarım	Exactly one half of a fresh yellow lemon with its juicy cut side facing the viewer.
+vocabulary/tr/yavas	640x640	Görsel Sözlük	yavaş	A single snail with a violet spiral shell slowly crawling along a smooth mint leaf.
+vocabulary/ru/klyuch	640x640	Görsel Sözlük	anahtar	A single old-fashioned golden key with a round head and a small violet ribbon tied to it.
+vocabulary/ru/zerkalo	640x640	Görsel Sözlük	ayna	A single oval standing mirror in a violet frame with a smooth empty reflecting surface.
+vocabulary/ru/mylo	640x640	Görsel Sözlük	sabun	A single pink oval bar of soap in a blue dish with many shiny soap bubbles around it.
+vocabulary/ru/umyvatsya	640x640	Görsel Sözlük	yüzünü yıkamak	A stylized clay young woman in long-sleeved violet pyjamas standing behind a white bathroom sink and washing her face with both hands full of water, a blue towel on her shoulder. Warm peach skin and dark brown hair.
+vocabulary/ru/ubirat	640x640	Görsel Sözlük	toplamak	A stylized clay man in a blue sweater pushing a mint vacuum cleaner over a round violet rug in a living room. Warm light brown skin with rosy cheeks and black hair.
+vocabulary/ru/svecha	640x640	Görsel Sözlük	mum	A single thick cream candle with a warm flame in a small blue ceramic holder.
+vocabulary/ru/borshch	640x640	Görsel Sözlük	borş çorbası	A deep white bowl of dark red beetroot soup with a spoon of white sour cream and green dill on top.
+vocabulary/ru/bliny	640x640	Görsel Sözlük	krep	Traditional Russian blini: a flat wide pile of very thin soft golden crepes with lacy brown spots on a blue plate, two of the crepes folded into triangles on top, a small white bowl of sour cream beside them.
+vocabulary/ru/hleb	640x640	Görsel Sözlük	ekmek	A round loaf of dark rye bread with a crisp crust and two cut slices on a wooden board.
+vocabulary/ru/moloko	640x640	Görsel Sözlük	süt	A clear glass bottle of white milk and a full glass of milk beside it.
+vocabulary/ru/yabloko	640x640	Görsel Sözlük	elma	One green apple cut in half with visible white flesh and seeds, next to a whole green apple.
+vocabulary/ru/myod	640x640	Görsel Sözlük	bal	A round glass jar of golden honey with a wooden honey dipper dripping honey.
+vocabulary/ru/arbuz	640x640	Görsel Sözlük	karpuz	A large striped green watermelon with one big juicy red slice with black seeds in front of it.
+vocabulary/ru/pit	640x640	Görsel Sözlük	içmek	A stylized clay boy drinking water from a tall clear glass, eyes closed, blue T-shirt, shown from the waist up. Warm beige skin and light brown hair.
+vocabulary/ru/sladkiy	640x640	Görsel Sözlük	tatlı	A round spiral lollipop in violet and white and a few colourful wrapped candies around it.
+vocabulary/ru/kvartira	640x640	Görsel Sözlük	daire	An isometric cutaway view of a small flat from above with a bedroom, a kitchen and a living room, tiny furniture in blue, violet and mint.
+vocabulary/ru/okno	640x640	Görsel Sözlük	pencere	A single closed white window with four glass panes, violet curtains on both sides and a pot of flowers on the sill.
+vocabulary/ru/kreslo	640x640	Görsel Sözlük	koltuk	A single plump violet armchair with wooden legs and a folded mint blanket over one arm.
+vocabulary/ru/lampa	640x640	Görsel Sözlük	lamba	A single table lamp with a round blue base and a glowing cream shade.
+vocabulary/ru/krovat	640x640	Görsel Sözlük	yatak	A single wooden double bed with white pillows and a neatly made blue blanket, nobody in it.
+vocabulary/ru/chaynik	640x640	Görsel Sözlük	çaydanlık	A shiny rounded mint kettle with a wooden handle on a small stove flame, steam coming from the spout.
+vocabulary/ru/holodilnik	640x640	Görsel Sözlük	buzdolabı	A tall retro light blue refrigerator with its door open, showing fruit, milk and vegetables on the shelves.
+vocabulary/ru/semya	640x640	Görsel Sözlük	aile	A large stylized clay family of six of three generations sitting around a dinner table and smiling. Warm peach skin, brown and black hair.
+vocabulary/ru/babushka	640x640	Görsel Sözlük	büyükanne	A stylized clay grandmother with white hair, glasses and a violet apron holding a tray of fresh small pies. Warm peach skin.
+vocabulary/ru/papa	640x640	Görsel Sözlük	baba	A stylized clay father with a short beard carrying a laughing small son on his shoulders. Natural peach and brown skin, black and light brown hair.
+vocabulary/ru/sestra	640x640	Görsel Sözlük	kız kardeş	Two stylized clay sisters, an older one braiding the long hair of the younger one, violet and mint dresses. Warm peach skin.
+vocabulary/ru/bliznetsy	640x640	Görsel Sözlük	ikizler	Two identical stylized clay toddlers with the same red hair, same round faces and same mint dungarees standing next to each other. Warm peach skin.
+vocabulary/ru/obnimat	640x640	Görsel Sözlük	sarılmak	A stylized clay mother kneeling and warmly hugging her little daughter, both with closed eyes and smiles. Natural peach and brown skin, black and light brown hair.
+vocabulary/ru/drug	640x640	Görsel Sözlük	arkadaş	Two stylized clay young men giving each other a high five, one in blue, one in violet. Warm peach skin, brown and black hair.
+vocabulary/ru/malchik	640x640	Görsel Sözlük	erkek çocuk	A stylized clay boy of about eight with short blond hair, a mint shirt and shorts holding a round white and blue football with a classic pattern of patches. Warm peach skin.
+vocabulary/ru/hudozhnik	640x640	Görsel Sözlük	ressam	A stylized clay man with a short beard and a violet beret holding a colour palette and painting a blue sea with waves on a canvas standing on an easel. Warm light brown skin with rosy cheeks and black hair.
+vocabulary/ru/muzykant	640x640	Görsel Sözlük	müzisyen	A stylized clay musician sitting on a stool and playing an acoustic guitar, two small plain music notes in the air. Warm peach skin and dark brown hair.
+vocabulary/ru/znakomitsya	640x640	Görsel Sözlük	tanışmak	Two stylized clay adults shaking hands and smiling at each other for the first time, one in a blue jacket, one in a violet dress. Warm beige and olive skin, dark brown and blond hair.
+vocabulary/ru/vmeste	640x640	Görsel Sözlük	birlikte	Four people of different natural skin tones, light, olive and brown, stacking their hands on top of each other in the centre, seen from above, sleeves in blue, violet, mint and white.
+vocabulary/ru/kniga	640x640	Görsel Sözlük	kitap	One single thick closed hardcover book lying flat at a three-quarter angle, deep violet cover with a plain golden frame line, cool white page edges and a mint ribbon bookmark hanging out. Only one book.
+vocabulary/ru/karandash	640x640	Görsel Sözlük	kurşun kalem	A single sharpened yellow pencil with a pink eraser end and a few wood shavings.
+vocabulary/ru/pisat	640x640	Görsel Sözlük	yazmak	Close-up of a stylized clay hand holding a blue fountain pen above a blank sheet of paper and drawing a simple wavy line. Warm peach skin.
+vocabulary/ru/tetrad	640x640	Görsel Sözlük	defter	A thin closed school exercise book with a plain mint cover and a second open one with empty ruled pages.
+vocabulary/ru/lineyka	640x640	Görsel Sözlük	cetvel	One single long straight wooden ruler lying diagonally, with many evenly spaced short dark measuring marks along one edge and a round hole at one end. No numbers. Only one ruler, nothing else.
+vocabulary/ru/shkola	640x640	Görsel Sözlük	okul	A friendly two-storey yellow school building with a blue roof, a round clock without numerals above the door and a small yard.
+vocabulary/ru/student	640x640	Görsel Sözlük	öğrenci	A stylized clay young man with short curly brown hair, glasses and a mint scarf holding a laptop and folders, a backpack strap on his shoulder, violet jacket, shown from the waist up. Warm peach skin with rosy cheeks.
+vocabulary/ru/lektsiya	640x640	Görsel Sözlük	ders	A lecture hall with rising rows of small stylized clay listeners seen from behind and a speaker at a lectern with an empty screen. Warm beige and olive skin, dark brown and blond hair.
+vocabulary/ru/diplom	640x640	Görsel Sözlük	diploma	A rolled white diploma tied with a blue ribbon and a round golden seal, lying beside a violet graduation cap.
+vocabulary/ru/obshchezhitie	640x640	Görsel Sözlük	yurt	A tall blue apartment block with many small windows, students' bicycles parked in front and laundry on one balcony.
+vocabulary/ru/ekzamen	640x640	Görsel Sözlük	sınav	A stylized clay student sitting alone at a small desk and writing a test with full concentration, a wall clock without numerals behind. Light olive skin and black hair.
+vocabulary/ru/mikroskop	640x640	Görsel Sözlük	mikroskop	A single modern white and blue laboratory microscope with a small glass slide.
+vocabulary/ru/kompyuter	640x640	Görsel Sözlük	bilgisayar	A small retro computer with a thick cream case, a plain glowing blue screen and a violet mouse.
+vocabulary/ru/naushniki	640x640	Görsel Sözlük	kulaklık	A single pair of large mint over-ear headphones with thick violet ear cushions hanging on a simple wooden headphone stand, three-quarter view. No person.
+vocabulary/ru/klaviatura	640x640	Görsel Sözlük	klavye	A compact mechanical keyboard with blank rounded keys in white, blue and violet, seen from above at an angle.
+vocabulary/ru/fotoapparat	640x640	Görsel Sözlük	fotoğraf makinesi	A single compact photo camera with a large round lens, violet leather body and a mint strap, no brand.
+vocabulary/ru/robot	640x640	Görsel Sözlük	robot	A small friendly white robot with a round head, two glowing blue eyes and violet joints waving one hand.
+vocabulary/ru/batareyka	640x640	Görsel Sözlük	pil	Two upright cylindrical batteries, one blue and one mint, with shiny metal tips and a small yellow lightning shape between them.
+vocabulary/ru/les	640x640	Görsel Sözlük	orman	A dense green summer forest, many tall trees with brown trunks and full green crowns standing close together, a narrow path between them, ferns and grass on the ground.
+vocabulary/ru/reka	640x640	Görsel Sözlük	nehir	A wide calm blue river winding from distant soft green hills towards the viewer between two grassy banks with a few round trees and stones.
+vocabulary/ru/beryoza	640x640	Görsel Sözlük	huş ağacı	A single slender birch tree with white bark with dark marks and light green hanging leaves.
+vocabulary/ru/grib	640x640	Görsel Sözlük	mantar	One large mushroom with a brown rounded cap and a thick white stem and two tiny ones beside it, on green moss.
+vocabulary/ru/zvezda	640x640	Görsel Sözlük	yıldız	A single large rounded five-pointed glowing golden star with a few tiny star dots around it.
+vocabulary/ru/kostyor	640x640	Görsel Sözlük	kamp ateşi	A crackling campfire with warm orange flames on crossed logs inside a ring of grey stones.
+vocabulary/ru/sobaka	640x640	Görsel Sözlük	köpek	A single happy golden dog sitting with its tongue out, violet collar and a small mint ball next to its paw.
+vocabulary/ru/medved	640x640	Görsel Sözlük	ayı	A single large friendly brown bear sitting upright on its hind legs.
+vocabulary/ru/lisa	640x640	Görsel Sözlük	tilki	A single orange fox with a white chest and a big bushy tail standing sideways and looking at the viewer.
+vocabulary/ru/yozh	640x640	Görsel Sözlük	kirpi	A single small round hedgehog with brown spines, a pointed nose and one yellow leaf on its back.
+vocabulary/ru/sova	640x640	Görsel Sözlük	baykuş	A single violet-grey owl with large round yellow eyes sitting on a branch.
+vocabulary/ru/korova	640x640	Görsel Sözlük	inek	A single friendly white cow with black patches, a pink nose and a small golden bell.
+vocabulary/ru/koshka	640x640	Görsel Sözlük	kedi	A playful grey kitten with stripes lying on its back and playing with a ball of violet yarn.
+vocabulary/ru/chemodan	640x640	Görsel Sözlük	bavul	A vintage brown leather suitcase with metal corners, two straps and a straw hat lying on top.
+vocabulary/ru/bilet	640x640	Görsel Sözlük	bilet	Two paper travel tickets with small notches on the sides, a dotted tear line and a simple blue train pictogram on each, no letters and no numbers, slightly overlapping.
+vocabulary/ru/palatka	640x640	Görsel Sözlük	çadır	A single mint camping tent with an open entrance, a warm light inside and a small sleeping bag.
+vocabulary/ru/muzey	640x640	Görsel Sözlük	müze	A museum hall with a white marble bust on a pedestal, two framed abstract pictures on the wall and a rope barrier.
+vocabulary/ru/otdyhat	640x640	Görsel Sözlük	dinlenmek	A stylized clay man lying in a hammock between two palm trees with a hat over his face. Warm brown skin and black hair.
+vocabulary/ru/ryukzak	640x640	Görsel Sözlük	sırt çantası	A large blue hiking rucksack with many pockets, a rolled violet sleeping mat on top and a metal water bottle at the side.
+vocabulary/ru/poezd	640x640	Görsel Sözlük	tren	A modern high-speed train with a long pointed white nose and a blue stripe coming out of a mint tunnel.
+vocabulary/ru/metro	640x640	Görsel Sözlük	metro	An underground station platform with an arched ceiling, round lamps and a violet metro train with open doors.
+vocabulary/ru/velosiped	640x640	Görsel Sözlük	bisiklet	A small red children's bicycle with training wheels, a bell and colourful ribbons on the handlebar.
+vocabulary/ru/korabl	640x640	Görsel Sözlük	gemi	A big white cruise ship with many round windows and a blue hull on calm water, front three-quarter view.
+vocabulary/ru/samolyot	640x640	Görsel Sözlük	uçak	A small red propeller airplane with two wings flying past a white cloud, side view.
+vocabulary/ru/avtobus	640x640	Görsel Sözlük	otobüs	A yellow city bus with large windows waiting at a bus stop with a small blue shelter and a bench.
+vocabulary/ru/lodka	640x640	Görsel Sözlük	kayık	A single small wooden rowing boat with two oars floating on still water.
+vocabulary/ru/programmist	640x640	Görsel Sözlük	programcı	A stylized clay programmer in a violet hoodie seen from the side at a desk with two monitors showing simple coloured horizontal bars. Warm peach skin and dark brown hair.
+vocabulary/ru/stroitel	640x640	Görsel Sözlük	inşaat işçisi	A stylized clay builder man in an orange helmet and a blue overall laying red bricks in a low wall with a trowel. Warm light brown skin with rosy cheeks and black hair.
+vocabulary/ru/portfel	640x640	Görsel Sözlük	evrak çantası	A single classic dark brown leather briefcase with a handle and two metal clasps.
+vocabulary/ru/molotok	640x640	Görsel Sözlük	çekiç	A single hammer with a blue rubber handle and a steel head and three nails beside it.
+vocabulary/ru/sobesedovanie	640x640	Görsel Sözlük	iş görüşmesi	A stylized clay young applicant in a suit sitting opposite a smiling interviewer at a white desk with a blank sheet of paper. Warm beige and olive skin, dark brown and blond hair.
+vocabulary/ru/pozharnyy	640x640	Görsel Sözlük	itfaiyeci	A stylized clay firefighter in a dark blue uniform with a red helmet holding a water hose. Warm brown skin and black hair.
+vocabulary/ru/vrach	640x640	Görsel Sözlük	doktor	A stylized clay woman doctor in a white coat listening to the heartbeat of a small boy with a stethoscope. Warm peach skin, brown and black hair.
+vocabulary/ru/gradusnik	640x640	Görsel Sözlük	termometre	A single glass medical thermometer with a red line inside and a round silver tip, simple tick marks, no numerals.
+vocabulary/ru/spat	640x640	Görsel Sözlük	uyumak	A stylized clay toddler lying asleep on his back in a white cot with a pillow and a blue blanket, eyes closed, hugging a small brown teddy bear. Warm light brown skin with rosy cheeks and black hair.
+vocabulary/ru/gulyat	640x640	Görsel Sözlük	gezmek	A stylized clay elderly couple walking arm in arm along a park path with one round tree. Natural peach and brown skin, black and light brown hair.
+vocabulary/ru/zub	640x640	Görsel Sözlük	diş	A single large shiny white tooth with a small sparkle.
+vocabulary/ru/aptechka	640x640	Görsel Sözlük	ilk yardım çantası	An open white first-aid box with a plain mint green cross on the lid, inside rolled bandages, a small bottle, plasters and round-tipped scissors.
+vocabulary/ru/schastlivyy	640x640	Görsel Sözlük	mutlu	One stylized clay young man alone with a very wide joyful smile and closed laughing eyes, arms spread wide open, small yellow sparkles around him. Warm peach skin with rosy cheeks and brown hair.
+vocabulary/ru/grustnyy	640x640	Görsel Sözlük	üzgün	One stylized clay young man with sad wet eyes and a downturned mouth, leaning his head on his hand at a window frame with raindrops on the glass. Warm peach skin and dark brown hair.
+vocabulary/ru/serdityy	640x640	Görsel Sözlük	kızgın	Close-up of a stylized clay elderly man with grey hair, bushy frowning eyebrows, an angry mouth and one raised finger. Warm peach skin with red angry cheeks.
+vocabulary/ru/skuchno	640x640	Görsel Sözlük	sıkıcı	A bored stylized clay boy sitting at an empty table, his cheek resting heavily on one fist, eyes open but half closed and looking sideways, flat mouth, the fingers of the other hand tapping on the table.
+vocabulary/ru/plakat	640x640	Görsel Sözlük	ağlamak	A stylized clay little girl crying with big blue tears running down her cheeks, a broken toy in her hand. Warm brown skin and black hair.
+vocabulary/ru/boyatsya	640x640	Görsel Sözlük	korkmak	A stylized clay boy hiding under a blue blanket with only his big scared eyes visible, a long shadow on the wall. Warm peach skin and dark brown hair.
+vocabulary/ru/dozhd	640x640	Görsel Sözlük	yağmur	A stylized clay child in a yellow raincoat and rubber boots standing in the rain with open palms, blue raindrops falling. Warm peach skin, brown and black hair.
+vocabulary/ru/sneg	640x640	Görsel Sözlük	kar	A park bench and a street lamp covered with a thick layer of fresh white snow, deep snow on the ground, many big soft snowflakes falling all around. No people, no house.
+vocabulary/ru/groza	640x640	Görsel Sözlük	fırtına	A dark violet storm cloud with two bright yellow lightning bolts and heavy rain.
+vocabulary/ru/tuman	640x640	Görsel Sözlük	sis	Three dark fir trees half hidden in thick horizontal layers of soft white fog.
+vocabulary/ru/holodno	640x640	Görsel Sözlük	soğuk	A stylized clay man in a thick blue winter coat shivering with crossed arms, a red nose and small ice crystals around him. Warm beige skin and light brown hair.
+vocabulary/ru/zharko	640x640	Görsel Sözlük	sıcak	A stylized clay woman in a summer top wiping sweat from her forehead next to a blue electric fan, a big sun behind her. Warm brown skin and black hair.
+vocabulary/ru/shapka	640x640	Görsel Sözlük	bere	A single knitted winter hat in violet with white stripes and a large fluffy pompom.
+vocabulary/ru/varezhki	640x640	Görsel Sözlük	tek parmaklı eldiven	A pair of knitted red mittens with a white snowflake pattern connected by a string.
+vocabulary/ru/sapogi	640x640	Görsel Sözlük	çizme	A pair of tall brown winter boots with fluffy lining at the top.
+vocabulary/ru/palto	640x640	Görsel Sözlük	palto	A long camel-coloured wool coat with large buttons and a belt on a hanger.
+vocabulary/ru/plate	640x640	Görsel Sözlük	elbise	A short light summer dress with a wide skirt in mint with small white flowers on a hanger.
+vocabulary/ru/ochki	640x640	Görsel Sözlük	gözlük	A single pair of round eyeglasses with a thin violet frame and clear lenses.
+vocabulary/ru/magazin	640x640	Görsel Sözlük	mağaza	A small corner shop with a large display window, a mint awning, a blue door and flower boxes, no sign.
+vocabulary/ru/dengi	640x640	Görsel Sözlük	para	A neat stack of golden coins and a bundle of plain green banknotes without any print, tied with a band.
+vocabulary/ru/podarok	640x640	Görsel Sözlük	hediye	A stylized clay girl joyfully opening a big blue gift box with light and confetti coming out of it. Warm peach skin and dark brown hair.
+vocabulary/ru/pokupat	640x640	Görsel Sözlük	satın almak	A stylized clay man handing a gold coin to a saleswoman behind a counter with fresh vegetables. Warm peach skin with rosy cheeks, dark brown and blond hair.
+vocabulary/ru/dorogoy	640x640	Görsel Sözlük	pahalı	A single sparkling large diamond on a dark violet velvet cushion under a clear glass dome.
+vocabulary/ru/vesy	640x640	Görsel Sözlük	terazi	Blue kitchen scales with a metal bowl full of oranges and a round dial without numerals.
+vocabulary/ru/privet	640x640	Görsel Sözlük	Selam!	Two stylized clay schoolgirls waving happily to each other from a distance, backpacks on their shoulders. Natural peach and brown skin, black and light brown hair.
+vocabulary/ru/spasibo	640x640	Görsel Sözlük	Teşekkürler!	A stylized clay young woman with a grateful smile, both hands pressed to her heart and a small bow of the head. Warm brown skin and black hair.
+vocabulary/ru/s-dnyom-rozhdeniya	640x640	Görsel Sözlük	Doğum günün kutlu olsun!	A stylized clay boy with brown hair and a blue paper party hat smiling behind a violet birthday cake with five burning candles, two friends beside him clapping, colourful balloons above. Warm peach skin.
+vocabulary/ru/schastlivogo-puti	640x640	Görsel Sözlük	İyi yolculuklar!	A stylized clay couple standing on a station platform and waving goodbye, beside them a long blue passenger train with one open window where a smiling friend with blond hair leans out and waves back. Warm peach skin, brown and black hair.
+vocabulary/ru/priyatnogo-appetita	640x640	Görsel Sözlük	Afiyet olsun!	A stylized clay waiter in a violet waistcoat placing a hot plate of food in front of a happy guest at a small table. Warm peach skin, brown and black hair.
+vocabulary/ru/pismo	640x640	Görsel Sözlük	mektup	A sheet of paper with simple wavy handwriting lines half pulled out of an open violet envelope, a blue stamp with a plain flower in the corner, a fountain pen beside it.
+vocabulary/ru/zvonit	640x640	Görsel Sözlük	aramak	A stylized clay man with dark hair in a blue shirt, shown from the waist up, talking on the phone: he holds a violet smartphone against his ear with one hand and smiles with an open mouth, three small curved mint sound waves beside the phone.
+vocabulary/ru/budilnik	640x640	Görsel Sözlük	çalar saat	A round red alarm clock with two bells on top ringing, a white face with two dark clock hands and twelve small dash marks, no numerals.
+vocabulary/ru/utro	640x640	Görsel Sözlük	sabah	Sunrise: a big golden sun rising halfway behind soft green hills, long warm rays, a few small pink clouds, a blue bird singing on a branch in front.
+vocabulary/ru/zima	640x640	Görsel Sözlük	kış	Two stylized clay children riding a wooden sledge down a snowy hill, white fir trees. Warm beige and olive skin, dark brown and blond hair.
+vocabulary/ru/osen	640x640	Görsel Sözlük	sonbahar	A single autumn tree with a full round crown of orange, red and yellow leaves, several leaves falling through the air, a neat pile of fallen orange and yellow leaves around the trunk and a small wooden rake leaning against it.
+vocabulary/ru/odin	640x640	Görsel Sözlük	bir	Exactly one single red cherry with a long stem in the middle of a large empty white plate.
+vocabulary/ru/chetyre	640x640	Görsel Sözlük	dört	Exactly four small yellow ducklings walking in a row from left to right.
+vocabulary/ru/pozdno	640x640	Görsel Sözlük	geç	A stylized clay man working at a desk late at night under a lamp, dark window with a moon, many empty coffee cups. Warm peach skin and dark brown hair.
+vocabulary/en/toothbrush	640x640	Görsel Sözlük	diş fırçası	One single toothbrush lying diagonally, periwinkle blue handle, white and mint bristles with a small wave of white and blue toothpaste on them. Only one toothbrush, nothing else.
+vocabulary/en/shower	640x640	Görsel Sözlük	duş	A glass shower cabin with white tiles and a silver shower head with blue water drops streaming down.
+vocabulary/en/recycle	640x640	Görsel Sözlük	geri dönüştürmek	Three small sorting bins in blue, mint and yellow with lids; a plastic bottle, a newspaper roll and a glass jar drop into them.
+vocabulary/en/laundry	640x640	Görsel Sözlük	çamaşır	A white washing machine with a round glass door showing colourful clothes inside and a basket of folded clothes next to it.
+vocabulary/en/scissors	640x640	Görsel Sözlük	makas	A single pair of open scissors with round violet handles and shiny steel blades, next to a paper strip cut in two.
+vocabulary/en/hurry	640x640	Görsel Sözlük	acele etmek	A stylized clay businessman running late with a flying tie, a slice of toast in one hand and an open briefcase with papers falling out. Warm peach skin and dark brown hair.
+vocabulary/en/apple	640x640	Görsel Sözlük	elma	One shiny whole red apple with a brown stem, standing on a small blue saucer, in front of it one thin apple slice with two dark seeds.
+vocabulary/en/sandwich	640x640	Görsel Sözlük	sandviç	A triangular toasted sandwich with layers of lettuce, tomato, cheese and ham held by a small wooden stick.
+vocabulary/en/breakfast	640x640	Görsel Sözlük	kahvaltı	A plate with a fried egg, two sausages, beans and a slice of toast, a small pot of jam beside it, top view at an angle.
+vocabulary/en/orange-juice	640x640	Görsel Sözlük	portakal suyu	A tall glass of bright orange juice with a straw and half a juicy orange beside it.
+vocabulary/en/strawberry	640x640	Görsel Sözlük	çilek	Three shiny red strawberries with green leaves in a small white bowl.
+vocabulary/en/coffee	640x640	Görsel Sözlük	kahve	A takeaway paper coffee cup with a blue lid and a violet sleeve, a few coffee beans scattered around.
+vocabulary/en/cut	640x640	Görsel Sözlük	kesmek	Two stylized clay hands cutting an orange carrot into round slices with a kitchen knife on a wooden board. Warm peach skin.
+vocabulary/en/delicious	640x640	Görsel Sözlük	çok lezzetli	A stylized clay girl with closed eyes licking her lips with delight, a fork in her hand and a slice of chocolate cake in front of her. Warm beige skin and light brown hair.
+vocabulary/en/house	640x640	Görsel Sözlük	ev	A cosy red brick terraced house with white windows, a blue door, a chimney and a small front hedge.
+vocabulary/en/sofa	640x640	Görsel Sözlük	kanepe	A single long blue three-seat sofa with two violet cushions and short wooden legs.
+vocabulary/en/bookshelf	640x640	Görsel Sözlük	kitaplık	A small white wall shelf with a row of colourful books, a tiny cactus and a round clock without numerals.
+vocabulary/en/stairs	640x640	Görsel Sözlük	merdiven	A wooden staircase with a white banister leading upwards, violet carpet runner on the steps.
+vocabulary/en/garden	640x640	Görsel Sözlük	bahçe	A small back garden with flower beds, a watering can, a small green lawn, a wooden table and a round hedge.
+vocabulary/en/fireplace	640x640	Görsel Sözlük	şömine	A white brick fireplace with a warm burning fire inside and two candles on the mantelpiece.
+vocabulary/en/parents	640x640	Görsel Sözlük	anne baba	A stylized clay mother and father swinging their small child by the hands between them while walking. Warm peach skin, brown and black hair.
+vocabulary/en/daughter	640x640	Görsel Sözlük	kız evlat	A stylized clay father with dark hair crouching and tying the shoelaces of his little daughter with two blond pigtails and a violet dress, she holds a small teddy bear. Warm peach skin.
+vocabulary/en/wedding	640x640	Görsel Sözlük	düğün	A wedding ceremony: a stylized clay bride in a long white dress and veil and a groom in a navy suit stand hand in hand under a flower arch, two rows of seated guests on white chairs watch them from both sides, white petals in the air.
+vocabulary/en/pet	640x640	Görsel Sözlük	evcil hayvan	A stylized clay boy brushing a fluffy guinea pig on his lap, with a small cage and a food bowl beside him. Warm light brown skin with rosy cheeks and black hair.
+vocabulary/en/family-tree	640x640	Görsel Sözlük	soy ağacı	A stylized tree whose branches carry seven small round portrait frames with simple stylized clay faces of people of different ages.
+vocabulary/en/play	640x640	Görsel Sözlük	oynamak	Two stylized clay children building a tall tower of colourful wooden blocks on the floor. Warm peach skin, brown and black hair.
+vocabulary/en/friend	640x640	Görsel Sözlük	arkadaş	Two stylized clay teenage girls taking a selfie together with a small phone and laughing. Warm beige and olive skin, dark brown and blond hair.
+vocabulary/en/police-officer	640x640	Görsel Sözlük	polis	A stylized clay police officer in a dark blue uniform and cap with a plain silver badge raising one hand to stop traffic. Warm peach skin and dark brown hair.
+vocabulary/en/astronaut	640x640	Görsel Sözlük	astronot	A stylized clay astronaut in a white space suit with a violet visor floating next to a small grey moon, no flags or logos. Light olive skin and black hair.
+vocabulary/en/tall	640x640	Görsel Sözlük	uzun boylu	A very tall stylized clay basketball player standing next to a very short friend who looks up at him. Warm beige and olive skin, dark brown and blond hair.
+vocabulary/en/dance	640x640	Görsel Sözlük	dans etmek	A stylized clay ballet dancer in a violet tutu balancing on one foot with arms raised. Warm brown skin and black hair.
+vocabulary/en/team	640x640	Görsel Sözlük	takım	Five stylized clay players in matching blue sports shirts without numbers standing in a huddle with arms on shoulders, a ball in front. Warm peach skin, brown and black hair.
+vocabulary/en/book	640x640	Görsel Sözlük	kitap	An open storybook with a small paper castle, trees and clouds popping up from its pages.
+vocabulary/en/backpack	640x640	Görsel Sözlük	sırt çantası	An open yellow school backpack with books, a ruler and a water bottle sticking out of the top.
+vocabulary/en/globe	640x640	Görsel Sözlük	yerküre	A single school globe on a golden stand with plain green continents and blue oceans, no labels.
+vocabulary/en/teacher	640x640	Görsel Sözlük	öğretmen	A stylized clay woman teacher with glasses pointing with a wooden stick to simple shapes on a whiteboard. Light olive skin and black hair.
+vocabulary/en/draw	640x640	Görsel Sözlük	çizmek	A stylized clay child lying on the floor and drawing a colourful rainbow and a sun with crayons on a big sheet of paper. Natural peach and brown skin, black and light brown hair.
+vocabulary/en/calculator	640x640	Görsel Sözlük	hesap makinesi	A single pocket calculator with round blank coloured keys and an empty grey display.
+vocabulary/en/student	640x640	Görsel Sözlük	öğrenci	Three stylized clay students walking together and chatting, with books and shoulder bags in blue, violet and mint. Warm peach skin, brown and black hair.
+vocabulary/en/campus	640x640	Görsel Sözlük	kampüs	An isometric miniature campus map model with several white buildings, green lawns, trees, paths and a sports field seen from above.
+vocabulary/en/presentation	640x640	Görsel Sözlük	sunum	A stylized clay young man presenting next to a large screen with a simple bar chart and a pie chart without text. Warm peach skin and dark brown hair.
+vocabulary/en/chemistry	640x640	Görsel Sözlük	kimya	Three glass laboratory flasks of different shapes with blue, violet and mint liquids, bubbles rising from one of them.
+vocabulary/en/research	640x640	Görsel Sözlük	araştırma	A large magnifying glass over a pile of papers with simple charts and grey lines, with a sticky note and a pen.
+vocabulary/en/study	640x640	Görsel Sözlük	ders çalışmak	A stylized clay young woman making notes late in the evening at a desk with stacks of books, a lamp and a mug. Light olive skin and black hair.
+vocabulary/en/laptop	640x640	Görsel Sözlük	dizüstü bilgisayar	A slim silver laptop half open at an angle with a glowing blue and violet wave on its screen.
+vocabulary/en/smartphone	640x640	Görsel Sözlük	akıllı telefon	A smartphone leaning against a small stack of books, its screen shows a simple grid of rounded coloured squares without symbols.
+vocabulary/en/video-game	640x640	Görsel Sözlük	video oyunu	A white and violet game controller with blank buttons and two small sticks, colourful pixel-like cubes floating above it.
+vocabulary/en/smartwatch	640x640	Görsel Sözlük	akıllı saat	A square smartwatch with a mint rubber strap and a dark screen showing three simple coloured rings.
+vocabulary/en/drone	640x640	Görsel Sözlük	drone	A small white flying drone with four propellers and a round camera below it hovering in the air.
+vocabulary/en/solar-panel	640x640	Görsel Sözlük	güneş paneli	Two tilted dark blue solar panels with a grid of cells on metal stands in green grass under a small sun.
+vocabulary/en/tree	640x640	Görsel Sözlük	ağaç	A very old wide oak tree with a thick twisted trunk, a wooden swing hanging from one branch.
+vocabulary/en/waterfall	640x640	Görsel Sözlük	şelale	A waterfall streaming from a high grey rock covered with moss into a round turquoise pool with white mist.
+vocabulary/en/island	640x640	Görsel Sözlük	ada	A small round sandy island with two leafy green palm trees and one grey rock in the middle of blue water with gentle waves.
+vocabulary/en/desert	640x640	Görsel Sözlük	çöl	Smooth golden sand dunes with sharp shadows and one tall green cactus.
+vocabulary/en/sunflower	640x640	Görsel Sözlük	ayçiçeği	A single large sunflower with bright yellow petals, a dark brown centre and a thick green stem with two leaves.
+vocabulary/en/volcano	640x640	Görsel Sözlük	yanardağ	A dark cone-shaped volcano with glowing orange lava flowing down its sides and a puff of smoke.
+vocabulary/en/beach	640x640	Görsel Sözlük	plaj	A sandy beach with a blue and white striped parasol, a sunbed, a bucket with a spade and a beach ball.
+vocabulary/en/rabbit	640x640	Görsel Sözlük	tavşan	A single small white rabbit with exactly two long upright ears and a round fluffy tail sitting in profile on green grass, one orange carrot lying in front of it.
+vocabulary/en/elephant	640x640	Görsel Sözlük	fil	A single friendly grey-blue elephant with big ears and a raised trunk, side view.
+vocabulary/en/penguin	640x640	Görsel Sözlük	penguen	A single black and white penguin with an orange beak standing on a small floating piece of ice.
+vocabulary/en/duck	640x640	Görsel Sözlük	ördek	A single mallard duck with a green head swimming on blue water with soft circles around it.
+vocabulary/en/frog	640x640	Görsel Sözlük	kurbağa	A single bright green frog with big eyes sitting on a round lily pad with a pink water lily.
+vocabulary/en/squirrel	640x640	Görsel Sözlük	sincap	A single red squirrel with a big curled fluffy tail holding a brown acorn in its paws.
+vocabulary/en/giraffe	640x640	Görsel Sözlük	zürafa	A single giraffe with brown patches and a very long neck reaching for the leaves of a tall tree.
+vocabulary/en/airport	640x640	Görsel Sözlük	havalimanı	A small airport with a control tower, a glass terminal building and one parked white airplane without markings.
+vocabulary/en/compass	640x640	Görsel Sözlük	pusula	A single golden round compass with an open lid and a red and blue needle, plain dial without letters.
+vocabulary/en/hike	640x640	Görsel Sözlük	doğa yürüyüşü yapmak	A stylized clay hiker with a blue backpack and two walking poles standing on a rocky hill top and looking into the distance. Warm beige skin and light brown hair.
+vocabulary/en/souvenir	640x640	Görsel Sözlük	hediyelik eşya	A snow globe with a tiny castle inside, a small painted wooden doll and a blank postcard.
+vocabulary/en/lighthouse	640x640	Görsel Sözlük	deniz feneri	A tall red and white striped lighthouse on a small rock in the sea with a soft yellow beam of light.
+vocabulary/en/tourist	640x640	Görsel Sözlük	turist	A stylized clay tourist with a sun hat, sunglasses and a colourful shirt, a camera hanging around the neck, holding a large unfolded paper map with both hands, a small blue suitcase beside. Warm peach skin and brown hair.
+vocabulary/en/car	640x640	Görsel Sözlük	araba	A small red convertible car with an open roof driving on a curved road, side view.
+vocabulary/en/bus	640x640	Görsel Sözlük	otobüs	A red double-decker bus with two rows of windows, three-quarter front view, no text.
+vocabulary/en/bicycle	640x640	Görsel Sözlük	bisiklet	A vintage black and cream bicycle with a brown leather saddle leaning on a lamp post, with a basket of flowers.
+vocabulary/en/motorcycle	640x640	Görsel Sözlük	motosiklet	A single blue motorcycle with two black tyres and a round headlight, side view.
+vocabulary/en/helicopter	640x640	Görsel Sözlük	helikopter	A single rounded orange helicopter with a glass cabin and turning rotor blades in the air.
+vocabulary/en/sailing-boat	640x640	Görsel Sözlük	yelkenli	A small sailing boat with two big white triangular sails and a violet stripe leaning on blue waves.
+vocabulary/en/fast	640x640	Görsel Sözlük	hızlı	A golden yellow cheetah with black spots running very fast to the right, side view, one head, one long tail, body stretched, small dust cloud and three long blue speed lines behind it.
+vocabulary/en/farmer	640x640	Görsel Sözlük	çiftçi	A stylized clay farmer in a straw hat and blue dungarees holding a wooden crate of vegetables in front of a small red barn. Warm peach skin and dark brown hair.
+vocabulary/en/hairdresser	640x640	Görsel Sözlük	kuaför	A stylized clay hairdresser in a mint apron standing behind a seated client and cutting her long brown hair with scissors and a comb, the client wears a violet cape and sits in a salon chair. Warm peach skin, the hairdresser has short black hair.
+vocabulary/en/mechanic	640x640	Görsel Sözlük	tamirci	A stylized clay mechanic in a blue overall and cap standing in front of a small violet car with an open bonnet, holding a big steel wrench in one hand and a cloth in the other. Warm peach skin and brown hair.
+vocabulary/en/desk	640x640	Görsel Sözlük	çalışma masası	A single empty wooden office desk with three drawers and a blue swivel chair.
+vocabulary/en/photographer	640x640	Görsel Sözlük	fotoğrafçı	A stylized clay photographer bending behind a camera on a tripod next to a large white studio umbrella light. Warm brown skin and black hair.
+vocabulary/en/work-from-home	640x640	Görsel Sözlük	evden çalışmak	A stylized clay woman in slippers working on a laptop on a sofa with a cat sleeping next to her and a cup of tea. Warm peach skin and dark brown hair.
+vocabulary/en/nurse	640x640	Görsel Sözlük	hemşire	A stylized clay nurse in a mint uniform with a small cap holding a tray with a glass of water and pills. Warm light brown skin with rosy cheeks and black hair.
+vocabulary/en/bandage	640x640	Görsel Sözlük	bandaj	A stylized clay arm with a neatly wrapped white bandage, and a partly unrolled roll of bandage beside it. Warm peach skin.
+vocabulary/en/exercise	640x640	Görsel Sözlük	egzersiz yapmak	A stylized clay man lifting two violet dumbbells in a small gym, concentrated face, mint sports shirt. Warm brown skin and black hair.
+vocabulary/en/healthy	640x640	Görsel Sözlük	sağlıklı	A large white bowl of fresh colourful salad with avocado, tomatoes, cucumber and leaves.
+vocabulary/en/catch-a-cold	640x640	Görsel Sözlük	üşütmek	A stylized clay man wrapped in a blanket sneezing into a white tissue, red nose, a steaming mug beside him. Warm peach skin and dark brown hair.
+vocabulary/en/relax	640x640	Görsel Sözlük	rahatlamak	A stylized clay woman in long comfortable violet home clothes leaning back in a big soft blue beanbag chair with closed eyes and a small smile, hands folded on her lap, a cup of tea and a candle on a tiny table beside. Warm peach skin and dark brown hair.
+vocabulary/en/happy	640x640	Görsel Sözlük	mutlu	Close-up of a stylized clay young woman with red hair beaming with a wide happy smile and rosy cheeks. Warm peach skin.
+vocabulary/en/excited	640x640	Görsel Sözlük	heyecanlı	A stylized clay boy with sparkling eyes and clenched raised fists jumping in front of a packed suitcase. Warm brown skin and black hair.
+vocabulary/en/surprised	640x640	Görsel Sözlük	şaşırmış	A stylized clay woman with both hands on her cheeks and an open round mouth looking at an opened gift box with a spring toy popping out. Warm peach skin and dark brown hair.
+vocabulary/en/proud	640x640	Görsel Sözlük	gururlu	A stylized clay girl standing straight with her chin up, holding a golden trophy cup high with one hand. Light olive skin and black hair.
+vocabulary/en/worried	640x640	Görsel Sözlük	endişeli	A stylized clay man biting his nails and looking at a small phone, worried eyebrows, a tangled scribble cloud above his head. Warm beige skin and light brown hair.
+vocabulary/en/calm	640x640	Görsel Sözlük	sakin	A stylized clay woman meditating cross-legged with closed eyes next to a stack of three balanced smooth stones. Warm brown skin and black hair.
+vocabulary/en/sunny	640x640	Görsel Sözlük	güneşli	A bright sun wearing no face above a green park meadow with a picnic blanket and long soft shadows.
+vocabulary/en/windy	640x640	Görsel Sözlük	rüzgârlı	A stylized clay woman walking against a strong wind, her umbrella turned inside out, her long brown hair and violet scarf blown far to one side, a bent tree and many flying leaves. Warm peach skin.
+vocabulary/en/cloudy	640x640	Görsel Sözlük	bulutlu	Several grey and white clouds of different sizes completely covering a pale sun above small city rooftops.
+vocabulary/en/snowflake	640x640	Görsel Sözlük	kar tanesi	A single large detailed symmetrical ice-blue snowflake crystal with six branches.
+vocabulary/en/tornado	640x640	Görsel Sözlük	hortum	A tall grey twisting tornado funnel over a flat field with small pieces of wood flying around it.
+vocabulary/en/puddle	640x640	Görsel Sözlük	su birikintisi	A shallow puddle of clear shiny rain water with an irregular wavy outline lying on grey cobblestone pavement, raindrops falling from above into the water and making round ripples on its surface.
+vocabulary/en/t-shirt	640x640	Görsel Sözlük	tişört	A single plain mint short-sleeved T-shirt laid flat.
+vocabulary/en/jeans	640x640	Görsel Sözlük	kot pantolon	A single folded pair of dark blue denim jeans with a brown belt.
+vocabulary/en/sunglasses	640x640	Görsel Sözlük	güneş gözlüğü	A single pair of stylish sunglasses with dark lenses and an orange frame lying on sand.
+vocabulary/en/jacket	640x640	Görsel Sözlük	ceket	A single dark green bomber jacket with a zipper hanging on a hook.
+vocabulary/en/hat	640x640	Görsel Sözlük	şapka	A single elegant wide-brimmed straw hat with a violet ribbon.
+vocabulary/en/ring	640x640	Görsel Sözlük	yüzük	A single golden ring with a blue gemstone standing in a small open violet jewellery box.
+vocabulary/en/supermarket	640x640	Görsel Sözlük	süpermarket	A supermarket aisle with shelves full of colourful plain boxes, bottles and fruit on both sides.
+vocabulary/en/pay	640x640	Görsel Sözlük	ödemek	A hand holding one blue bank card flat against a white payment terminal on a counter, a green check mark on the small terminal screen, small waves between the card and the terminal.
+vocabulary/en/coin	640x640	Görsel Sözlük	madenî para	One large shiny golden coin with a simple embossed star standing upright on its edge.
+vocabulary/en/queue	640x640	Görsel Sözlük	kuyruk	Six stylized clay people standing one behind another in a line, seen from the side, the last one checks his watch. Natural peach and brown skin, black and light brown hair.
+vocabulary/en/try-on	640x640	Görsel Sözlük	üzerinde denemek	A stylized clay woman holding a violet dress in front of her and looking at herself in a tall mirror in a clothes shop. Warm brown skin and black hair.
+vocabulary/en/bakery	640x640	Görsel Sözlük	fırın	A small bakery shop building with a mint awning, a large window full of bread loaves, croissants and buns, and a big wooden pretzel sign hanging over the door.
+vocabulary/en/good-luck	640x640	Görsel Sözlük	Bol şans!	A bright green four-leaf clover next to a golden horseshoe with a small violet ribbon.
+vocabulary/en/congratulations	640x640	Görsel Sözlük	Tebrikler!	A smiling stylized clay young man with brown hair in a violet shirt giving a big bouquet of flowers to a happy woman with black hair in a blue dress, colourful confetti falling above them. Warm peach skin.
+vocabulary/en/good-night	640x640	Görsel Sözlük	İyi geceler!	A stylized clay mother tucking her child into bed under a starry violet night lamp. Natural peach and brown skin, black and light brown hair.
+vocabulary/en/how-can-i-help	640x640	Görsel Sözlük	Size nasıl yardımcı olabilirim?	A friendly stylized clay support agent with a headset and a microphone behind a small help desk, smiling. Warm beige skin and light brown hair.
+vocabulary/en/listen	640x640	Görsel Sözlük	dinlemek	A stylized clay man cupping one hand behind his ear and leaning forward to listen carefully, small sound waves in the air. Warm brown skin and black hair.
+vocabulary/en/newspaper	640x640	Görsel Sözlük	gazete	A folded newspaper with plain grey lines instead of text and one empty picture box, a cup of tea beside it.
+vocabulary/en/whisper	640x640	Görsel Sözlük	fısıldamak	A stylized clay girl whispering a secret into the ear of another girl behind her raised hand. Natural peach and brown skin, black and light brown hair.
+vocabulary/en/clock	640x640	Görsel Sözlük	saat	One single round wall clock seen straight from the front, thick violet rim, clean white face with twelve short evenly spaced dark hour marks, one short thick hour hand and one long thin minute hand showing ten past ten. No numbers.
+vocabulary/en/birthday	640x640	Görsel Sözlük	doğum günü	A small round birthday cake with three burning candles, two balloons and a party hat beside it.
+vocabulary/en/spring	640x640	Görsel Sözlük	ilkbahar	A blossoming pink cherry branch with a small blue bird and a nest with three eggs.
+vocabulary/en/summer	640x640	Görsel Sözlük	yaz	An ice cream cone with two scoops, violet and mint, next to flip-flops and an inflatable ring.
+vocabulary/en/sunset	640x640	Görsel Sözlük	gün batımı	A big orange sun half sunk into a calm sea with a glowing reflection and pink and violet clouds.
+vocabulary/en/two	640x640	Görsel Sözlük	iki	Exactly two matching tea cups side by side, one blue and one violet, nothing else.
+vocabulary/en/first	640x640	Görsel Sözlük	birinci	A stylized clay runner breaking through a finish ribbon with raised arms, two other runners behind her. Warm peach skin, brown and black hair.

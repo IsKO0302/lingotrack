@@ -1,0 +1,248 @@
+{
+  "id": "en.b2.deduction",
+  "level": "B2",
+  "title": {
+    "tr": "Tahmin bildiren kipler: must, might, can’t",
+    "ru": "Модальные глаголы предположения: must, might, can’t"
+  },
+  "goal": {
+    "tr": "Kanıta dayalı çıkarım yapın: She must be at home. He can’t have seen us. They might have missed the bus.",
+    "ru": "Делать выводы по признакам: She must be at home. He can’t have seen us. They might have missed the bus."
+  },
+  "explanation": {
+    "tr": [
+      "Şimdiki durum için: must + fiil = neredeyse eminim (evet): The lights are on. She must be at home. can’t + fiil = neredeyse eminim (hayır): He can’t be hungry, he has just eaten. might / may / could + fiil = olabilir: It might be true.",
+      "Geçmiş için aynı kipler + have + 3. hâl: She must have forgotten (unutmuş olmalı). He can’t have seen us (bizi görmüş olamaz). They might have missed the bus (otobüsü kaçırmış olabilirler).",
+      "Tahminde must’ın olumsuzu mustn’t değil can’t / couldn’t’tur: He can’t be at work, it’s Sunday. mustn’t yasak anlamına gelir."
+    ],
+    "ru": [
+      "О настоящем: must + глагол = почти уверен, что да: The lights are on. She must be at home. can’t + глагол = почти уверен, что нет: He can’t be hungry, he has just eaten. might / may / could + глагол = возможно: It might be true.",
+      "О прошлом — те же глаголы + have + 3-я форма: She must have forgotten (наверняка забыла). He can’t have seen us (не мог нас видеть). They might have missed the bus (возможно, опоздали на автобус).",
+      "Противоположность must в значении предположения — не mustn’t, а can’t / couldn’t: He can’t be at work, it’s Sunday. mustn’t означает запрет."
+    ]
+  },
+  "pattern": {
+    "tr": "şimdi: must / might / can’t + fiil · geçmiş: must / might / can’t + have + 3. hâl",
+    "ru": "сейчас: must / might / can’t + глагол · прошлое: must / might / can’t + have + 3-я форма"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Kesinlik",
+        "Şimdi",
+        "Geçmiş"
+      ],
+      "ru": [
+        "Уверенность",
+        "Сейчас",
+        "Прошлое"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "eminim, evet",
+          "ru": "уверен, да"
+        },
+        "She must be tired.",
+        "She must have been tired."
+      ],
+      [
+        {
+          "tr": "olabilir",
+          "ru": "возможно"
+        },
+        "He might be busy.",
+        "He might have been busy."
+      ],
+      [
+        {
+          "tr": "eminim, hayır",
+          "ru": "уверен, нет"
+        },
+        "It can’t be true.",
+        "It can’t have been true."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "The lights are on. She must be at home.",
+      "tr": "Işıklar yanıyor. Evde olmalı.",
+      "ru": "Свет горит. Она, должно быть, дома."
+    },
+    {
+      "text": "He can’t be hungry; he has just had lunch.",
+      "tr": "Aç olamaz, az önce öğle yemeği yedi.",
+      "ru": "Он не может быть голоден: он только что пообедал."
+    },
+    {
+      "text": "They’re late. They might have missed the bus.",
+      "tr": "Geç kaldılar. Otobüsü kaçırmış olabilirler.",
+      "ru": "Они опаздывают. Возможно, они опоздали на автобус."
+    },
+    {
+      "text": "You must have been very tired after the trip.",
+      "tr": "Yolculuktan sonra çok yorgun olmalısın.",
+      "ru": "Ты, наверное, очень устал после поездки."
+    },
+    {
+      "text": "She can’t have seen us; she didn’t say hello.",
+      "tr": "Bizi görmüş olamaz, selam vermedi.",
+      "ru": "Она не могла нас видеть: она не поздоровалась."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Zaman: geçmiş. Kesinlik: neredeyse eminim (hayır).",
+      "can’t + have.",
+      "3. hâl: He can’t have heard us."
+    ],
+    "ru": [
+      "Время: прошлое. Уверенность: почти наверняка нет.",
+      "can’t + have.",
+      "3-я форма: He can’t have heard us."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "He mustn’t be at work; it’s Sunday.",
+      "right": "He can’t be at work; it’s Sunday.",
+      "tr": "Olumsuz tahmin → can’t.",
+      "ru": "Отрицательное предположение → can’t."
+    },
+    {
+      "wrong": "She must forgot the meeting.",
+      "right": "She must have forgotten the meeting.",
+      "tr": "Geçmiş tahmin → must have + 3. hâl.",
+      "ru": "Предположение о прошлом → must have + 3-я форма."
+    },
+    {
+      "wrong": "They might missed the bus.",
+      "right": "They might have missed the bus.",
+      "tr": "might have + 3. hâl.",
+      "ru": "might have + 3-я форма."
+    }
+  ],
+  "summary": {
+    "tr": "must = eminim evet, might = belki, can’t = eminim hayır. Geçmiş: + have + 3. hâl. Tahminde mustn’t kullanılmaz.",
+    "ru": "must = уверен, что да; might = возможно; can’t = уверен, что нет. Прошлое: + have + 3-я форма. mustn’t для предположения не используется."
+  },
+  "requires": [
+    "en.a2.obligation",
+    "en.a2.present-perfect"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "The lights are on. She ___ at home.",
+      "options": [
+        "must be",
+        "can’t be",
+        "mustn’t be"
+      ],
+      "answers": [
+        "must be"
+      ],
+      "hint": {
+        "tr": "Işıklar yanıyor → güçlü kanıt.",
+        "ru": "Свет горит → весомый признак."
+      },
+      "why": {
+        "tr": "Eminim → must be.",
+        "ru": "Уверен → must be."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "He ___ at work; it’s Sunday.",
+      "options": [
+        "can’t be",
+        "mustn’t be",
+        "must be"
+      ],
+      "answers": [
+        "can’t be"
+      ],
+      "hint": {
+        "tr": "Pazar günü çalışmıyor.",
+        "ru": "В воскресенье он не работает."
+      },
+      "why": {
+        "tr": "Olumsuz tahmin → can’t.",
+        "ru": "Отрицательное предположение → can’t."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "They’re late. They might ___ missed the bus.",
+      "cue": {
+        "tr": "geçmiş",
+        "ru": "прошлое"
+      },
+      "answers": [
+        "have"
+      ],
+      "hint": {
+        "tr": "might + ? + 3. hâl.",
+        "ru": "might + ? + 3-я форма."
+      },
+      "why": {
+        "tr": "might have missed.",
+        "ru": "might have missed."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "You must have been very tired after the trip."
+      ],
+      "hint": {
+        "tr": "must have + been + sıfat.",
+        "ru": "must have + been + прил."
+      },
+      "why": {
+        "tr": "You + must have been + very tired + after the trip.",
+        "ru": "You + must have been + very tired + after the trip."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "She must forgot the meeting.",
+      "answers": [
+        "She must have forgotten the meeting."
+      ],
+      "hint": {
+        "tr": "Geçmiş tahmin nasıl kurulur?",
+        "ru": "Как строится предположение о прошлом?"
+      },
+      "why": {
+        "tr": "must have forgotten.",
+        "ru": "must have forgotten."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bizi görmüş olamaz.",
+        "ru": "Она не могла нас видеть."
+      },
+      "answers": [
+        "She can't have seen us.",
+        "She cannot have seen us.",
+        "She couldn't have seen us.",
+        "He can't have seen us.",
+        "He cannot have seen us.",
+        "He couldn't have seen us."
+      ],
+      "hint": {
+        "tr": "can’t have + seen.",
+        "ru": "can’t have + seen."
+      },
+      "why": {
+        "tr": "Geçmişte olumsuz tahmin.",
+        "ru": "Отрицательное предположение о прошлом."
+      }
+    }
+  ]
+}

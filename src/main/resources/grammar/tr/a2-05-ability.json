@@ -1,0 +1,69 @@
+{
+  "id": "tr.a2.ability",
+  "level": "A2",
+  "title": {"en": "Can and cannot: -(y)abil / -(y)ama", "ru": "Мочь и не мочь: -(y)abil / -(y)ama"},
+  "goal": {"en": "Say what someone can or cannot do and ask for permission: Yüzebilirim. Girebilir miyim?", "ru": "Говорить, что кто-то может или не может, и спрашивать разрешения: Yüzebilirim. Girebilir miyim?"},
+  "explanation": {
+    "en": [
+      "Ability and permission are expressed with -(y)Abil (two-way: -abil / -ebil) placed between the stem and the tense: yüz-ebil-ir (can swim), oku-yabil-ir (can read). After a vowel y comes in.",
+      "Any tense can follow: aorist for general ability (Yüzebilirim), past for a real success (Gelebildim = I managed to come), present continuous for now (Şimdi görebiliyorum).",
+      "The negative is different: -(y)AmA + tense, and the bil disappears: yüzemem (I can’t swim), gelemedim (I couldn’t come), okuyamıyorum (I can’t read now).",
+      "A question with the aorist asks for permission or politely for help: Girebilir miyim? (May I come in?) Pencereyi açabilir misin? (Could you open the window?)"
+    ],
+    "ru": [
+      "Возможность и разрешение выражаются аффиксом -(y)Abil (два варианта: -abil / -ebil) между основой и временем: yüz-ebil-ir (может плавать), oku-yabil-ir (может читать). После гласной появляется y.",
+      "Дальше может стоять любое время: широкое — для умения вообще (Yüzebilirim), прошедшее — для реального результата (Gelebildim = мне удалось прийти), настоящее — для «сейчас» (Şimdi görebiliyorum).",
+      "Отрицание устроено иначе: -(y)AmA + время, а bil исчезает: yüzemem (я не умею плавать), gelemedim (я не смог прийти), okuyamıyorum (я сейчас не могу читать).",
+      "Вопрос с широким временем — это просьба о разрешении или вежливая просьба: Girebilir miyim? (Можно войти?) Pencereyi açabilir misin? (Можешь открыть окно?)"
+    ]
+  },
+  "pattern": {"en": "stem + -(y)Abil + tense + ending · negative: stem + -(y)AmA + tense + ending", "ru": "основа + -(y)Abil + время + окончание · отрицание: основа + -(y)AmA + время + окончание"},
+  "table": {
+    "columns": {"en": ["Meaning", "yüzmek (swim)", "gelmek (come)"], "ru": ["Значение", "yüzmek (плавать)", "gelmek (приходить)"]},
+    "rows": [
+      [{"en": "I can", "ru": "я могу"}, "yüzebilirim", "gelebilirim"],
+      [{"en": "I cannot", "ru": "я не могу"}, "yüzemem", "gelemem"],
+      [{"en": "I managed to", "ru": "мне удалось"}, "yüzebildim", "gelebildim"],
+      [{"en": "I could not", "ru": "я не смог"}, "yüzemedim", "gelemedim"],
+      [{"en": "can you?", "ru": "ты можешь?"}, "yüzebilir misin?", "gelebilir misin?"]
+    ]
+  },
+  "examples": [
+    {"text": "Ben çok iyi yüzebilirim.", "en": "I can swim very well.", "ru": "Я очень хорошо плаваю."},
+    {"text": "Maalesef yarın gelemem.", "en": "Unfortunately I can’t come tomorrow.", "ru": "К сожалению, завтра я не смогу прийти."},
+    {"text": "Burada fotoğraf çekebilir miyim?", "en": "May I take photos here?", "ru": "Здесь можно фотографировать?"},
+    {"text": "Dün seni arayamadım.", "en": "I couldn’t call you yesterday.", "ru": "Вчера я не смог тебе позвонить."},
+    {"text": "Pencereyi açabilir misin?", "en": "Could you open the window?", "ru": "Можешь открыть окно?"}
+  ],
+  "steps": {
+    "en": ["Take the stem: çalmak (to play an instrument) → çal.", "For “cannot” add -(y)AmA with back harmony: çal + ama.", "Add the tense and ending: present continuous, ben → çalamıyorum (I can’t play)."],
+    "ru": ["Возьмите основу: çalmak (играть на инструменте) → çal.", "Для «не может» добавьте -(y)AmA с гармонией заднего ряда: çal + ama.", "Добавьте время и окончание: настоящее, ben → çalamıyorum (я не умею играть)."]
+  },
+  "mistakes": [
+    {"wrong": "Ben piyano çalabilmiyorum.", "right": "Ben piyano çalamıyorum.", "en": "“Cannot” is -(y)AmA, not -(y)Abil + negative.", "ru": "«Не может» — это -(y)AmA, а не -(y)Abil + отрицание."},
+    {"wrong": "Okuabilir misin?", "right": "Okuyabilir misin?", "en": "After a vowel the buffer y is needed.", "ru": "После гласной нужна связка y."},
+    {"wrong": "Ben yüzebilerim.", "right": "Ben yüzebilirim.", "en": "bil- takes the aorist -ir (it is one of the 13 verbs).", "ru": "bil- получает -ir в широком времени (один из 13 глаголов)."}
+  ],
+  "summary": {"en": "Can = -(y)abil / -(y)ebil + tense. Cannot = -(y)ama / -(y)eme + tense. Question in the aorist = permission or a polite request.", "ru": "Может = -(y)abil / -(y)ebil + время. Не может = -(y)ama / -(y)eme + время. Вопрос в широком времени = разрешение или вежливая просьба."},
+  "requires": ["tr.a2.aorist"],
+  "exercises": [
+    {"type": "choice", "text": "Ben çok iyi yüz___.", "options": ["ebilirim", "abilirim", "bilirim"], "answers": ["ebilirim"],
+     "hint": {"en": "yüz- has the front vowel ü and ends in a consonant.", "ru": "В yüz- гласная переднего ряда ü, основа на согласную."},
+     "why": {"en": "Front harmony → -ebil, then aorist -ir and -im: yüzebilirim.", "ru": "Передний ряд → -ebil, затем широкое -ir и -im: yüzebilirim."}},
+    {"type": "choice", "text": "Pencereyi aç___ misin?", "options": ["abilir", "ebilir", "abil"], "answers": ["abilir"],
+     "hint": {"en": "aç- has the back vowel a; a tense is still needed.", "ru": "В aç- гласная заднего ряда a; нужно ещё время."},
+     "why": {"en": "aç + abil + ir: açabilir misin? -abil alone has no tense.", "ru": "aç + abil + ir: açabilir misin? Одно -abil без времени не работает."}},
+    {"type": "fill", "text": "Maalesef yarın gel___.", "cue": {"en": "(I cannot come)", "ru": "(я не смогу прийти)"}, "answers": ["emem"],
+     "hint": {"en": "Negative ability + negative aorist for ben.", "ru": "Отрицательная возможность + отрицание широкого времени для ben."},
+     "why": {"en": "gel + eme + m = gelemem: -mAz for ben becomes -m.", "ru": "gel + eme + m = gelemem: для ben -mAz превращается в -m."}},
+    {"type": "build", "answers": ["Burada fotoğraf çekebilir miyim?"],
+     "hint": {"en": "Place, object, verb, question.", "ru": "Место, объект, глагол, вопрос."},
+     "why": {"en": "Burada (here) + fotoğraf çekebilir (can take a photo) + miyim (question + ben).", "ru": "Burada (здесь) + fotoğraf çekebilir (может фотографировать) + miyim (вопрос + ben)."}},
+    {"type": "correct", "text": "Ben piyano çalabilmiyorum.", "answers": ["Ben piyano çalamıyorum.", "Piyano çalamıyorum."],
+     "hint": {"en": "Negative ability has its own suffix.", "ru": "У отрицательной возможности свой аффикс."},
+     "why": {"en": "çal + ama + ıyor + um = çalamıyorum.", "ru": "çal + ama + ıyor + um = çalamıyorum."}},
+    {"type": "translate", "source": {"en": "Can you help me?", "ru": "Ты можешь мне помочь?"}, "answers": ["Bana yardım edebilir misin?", "Yardım edebilir misin?"],
+     "hint": {"en": "yardım etmek = to help; et- → ed- before a vowel.", "ru": "yardım etmek = помогать; et- → ed- перед гласной."},
+     "why": {"en": "ed + ebil + ir + misin: Bana yardım edebilir misin?", "ru": "ed + ebil + ir + misin: Bana yardım edebilir misin?"}}
+  ]
+}

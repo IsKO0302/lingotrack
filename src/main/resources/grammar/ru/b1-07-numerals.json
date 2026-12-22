@@ -1,0 +1,245 @@
+{
+  "id": "ru.b1.numerals",
+  "level": "B1",
+  "title": {
+    "tr": "Sayılar ve isimler: один стол, два стола, пять столов",
+    "en": "Numbers and nouns: один стол, два стола, пять столов"
+  },
+  "goal": {
+    "tr": "Sayıdan sonra ismi doğru biçimde kullanın: два брата, пять книг, двадцать один год.",
+    "en": "Use the right noun form after numbers: два брата, пять книг, двадцать один год."
+  },
+  "explanation": {
+    "tr": [
+      "Sayıdan sonraki ismin biçimi son rakama bağlıdır: 1 (один / одна / одно) → yalın tekil: один стол, одна книга; 2, 3, 4 → ilgi hâli tekil: два стола, три книги; 5–20 ve 0 → ilgi hâli çoğul: пять столов, десять книг.",
+      "Bileşik sayılarda son kelime belirler: 21 → двадцать один год, 22 → двадцать два года, 25 → двадцать пять лет. 11–14 her zaman ilgi hâli çoğul: одиннадцать лет, четырнадцать книг. два / две: eril ve nötr два, dişil две: две сестры.",
+      "İlgi hâli çoğul sonları: eril -ов / -ев (столов, музеев), -ей (рублей, врачей); dişil ve nötr çoğu zaman sonsuz (книг, мест, минут). год düzensizdir: 5 лет. Aynı kural много, мало, сколько için de: много людей, сколько книг?"
+    ],
+    "en": [
+      "The noun form after a number depends on the last digit: 1 (один / одна / одно) → nominative singular: один стол, одна книга; 2, 3, 4 → genitive singular: два стола, три книги; 5–20 and 0 → genitive plural: пять столов, десять книг.",
+      "In compound numbers the last word decides: 21 → двадцать один год, 22 → двадцать два года, 25 → двадцать пять лет. 11–14 always take genitive plural: одиннадцать лет, четырнадцать книг. два / две: masculine and neuter два, feminine две: две сестры.",
+      "Genitive plural endings: masculine -ов / -ев (столов, музеев), -ей (рублей, врачей); feminine and neuter often have zero ending (книг, мест, минут). год is irregular: 5 лет. The same form after много, мало, сколько: много людей, сколько книг?"
+    ]
+  },
+  "pattern": {
+    "tr": "1 → yalın tekil · 2–4 → ilgi tekil · 5–20, 0, 11–14 → ilgi çoğul · son kelime belirler",
+    "en": "1 → nom. sing. · 2–4 → gen. sing. · 5–20, 0, 11–14 → gen. plural · the last word decides"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Sayı",
+        "стол",
+        "книга",
+        "год"
+      ],
+      "en": [
+        "Number",
+        "стол",
+        "книга",
+        "год"
+      ]
+    },
+    "rows": [
+      [
+        "1, 21, 31",
+        "стол",
+        "книга",
+        "год"
+      ],
+      [
+        "2–4, 22–24",
+        "стола",
+        "книги",
+        "года"
+      ],
+      [
+        "5–20, 25–30",
+        "столов",
+        "книг",
+        "лет"
+      ],
+      [
+        "11–14",
+        "столов",
+        "книг",
+        "лет"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "У меня два брата и одна сестра.",
+      "tr": "İki erkek kardeşim ve bir kız kardeşim var.",
+      "en": "I have two brothers and one sister."
+    },
+    {
+      "text": "Мне двадцать один год.",
+      "tr": "Yirmi bir yaşındayım.",
+      "en": "I am twenty-one."
+    },
+    {
+      "text": "В классе пятнадцать студентов.",
+      "tr": "Sınıfta on beş öğrenci var.",
+      "en": "There are fifteen students in the class."
+    },
+    {
+      "text": "Это стоит сто рублей.",
+      "tr": "Bu yüz ruble.",
+      "en": "This costs a hundred roubles."
+    },
+    {
+      "text": "Мы ждали двадцать минут.",
+      "tr": "Yirmi dakika bekledik.",
+      "en": "We waited twenty minutes."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Son kelimeye bakın: двадцать три → три.",
+      "3 → ilgi hâli tekil.",
+      "двадцать три года."
+    ],
+    "en": [
+      "Look at the last word: двадцать три → три.",
+      "3 → genitive singular.",
+      "двадцать три года."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "пять книги",
+      "right": "пять книг",
+      "tr": "5 → ilgi hâli çoğul.",
+      "en": "5 → genitive plural."
+    },
+    {
+      "wrong": "двадцать один лет",
+      "right": "двадцать один год",
+      "tr": "Son kelime один → yalın tekil.",
+      "en": "Last word один → nominative singular."
+    },
+    {
+      "wrong": "два сестры",
+      "right": "две сестры",
+      "tr": "Dişil → две.",
+      "en": "Feminine → две."
+    }
+  ],
+  "summary": {
+    "tr": "1 → yalın, 2–4 → ilgi tekil, 5+ / 11–14 → ilgi çoğul; 21 год, 22 года, 25 лет; две + dişil.",
+    "en": "1 → nom., 2–4 → gen. sing., 5+ / 11–14 → gen. pl.; 21 год, 22 года, 25 лет; две + feminine."
+  },
+  "requires": [
+    "ru.a2.genitive"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "В классе пятнадцать ___.",
+      "options": [
+        "студентов",
+        "студента",
+        "студенты"
+      ],
+      "answers": [
+        "студентов"
+      ],
+      "hint": {
+        "tr": "15 → ?",
+        "en": "15 → ?"
+      },
+      "why": {
+        "tr": "İlgi hâli çoğul: студентов.",
+        "en": "Genitive plural: студентов."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Мне двадцать два ___.",
+      "options": [
+        "года",
+        "лет",
+        "год"
+      ],
+      "answers": [
+        "года"
+      ],
+      "hint": {
+        "tr": "Son kelime два.",
+        "en": "The last word is два."
+      },
+      "why": {
+        "tr": "2 → года.",
+        "en": "2 → года."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "У меня ___ сестры.",
+      "cue": {
+        "tr": "2, dişil",
+        "en": "2, feminine"
+      },
+      "answers": [
+        "две"
+      ],
+      "hint": {
+        "tr": "сестра dişil.",
+        "en": "сестра is feminine."
+      },
+      "why": {
+        "tr": "две сестры.",
+        "en": "две сестры."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Мы ждали двадцать минут."
+      ],
+      "hint": {
+        "tr": "Özne, fiil, sayı + ilgi çoğul.",
+        "en": "Subject, verb, number + gen. plural."
+      },
+      "why": {
+        "tr": "Мы ждали + двадцать + минут.",
+        "en": "Мы ждали + двадцать + минут."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Мне двадцать один лет.",
+      "answers": [
+        "Мне двадцать один год."
+      ],
+      "hint": {
+        "tr": "Son kelime ne?",
+        "en": "What is the last word?"
+      },
+      "why": {
+        "tr": "один → год.",
+        "en": "один → год."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bu yüz ruble.",
+        "en": "This costs a hundred roubles."
+      },
+      "answers": [
+        "Это стоит сто рублей.",
+        "Это сто рублей."
+      ],
+      "hint": {
+        "tr": "сто + ilgi çoğul.",
+        "en": "сто + gen. plural."
+      },
+      "why": {
+        "tr": "рубль → рублей.",
+        "en": "рубль → рублей."
+      }
+    }
+  ]
+}

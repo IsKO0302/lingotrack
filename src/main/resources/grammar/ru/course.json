@@ -1,0 +1,64 @@
+{
+  "language": "ru",
+  "version": 1,
+  "explainedIn": [
+    "tr",
+    "en"
+  ],
+  "instructions": {
+    "choice": {
+      "tr": "Doğru seçeneği seçin.",
+      "en": "Choose the right form."
+    },
+    "fill": {
+      "tr": "Eksik kısmı yazın.",
+      "en": "Type the missing part."
+    },
+    "build": {
+      "tr": "Kelimeleri doğru sıraya koyun.",
+      "en": "Put the words in the right order."
+    },
+    "correct": {
+      "tr": "Cümlede bir hata var. Doğrusunu yazın.",
+      "en": "The sentence has a mistake. Write it correctly."
+    },
+    "translate": {
+      "tr": "Rusçaya çevirin.",
+      "en": "Translate into Russian."
+    }
+  },
+  "lessons": [
+    "a1-01-alphabet.json",
+    "a1-02-gender.json",
+    "a1-03-plural.json",
+    "a1-04-pronouns.json",
+    "a1-05-present.json",
+    "a1-06-adjectives.json",
+    "a1-07-prepositional.json",
+    "a1-08-accusative.json",
+    "a2-01-past.json",
+    "a2-02-genitive.json",
+    "a2-03-dative.json",
+    "a2-04-instrumental.json",
+    "a2-05-aspect-intro.json",
+    "a2-06-future.json",
+    "a2-07-motion.json",
+    "a2-08-imperative.json",
+    "b1-01-aspect-usage.json",
+    "b1-02-prefixed-motion.json",
+    "b1-03-comparison.json",
+    "b1-04-reflexive.json",
+    "b1-05-kotoryj.json",
+    "b1-06-conditional.json",
+    "b1-07-numerals.json",
+    "b1-08-chtoby.json",
+    "b2-01-gerunds.json",
+    "b2-02-active-participles.json",
+    "b2-03-passive-participles.json",
+    "b2-04-reported-speech.json",
+    "b2-05-concession.json",
+    "b2-06-government.json",
+    "b2-07-word-order.json",
+    "b2-08-formal-style.json"
+  ]
+}

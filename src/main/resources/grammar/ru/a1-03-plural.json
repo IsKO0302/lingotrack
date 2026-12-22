@@ -1,0 +1,271 @@
+{
+  "id": "ru.a1.plural",
+  "level": "A1",
+  "title": {
+    "tr": "Çoğul isimler",
+    "en": "Plural nouns"
+  },
+  "goal": {
+    "tr": "İsimleri çoğul yapın: стол → столы, книга → книги, окно → окна.",
+    "en": "Make nouns plural: стол → столы, книга → книги, окно → окна."
+  },
+  "explanation": {
+    "tr": [
+      "Eril ve dişil isimler çoğulda genelde -ы veya -и alır: стол → столы, мама → мамы; -й, -ь, -я → -и: музей → музеи, словарь → словари, неделя → недели.",
+      "Yazım kuralı: г, к, х, ж, ш, ч, щ harflerinden sonra ы yazılmaz, и yazılır: книга → книги, урок → уроки, нож → ножи, врач → врачи.",
+      "Nötr isimler -а / -я alır: окно → окна, море → моря. Bazı isimler düzensizdir: человек → люди, ребёнок → дети, брат → братья, друг → друзья, город → города, дом → дома."
+    ],
+    "en": [
+      "Masculine and feminine nouns usually take -ы or -и in the plural: стол → столы, мама → мамы; -й, -ь, -я → -и: музей → музеи, словарь → словари, неделя → недели.",
+      "Spelling rule: after г, к, х, ж, ш, ч, щ you never write ы, only и: книга → книги, урок → уроки, нож → ножи, врач → врачи.",
+      "Neuter nouns take -а / -я: окно → окна, море → моря. Some nouns are irregular: человек → люди, ребёнок → дети, брат → братья, друг → друзья, город → города, дом → дома."
+    ]
+  },
+  "pattern": {
+    "tr": "он / она: -ы, -и (г, к, х, ж, ш, ч, щ sonrası и) · оно: -о → -а, -е → -я · düzensiz: люди, дети, дома",
+    "en": "он / она: -ы, -и (и after г, к, х, ж, ш, ч, щ) · оно: -о → -а, -е → -я · irregular: люди, дети, дома"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Tekil",
+        "Çoğul",
+        "Kural"
+      ],
+      "en": [
+        "Singular",
+        "Plural",
+        "Rule"
+      ]
+    },
+    "rows": [
+      [
+        "стол",
+        "столы",
+        "+ ы"
+      ],
+      [
+        "мама",
+        "мамы",
+        {
+          "tr": "а → ы",
+          "en": "а → ы"
+        }
+      ],
+      [
+        "книга",
+        "книги",
+        {
+          "tr": "г, к, х… sonrası и",
+          "en": "и after г, к, х…"
+        }
+      ],
+      [
+        "музей",
+        "музеи",
+        {
+          "tr": "й → и",
+          "en": "й → и"
+        }
+      ],
+      [
+        "окно",
+        "окна",
+        {
+          "tr": "о → а",
+          "en": "о → а"
+        }
+      ],
+      [
+        "море",
+        "моря",
+        {
+          "tr": "е → я",
+          "en": "е → я"
+        }
+      ],
+      [
+        "человек",
+        "люди",
+        {
+          "tr": "düzensiz",
+          "en": "irregular"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Это мои книги.",
+      "tr": "Bunlar benim kitaplarım.",
+      "en": "These are my books."
+    },
+    {
+      "text": "Там музеи и парки.",
+      "tr": "Orada müzeler ve parklar var.",
+      "en": "There are museums and parks there."
+    },
+    {
+      "text": "Окна большие.",
+      "tr": "Pencereler büyük.",
+      "en": "The windows are big."
+    },
+    {
+      "text": "Дети дома.",
+      "tr": "Çocuklar evde.",
+      "en": "The children are at home."
+    },
+    {
+      "text": "Это мои друзья.",
+      "tr": "Bunlar benim arkadaşlarım.",
+      "en": "These are my friends."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İsmin sonuna bakın: урок → к.",
+      "к’dan sonra ы değil и.",
+      "урок + и = уроки."
+    ],
+    "en": [
+      "Look at the end: урок → к.",
+      "After к write и, not ы.",
+      "урок + и = уроки."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "книгы",
+      "right": "книги",
+      "tr": "г’den sonra и yazılır.",
+      "en": "After г write и."
+    },
+    {
+      "wrong": "окны",
+      "right": "окна",
+      "tr": "Nötr -о → -а.",
+      "en": "Neuter -о → -а."
+    },
+    {
+      "wrong": "человеки",
+      "right": "люди",
+      "tr": "человек’in çoğulu düzensizdir.",
+      "en": "The plural of человек is irregular."
+    }
+  ],
+  "summary": {
+    "tr": "Genelde -ы / -и; г, к, х, ж, ш, ч, щ’dan sonra и. Nötr -а / -я. Düzensiz: люди, дети, братья, друзья, дома.",
+    "en": "Usually -ы / -и; и after г, к, х, ж, ш, ч, щ. Neuter -а / -я. Irregular: люди, дети, братья, друзья, дома."
+  },
+  "requires": [
+    "ru.a1.gender"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Это мои ___.",
+      "options": [
+        "книги",
+        "книгы",
+        "книга"
+      ],
+      "answers": [
+        "книги"
+      ],
+      "hint": {
+        "tr": "г’den sonra hangi ünlü?",
+        "en": "Which vowel after г?"
+      },
+      "why": {
+        "tr": "г → и: книги.",
+        "en": "г → и: книги."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ дома.",
+      "options": [
+        "Дети",
+        "Ребёнки",
+        "Ребёнок"
+      ],
+      "answers": [
+        "Дети"
+      ],
+      "hint": {
+        "tr": "ребёнок’un çoğulu düzensiz.",
+        "en": "The plural of ребёнок is irregular."
+      },
+      "why": {
+        "tr": "ребёнок → дети.",
+        "en": "ребёнок → дети."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "___ большие.",
+      "cue": {
+        "tr": "окно, çoğul",
+        "en": "окно, plural"
+      },
+      "answers": [
+        "Окна"
+      ],
+      "hint": {
+        "tr": "Nötr -о.",
+        "en": "Neuter -о."
+      },
+      "why": {
+        "tr": "окно → окна.",
+        "en": "окно → окна."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Там музеи и парки."
+      ],
+      "hint": {
+        "tr": "Там + iki çoğul isim.",
+        "en": "Там + two plural nouns."
+      },
+      "why": {
+        "tr": "Там (orada / there) + музеи + и + парки.",
+        "en": "Там (orada / there) + музеи + и + парки."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Это мои уроки и книгы.",
+      "answers": [
+        "Это мои уроки и книги."
+      ],
+      "hint": {
+        "tr": "г’den sonra ы olur mu?",
+        "en": "Can ы follow г?"
+      },
+      "why": {
+        "tr": "книги.",
+        "en": "книги."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bunlar benim arkadaşlarım.",
+        "en": "These are my friends."
+      },
+      "answers": [
+        "Это мои друзья."
+      ],
+      "hint": {
+        "tr": "друг → друзья.",
+        "en": "друг → друзья."
+      },
+      "why": {
+        "tr": "Düzensiz çoğul.",
+        "en": "Irregular plural."
+      }
+    }
+  ]
+}

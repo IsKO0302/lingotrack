@@ -1,0 +1,249 @@
+{
+  "id": "ru.a2.genitive",
+  "level": "A2",
+  "title": {
+    "tr": "İlgi hâli: yokluk, sahiplik, miktar",
+    "en": "The genitive: absence, possession, quantity"
+  },
+  "goal": {
+    "tr": "İlgi hâlini kullanın: У меня нет брата. Это книга Анны. Чашка чая.",
+    "en": "Use the genitive: У меня нет брата. Это книга Анны. Чашка чая."
+  },
+  "explanation": {
+    "tr": [
+      "İlgi hâli (родительный падеж) Кого? Чего? sorularına cevap verir. Sonlar: eril ve nötr -а / -я (брат → брата, окно → окна, словарь → словаря); dişil -ы / -и (мама → мамы, неделя → недели, книга → книги).",
+      "Başlıca kullanımlar: sahiplik — книга Анны (Anna’nın kitabı); yokluk — нет + ilgi hâli: У меня нет машины (Arabam yok); miktar — чашка чая, много людей; birçok edattan sonra: из, у, без, для, до, после: из Москвы, без сахара.",
+      "Sahip olmak У + ilgi hâli + есть ile söylenir: У брата есть собака (Kardeşimin köpeği var). Zamirlerle: у меня, у тебя, у него, у неё, у нас, у вас, у них."
+    ],
+    "en": [
+      "The genitive (Кого? Чего?) endings: masculine and neuter -а / -я (брат → брата, окно → окна, словарь → словаря); feminine -ы / -и (мама → мамы, неделя → недели, книга → книги).",
+      "Main uses: possession — книга Анны (Anna’s book); absence — нет + genitive: У меня нет машины (I don’t have a car); quantity — чашка чая, много людей; after many prepositions: из, у, без, для, до, после: из Москвы, без сахара.",
+      "“To have” is У + genitive + есть: У брата есть собака (My brother has a dog). With pronouns: у меня, у тебя, у него, у неё, у нас, у вас, у них."
+    ]
+  },
+  "pattern": {
+    "tr": "он / оно: -а / -я · она: -ы / -и · нет, у, из, без, для + ilgi hâli",
+    "en": "он / оно: -а / -я · она: -ы / -и · нет, у, из, без, для + genitive"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Yalın",
+        "İlgi hâli",
+        "Örnek"
+      ],
+      "en": [
+        "Nominative",
+        "Genitive",
+        "Example"
+      ]
+    },
+    "rows": [
+      [
+        "брат",
+        "брата",
+        "У меня нет брата."
+      ],
+      [
+        "словарь",
+        "словаря",
+        "нет словаря"
+      ],
+      [
+        "окно",
+        "окна",
+        "у окна"
+      ],
+      [
+        "мама",
+        "мамы",
+        "сумка мамы"
+      ],
+      [
+        "книга",
+        "книги",
+        "нет книги"
+      ],
+      [
+        "Москва",
+        "Москвы",
+        "из Москвы"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Это машина брата.",
+      "tr": "Bu kardeşimin arabası.",
+      "en": "This is my brother’s car."
+    },
+    {
+      "text": "У меня нет времени.",
+      "tr": "Vaktim yok.",
+      "en": "I have no time."
+    },
+    {
+      "text": "Я из Турции.",
+      "tr": "Türkiye’denim.",
+      "en": "I am from Turkey."
+    },
+    {
+      "text": "Дайте, пожалуйста, чашку чая.",
+      "tr": "Bir fincan çay verir misiniz lütfen.",
+      "en": "A cup of tea, please."
+    },
+    {
+      "text": "Кофе без сахара, пожалуйста.",
+      "tr": "Şekersiz kahve lütfen.",
+      "en": "Coffee without sugar, please."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Yokluk → нет.",
+      "Dişil -а → -ы: машина → машины.",
+      "У меня нет машины."
+    ],
+    "en": [
+      "Absence → нет.",
+      "Feminine -а → -ы: машина → машины.",
+      "У меня нет машины."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "У меня нет машина.",
+      "right": "У меня нет машины.",
+      "tr": "нет + ilgi hâli.",
+      "en": "нет + genitive."
+    },
+    {
+      "wrong": "Я из Москва.",
+      "right": "Я из Москвы.",
+      "tr": "из + ilgi hâli.",
+      "en": "из + genitive."
+    },
+    {
+      "wrong": "У меня нет книгы.",
+      "right": "У меня нет книги.",
+      "tr": "г’den sonra и.",
+      "en": "и after г."
+    }
+  ],
+  "summary": {
+    "tr": "İlgi hâli: -а / -я (он, оно), -ы / -и (она). Sahiplik, нет, miktar; у, из, без, для, до, после.",
+    "en": "Genitive: -а / -я (он, оно), -ы / -и (она). Possession, нет, quantity; у, из, без, для, до, после."
+  },
+  "requires": [
+    "ru.a1.accusative"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "У меня нет ___.",
+      "options": [
+        "машины",
+        "машина",
+        "машину"
+      ],
+      "answers": [
+        "машины"
+      ],
+      "hint": {
+        "tr": "нет’ten sonra hangi hâl?",
+        "en": "Which case after нет?"
+      },
+      "why": {
+        "tr": "İlgi hâli: машины.",
+        "en": "Genitive: машины."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Я из ___.",
+      "options": [
+        "Турции",
+        "Турция",
+        "Турцию"
+      ],
+      "answers": [
+        "Турции"
+      ],
+      "hint": {
+        "tr": "из + ilgi hâli; -ия.",
+        "en": "из + genitive; -ия."
+      },
+      "why": {
+        "tr": "Турция → Турции.",
+        "en": "Турция → Турции."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Это машина ___.",
+      "cue": {
+        "tr": "брат",
+        "en": "брат"
+      },
+      "answers": [
+        "брата"
+      ],
+      "hint": {
+        "tr": "Sahiplik, eril.",
+        "en": "Possession, masculine."
+      },
+      "why": {
+        "tr": "брат → брата.",
+        "en": "брат → брата."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "У брата есть собака."
+      ],
+      "hint": {
+        "tr": "У + ilgi hâli + есть + isim.",
+        "en": "У + genitive + есть + noun."
+      },
+      "why": {
+        "tr": "У брата + есть + собака.",
+        "en": "У брата + есть + собака."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Я из Москва.",
+      "answers": [
+        "Я из Москвы."
+      ],
+      "hint": {
+        "tr": "из’ten sonra?",
+        "en": "After из?"
+      },
+      "why": {
+        "tr": "Москвы.",
+        "en": "Москвы."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Şekersiz kahve lütfen.",
+        "en": "Coffee without sugar, please."
+      },
+      "answers": [
+        "Кофе без сахара, пожалуйста.",
+        "Пожалуйста, кофе без сахара."
+      ],
+      "hint": {
+        "tr": "без + сахара.",
+        "en": "без + сахара."
+      },
+      "why": {
+        "tr": "без + ilgi hâli.",
+        "en": "без + genitive."
+      }
+    }
+  ]
+}

@@ -1,0 +1,259 @@
+{
+  "id": "tr.b1.conditional",
+  "level": "B1",
+  "title": {
+    "en": "If: the conditional -sa",
+    "ru": "Если: условная форма -sa"
+  },
+  "goal": {
+    "en": "Talk about real conditions and wishes: Yağmur yağarsa evde kalırız. Keşke zamanım olsa.",
+    "ru": "Говорить о реальных условиях и желаниях: Yağmur yağarsa evde kalırız. Keşke zamanım olsa."
+  },
+  "explanation": {
+    "en": [
+      "A real condition (something that may happen) is the aorist + -sA + personal ending: gelirsem, gelirsen, gelirse, gelirsek, gelirseniz, gelirlerse. The result clause usually has the future, the aorist or an order: Yağmur yağarsa evde kalırız. The word eğer (if) at the start is optional.",
+      "The negative uses the negative aorist: gelmezsem, gelmezsen, gelmezse. After a noun or adjective the condition is -(y)sA: Hastaysan dinlen (If you are ill, rest). Param varsa (if I have money).",
+      "-sA directly after the stem (without the aorist) expresses a wish or a polite suggestion: Keşke zamanım olsa (I wish I had time). Bu akşam sinemaya gitsek mi? (Shall we go to the cinema tonight?)"
+    ],
+    "ru": [
+      "Реальное условие (то, что может произойти) — широкое время + -sA + личное окончание: gelirsem, gelirsen, gelirse, gelirsek, gelirseniz, gelirlerse. В главной части обычно будущее, широкое время или повелительное наклонение: Yağmur yağarsa evde kalırız. Слово eğer (если) в начале необязательно.",
+      "Отрицание строится от отрицательного широкого времени: gelmezsem, gelmezsen, gelmezse. После существительного или прилагательного условие — -(y)sA: Hastaysan dinlen (Если ты болен, отдохни). Param varsa (если у меня есть деньги).",
+      "-sA прямо после основы (без широкого времени) выражает желание или вежливое предложение: Keşke zamanım olsa (Жаль, что у меня нет времени / вот бы было время). Bu akşam sinemaya gitsek mi? (Может, сходим вечером в кино?)"
+    ]
+  },
+  "pattern": {
+    "en": "real: stem + aorist + -sA + -m / -n / — / -k / -nIz / -lAr · wish: (keşke) stem + -sA + ending",
+    "ru": "реальное: основа + широкое + -sA + -m / -n / — / -k / -nIz / -lAr · желание: (keşke) основа + -sA + окончание"
+  },
+  "table": {
+    "columns": {
+      "en": [
+        "Person",
+        "real (gelmek)",
+        "negative",
+        "wish (olmak)"
+      ],
+      "ru": [
+        "Лицо",
+        "реальное (gelmek)",
+        "отрицание",
+        "желание (olmak)"
+      ]
+    },
+    "rows": [
+      [
+        "ben",
+        "gelirsem",
+        "gelmezsem",
+        "olsam"
+      ],
+      [
+        "sen",
+        "gelirsen",
+        "gelmezsen",
+        "olsan"
+      ],
+      [
+        "o",
+        "gelirse",
+        "gelmezse",
+        "olsa"
+      ],
+      [
+        "biz",
+        "gelirsek",
+        "gelmezsek",
+        "olsak"
+      ],
+      [
+        "siz",
+        "gelirseniz",
+        "gelmezseniz",
+        "olsanız"
+      ],
+      [
+        "onlar",
+        "gelirlerse",
+        "gelmezlerse",
+        "olsalar"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Yağmur yağarsa evde kalırız.",
+      "en": "If it rains, we will stay at home.",
+      "ru": "Если пойдёт дождь, мы останемся дома."
+    },
+    {
+      "text": "Erken gelirsen beraber yemek yeriz.",
+      "en": "If you come early, we will eat together.",
+      "ru": "Если придёшь пораньше, поедим вместе."
+    },
+    {
+      "text": "Hastaysan evde dinlen.",
+      "en": "If you are ill, rest at home.",
+      "ru": "Если ты болен, отдыхай дома."
+    },
+    {
+      "text": "Keşke daha çok zamanım olsa.",
+      "en": "I wish I had more time.",
+      "ru": "Вот бы у меня было больше времени."
+    },
+    {
+      "text": "Ali gelmezse ne yapacağız?",
+      "en": "What will we do if Ali doesn’t come?",
+      "ru": "Что мы будем делать, если Али не придёт?"
+    }
+  ],
+  "steps": {
+    "en": [
+      "Put the verb of the condition in the aorist: çalışmak → çalışır.",
+      "Add -sA with the right vowel: çalışır + sa.",
+      "Add the person: sen → -n: çalışırsan, then the result: sınavı geçersin."
+    ],
+    "ru": [
+      "Поставьте глагол условия в широкое время: çalışmak → çalışır.",
+      "Добавьте -sA с нужной гласной: çalışır + sa.",
+      "Добавьте лицо: sen → -n: çalışırsan, затем результат: sınavı geçersin."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Yarın yağmur yağarsak evde kalırız.",
+      "right": "Yarın yağmur yağarsa evde kalırız.",
+      "en": "The subject of the condition is yağmur (it), so no personal ending.",
+      "ru": "Подлежащее условия — yağmur (третье лицо), поэтому окончания нет."
+    },
+    {
+      "wrong": "Keşke zamanım olursa.",
+      "right": "Keşke zamanım olsa.",
+      "en": "A wish with keşke takes bare -sA, not the aorist.",
+      "ru": "Желание с keşke — это -sA без широкого времени."
+    },
+    {
+      "wrong": "Param varsam araba alırım.",
+      "right": "Param varsa araba alırım.",
+      "en": "The owner is already shown on param (my money); var + sa takes no personal ending.",
+      "ru": "Владелец уже показан в param (мои деньги); var + sa не получает личного окончания."
+    }
+  ],
+  "summary": {
+    "en": "Real “if” = aorist + -sa / -se + -m, -n, —, -k, -nız, -lar. Negative: -mazsa. With nouns: -(y)sa. Wish or suggestion: stem + -sa (keşke …).",
+    "ru": "Реальное «если» = широкое + -sa / -se + -m, -n, —, -k, -nız, -lar. Отрицание: -mazsa. С существительными: -(y)sa. Желание или предложение: основа + -sa (keşke …)."
+  },
+  "requires": [
+    "tr.a2.aorist"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Yağmur yağ___, evde kalırız.",
+      "options": [
+        "arsa",
+        "arsam",
+        "ırsa"
+      ],
+      "answers": [
+        "arsa"
+      ],
+      "hint": {
+        "en": "The aorist of yağmak is yağar; the subject is “rain”.",
+        "ru": "Широкое время yağmak — yağar; подлежащее — «дождь»."
+      },
+      "why": {
+        "en": "yağar + sa = yağarsa; no personal ending for a third person subject.",
+        "ru": "yağar + sa = yağarsa; у третьего лица нет окончания."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Keşke daha çok zamanım ol___.",
+      "options": [
+        "sa",
+        "ursa",
+        "sam"
+      ],
+      "answers": [
+        "sa"
+      ],
+      "hint": {
+        "en": "A wish with keşke; the subject is zamanım (my time).",
+        "ru": "Желание с keşke; подлежащее — zamanım (моё время)."
+      },
+      "why": {
+        "en": "Wish = bare -sA; zamanım is third person: olsa.",
+        "ru": "Желание = -sA без широкого времени; zamanım — третье лицо: olsa."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Erken gel___, beraber yemek yeriz.",
+      "cue": {
+        "en": "(if you come early, sen)",
+        "ru": "(если ты придёшь рано)"
+      },
+      "answers": [
+        "irsen"
+      ],
+      "hint": {
+        "en": "gelmek has the aorist gelir.",
+        "ru": "Широкое время gelmek — gelir."
+      },
+      "why": {
+        "en": "gelir + se + n = gelirsen.",
+        "ru": "gelir + se + n = gelirsen."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Hastaysan evde dinlen."
+      ],
+      "hint": {
+        "en": "Condition with a noun, place, order.",
+        "ru": "Условие с прилагательным, место, приказ."
+      },
+      "why": {
+        "en": "Hasta + y + san (if you are ill) + evde (at home) + dinlen (rest).",
+        "ru": "Hasta + y + san (если ты болен) + evde (дома) + dinlen (отдыхай)."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Yarın yağmur yağarsak evde kalırız.",
+      "answers": [
+        "Yarın yağmur yağarsa evde kalırız."
+      ],
+      "hint": {
+        "en": "Who is raining?",
+        "ru": "Кто «идёт»?"
+      },
+      "why": {
+        "en": "yağmur is the subject of the condition: yağarsa.",
+        "ru": "Подлежащее условия — yağmur: yağarsa."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "en": "If you study, you will pass the exam.",
+        "ru": "Если будешь заниматься, сдашь экзамен."
+      },
+      "answers": [
+        "Çalışırsan sınavı geçersin.",
+        "Çalışırsan sınavı geçeceksin.",
+        "Eğer çalışırsan sınavı geçersin.",
+        "Eğer çalışırsan sınavı geçeceksin."
+      ],
+      "hint": {
+        "en": "çalışmak = to study; sınavı geçmek = to pass the exam.",
+        "ru": "çalışmak = заниматься; sınavı geçmek = сдать экзамен."
+      },
+      "why": {
+        "en": "çalışır + sa + n = çalışırsan; the result in the aorist or future.",
+        "ru": "çalışır + sa + n = çalışırsan; результат в широком или будущем времени."
+      }
+    }
+  ]
+}

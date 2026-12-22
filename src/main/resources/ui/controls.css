@@ -1,0 +1,211 @@
+/* Buttons, fields, lists, dialogs: everything that repeats on many pages. */
+/*
+   Every button is drawn in the same layers: its edge, its surface and the tint that answers the mouse. A kind of button
+   only names its colours. The ring of the keyboard always has its place, so a focused button does not push its text.
+*/
+.button, .toggle-button {
+    -edge: transparent;
+    -base: transparent;
+    -tint: transparent;
+    -fx-background-color: -edge, -base, -tint;
+    -fx-background-insets: 0, 1.5, 0;
+    -fx-background-radius: 12px, 10.5px, 12px;
+    -fx-border-color: transparent;
+    -fx-border-width: 2px;
+    -fx-border-insets: -3px;
+    -fx-border-radius: 15px;
+    -fx-padding: 11px 19px;
+    -fx-min-height: 44px;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+    -fx-graphic-text-gap: 8px;
+    -fx-cursor: hand;
+    -fx-alignment: center;
+}
+.button:focus-visible, .toggle-button:focus-visible { -fx-border-color: -blue; }
+.button:disabled, .toggle-button:disabled { -fx-opacity: 0.5; -fx-cursor: default; }
+/* JavaFX makes every label inside a disabled button paler once more */
+.button:disabled .label, .toggle-button:disabled .label { -fx-opacity: 1; }
+
+.primary { -edge: linear-gradient(to right, #3F5BD0, #6A4FD0); -base: -edge; -fx-text-fill: white; }
+.primary .icon { -fx-fill: white; }
+
+.secondary { -edge: -blue-soft; -base: -blue-soft; }
+.secondary .icon { -fx-fill: -blue-text; }
+
+.danger { -edge: -danger-soft; -base: -danger-soft; -fx-text-fill: -danger; }
+.danger .icon { -fx-fill: -danger; }
+
+.quiet { -fx-text-fill: -text-soft; }
+.quiet:hover { -fx-text-fill: -text; }
+
+/* Leads from a card to the page with more. Its text ends where the card ends */
+.more-link { -fx-text-fill: -blue-text; -fx-padding: 6px 10px; -fx-min-height: 34px; -fx-content-display: right; }
+.more-link .icon { -fx-fill: -blue-text; }
+
+.icon-button { -fx-padding: 10px; -fx-min-width: 42px; -fx-min-height: 42px; }
+.icon-button:hover .icon { -fx-fill: -text; }
+.icon-button.favorite .icon { -fx-fill: -amber; }
+
+/* Chips: filters and choices */
+.chip {
+    -edge: -line;
+    -base: -surface;
+    -fx-background-insets: 0, 1.5, 0;
+    -fx-background-radius: 20px, 18.5px, 20px;
+    -fx-border-radius: 23px;
+    -fx-text-fill: -text-soft;
+    -fx-padding: 9px 17px;
+    -fx-min-height: 40px;
+}
+.chip:selected { -edge: -blue-strong; -base: -blue-strong; -fx-text-fill: white; }
+.chip:selected .icon { -fx-fill: white; }
+
+/* Buttons that are cards: their text is ordinary text and not the bold name of a button */
+.dictionary-card, .mode-card, .action-card, .track-switch, .option, .rating { -fx-font-weight: normal; -fx-font-size: 15px; }
+
+/* On and off */
+.check-box.switch { -fx-text-fill: -text; -fx-font-size: 15px; -fx-label-padding: 0 0 0 12px; -fx-cursor: hand; }
+.check-box.switch .box {
+    -fx-background-color: -line-strong;
+    -fx-background-radius: 13px;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 2px;
+    -fx-border-insets: -3px;
+    -fx-border-radius: 16px;
+    -fx-padding: 3px 21px 3px 3px;
+}
+.check-box.switch .mark { -fx-background-color: white; -fx-background-insets: 0; -fx-shape: null; -fx-background-radius: 10px; -fx-padding: 10px; }
+.check-box.switch:selected .box { -fx-background-color: -blue-strong; -fx-padding: 3px 3px 3px 21px; -fx-border-color: transparent; }
+.check-box.switch:focused .box { -fx-border-color: transparent; -fx-border-width: 2px; }
+.check-box.switch:focus-visible .box { -fx-border-color: -blue; }
+
+.badge {
+    -fx-background-color: -hue-soft;
+    -fx-background-radius: 10px;
+    -fx-text-fill: -hue-strong;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 3px 10px;
+}
+
+.card {
+    -fx-background-color: -surface;
+    -fx-background-radius: 20px;
+    -fx-padding: 22px;
+    -fx-effect: dropshadow(gaussian, -shade, 26, 0, 0, 8);
+}
+
+/* A card that can be pressed. "-lift" is its shadow, it grows under the mouse */
+.lift-card { -fx-cursor: hand; -fx-effect: dropshadow(gaussian, -lift, 30, 0, 0, 10); }
+
+/* Fields. The edge always has the same width, so the text stays where it is when the field gets the focus */
+.text-field, .text-area, .combo-box-base, .spinner {
+    -fx-background-color: -surface-quiet;
+    -fx-background-radius: 12px;
+    -fx-background-insets: 0;
+    -fx-border-color: -line-strong;
+    -fx-border-width: 1px;
+    -fx-border-radius: 12px;
+    -fx-font-size: 15px;
+}
+.text-field { -fx-padding: 10px 14px; -fx-min-height: 44px; }
+.text-field, .text-area { -fx-text-fill: -text; -fx-prompt-text-fill: -text-soft; -fx-highlight-fill: -blue; }
+.text-area { -fx-padding: 4px 6px; }
+.text-area .content, .text-area .scroll-pane, .text-area .viewport { -fx-background-color: transparent; }
+.text-field:focused, .text-area:focused, .combo-box-base:focused, .spinner:focused, .spinner:contains-focus {
+    -fx-border-color: -blue;
+    -fx-background-color: -surface;
+}
+.text-field.wrong, .text-area.wrong { -fx-border-color: -danger; }
+.combo-box-base { -fx-background-color: -surface-quiet, -tint; -fx-min-height: 44px; -fx-padding: 0 4px; -fx-cursor: hand; }
+.combo-box .list-cell { -fx-background-color: transparent; -fx-text-fill: -text; -fx-padding: 8px 10px; }
+.combo-box .arrow-button { -fx-background-color: transparent; }
+.combo-box .arrow, .spinner .increment-arrow, .spinner .decrement-arrow { -fx-background-color: -text-soft; }
+.combo-box-popup .list-view {
+    -fx-background-color: -surface;
+    -fx-background-radius: 12px;
+    -fx-border-color: -line;
+    -fx-border-radius: 12px;
+    -fx-padding: 6px;
+    -fx-effect: dropshadow(gaussian, -shade, 20, 0, 0, 6);
+}
+.combo-box-popup .list-cell { -fx-background-color: transparent; -fx-background-radius: 8px; -fx-text-fill: -text; -fx-padding: 9px 12px; }
+.combo-box-popup .list-cell:filled:hover { -fx-background-color: -surface-hover; }
+.combo-box-popup .list-cell:filled:selected { -fx-background-color: -blue-soft; -fx-font-weight: bold; }
+.spinner { -fx-min-height: 44px; }
+.spinner .text-field { -fx-background-color: transparent; -fx-border-color: transparent; -fx-min-height: 38px; }
+.spinner .increment-arrow-button, .spinner .decrement-arrow-button { -fx-background-color: transparent; }
+.check-box { -fx-text-fill: -text; -fx-font-size: 15px; -fx-label-padding: 0 0 0 8px; }
+.check-box .box { -fx-background-color: -surface-quiet; -fx-border-color: -line-strong; -fx-border-radius: 6px; -fx-background-radius: 6px; -fx-padding: 5px; }
+.check-box:selected .box { -fx-background-color: -blue-strong; -fx-border-color: -blue-strong; }
+.check-box:selected .mark { -fx-background-color: white; }
+.check-box:focused .box { -fx-border-color: -blue; -fx-border-width: 2px; }
+.field-label { -fx-font-size: 13.5px; -fx-font-weight: bold; -fx-text-fill: -text-soft; }
+
+/* Scrolling */
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; -fx-background-insets: 0; -fx-padding: 0; }
+.scroll-bar { -fx-background-color: transparent; -fx-pref-width: 12px; -fx-padding: 2px; }
+.scroll-bar .thumb { -fx-background-color: -line-strong; -fx-background-radius: 6px; -fx-opacity: 0.55; }
+/* The bar of a page keeps its place, so pages do not move sideways. It is only seen when there is something to scroll */
+.page-scroll.fits > .scroll-bar { -fx-opacity: 0; }
+.scroll-bar .thumb:hover { -fx-opacity: 0.9; }
+.scroll-bar .track, .scroll-bar .increment-button, .scroll-bar .decrement-button { -fx-background-color: transparent; -fx-padding: 0; }
+.scroll-bar .increment-arrow, .scroll-bar .decrement-arrow { -fx-shape: ""; -fx-padding: 0; }
+
+.tooltip {
+    -fx-background-color: #222638;
+    -fx-text-fill: white;
+    -fx-background-radius: 8px;
+    -fx-padding: 7px 11px;
+    -fx-font-size: 13.5px;
+    -fx-effect: null;
+}
+.context-menu { -fx-background-color: -surface; -fx-background-radius: 14px; -fx-padding: 6px; -fx-effect: dropshadow(gaussian, -shade, 22, 0, 0, 8); }
+.context-menu .menu-item { -fx-background-radius: 9px; -fx-padding: 9px 14px; }
+.context-menu .menu-item:focused { -fx-background-color: -surface-hover; }
+.context-menu .menu-item .label { -fx-text-fill: -text; -fx-font-size: 14px; }
+
+/* Dialogs and short messages */
+.dim { -fx-background-color: -dim; }
+.dialog-card {
+    -fx-background-color: -surface;
+    -fx-background-radius: 24px;
+    -fx-padding: 28px;
+    -fx-effect: dropshadow(gaussian, rgba(20, 24, 60, 0.35), 48, 0, 0, 18);
+}
+.form-error { -fx-background-color: -danger-soft; -fx-background-radius: 12px; -fx-padding: 10px 14px; -fx-text-fill: -danger; -fx-font-weight: bold; -fx-font-size: 14px; }
+.toast {
+    -fx-background-color: #222638;
+    -fx-background-radius: 14px;
+    -fx-padding: 12px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(20, 24, 60, 0.35), 24, 0, 0, 8);
+}
+.toast .label { -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14px; }
+.toast .icon { -fx-fill: #78CFB4; }
+
+.picture-frame { -fx-background-color: -surface-quiet; }
+/* The pictures have a light background. In the dark theme they must not shine */
+.root:dark .picture-frame { -fx-opacity: 0.92; }
+.tile { -fx-background-color: linear-gradient(to bottom right, -hue-soft, derive(-hue, 45%)); }
+.tile-letter { -fx-font-family: "Manrope ExtraBold"; -fx-font-size: 34px; -fx-text-fill: -hue-strong; }
+
+/* Charts */
+.bar { -fx-background-radius: 4px 4px 0 0; -fx-background-color: -blue; }
+.bar.today { -fx-background-color: -blue-strong; }
+/* A day without answers still has its place */
+.bar.empty { -fx-background-color: -chart-track; }
+.bar-slot { -fx-background-color: transparent; }
+.baseline { -fx-background-color: -line; -fx-min-height: 1px; -fx-max-height: 1px; }
+.part-new { -fx-background-color: -chart-new; }
+.part-learning { -fx-background-color: -chart-learning; }
+.part-mastered { -fx-background-color: -chart-mastered; }
+.part-none { -fx-background-color: -chart-track; }
+.ring-track { -fx-stroke: -chart-track; }
+.ring-value { -fx-stroke: -blue-strong; }
+.ring-value.reached { -fx-stroke: -chart-mastered; }
+
+.image-option { -edge: -surface-quiet; -base: -surface-quiet; -fx-background-insets: 0, 2, 0; -fx-padding: 5px; -fx-min-height: 64px; }
+.image-option:selected { -edge: -blue; }

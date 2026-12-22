@@ -1,0 +1,245 @@
+{
+  "id": "ru.a2.past",
+  "level": "A2",
+  "title": {
+    "tr": "Geçmiş zaman",
+    "en": "The past tense"
+  },
+  "goal": {
+    "tr": "Geçmişte olanları anlatın: Я читал. Она читала. Мы читали.",
+    "en": "Talk about the past: Я читал. Она читала. Мы читали."
+  },
+  "explanation": {
+    "tr": [
+      "Geçmiş zaman kolaydır: mastardan -ть atılır ve -л eklenir. Fiil şahsa göre değil, öznenin cinsiyeti ve sayısına göre değişir: он читал, она читала, оно читало, они читали.",
+      "я ve ты ile de cinsiyet önemlidir: konuşan erkekse я читал, kadınsa я читала. вы her zaman çoğuldur: Вы читали?",
+      "Bazı fiiller düzensizdir: идти → шёл, шла, шли; есть (yemek) → ел, ела; мочь → мог, могла. быть: был, была, было, были. Olumsuz: не был, не была."
+    ],
+    "en": [
+      "The past tense is simple: drop -ть from the infinitive and add -л. The verb changes not by person but by the subject’s gender and number: он читал, она читала, оно читало, они читали.",
+      "With я and ты the gender matters too: a man says я читал, a woman я читала. вы is always plural: Вы читали?",
+      "Some verbs are irregular: идти → шёл, шла, шли; есть (to eat) → ел, ела; мочь → мог, могла. быть: был, была, было, были. Negative: не был, не была."
+    ]
+  },
+  "pattern": {
+    "tr": "kök + -л (он) / -ла (она) / -ло (оно) / -ли (они)",
+    "en": "stem + -л (он) / -ла (она) / -ло (оно) / -ли (они)"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Özne",
+        "читать",
+        "быть",
+        "идти"
+      ],
+      "en": [
+        "Subject",
+        "читать",
+        "быть",
+        "идти"
+      ]
+    },
+    "rows": [
+      [
+        "он, я (erkek / male)",
+        "читал",
+        "был",
+        "шёл"
+      ],
+      [
+        "она, я (kadın / female)",
+        "читала",
+        "была",
+        "шла"
+      ],
+      [
+        "оно",
+        "читало",
+        "было",
+        "шло"
+      ],
+      [
+        "мы, вы, они",
+        "читали",
+        "были",
+        "шли"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Вчера я читал книгу.",
+      "tr": "Dün kitap okudum (erkek).",
+      "en": "Yesterday I read a book (man speaking)."
+    },
+    {
+      "text": "Анна работала в банке.",
+      "tr": "Anna bankada çalıştı.",
+      "en": "Anna worked in a bank."
+    },
+    {
+      "text": "Мы были в театре.",
+      "tr": "Tiyatrodaydık.",
+      "en": "We were at the theatre."
+    },
+    {
+      "text": "Где ты была вчера?",
+      "tr": "Dün neredeydin (kadına)?",
+      "en": "Where were you yesterday (to a woman)?"
+    },
+    {
+      "text": "Они не знали ответ.",
+      "tr": "Cevabı bilmiyorlardı.",
+      "en": "They didn’t know the answer."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Mastar: знать → зна-.",
+      "Öznenin cinsiyeti: она → -ла.",
+      "она знала."
+    ],
+    "en": [
+      "Infinitive: знать → зна-.",
+      "Subject’s gender: она → -ла.",
+      "она знала."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Она читал.",
+      "right": "Она читала.",
+      "tr": "она → -ла.",
+      "en": "она → -ла."
+    },
+    {
+      "wrong": "Мы был в театре.",
+      "right": "Мы были в театре.",
+      "tr": "Çoğul → -ли.",
+      "en": "Plural → -ли."
+    },
+    {
+      "wrong": "Он идил домой.",
+      "right": "Он шёл домой.",
+      "tr": "идти düzensiz: шёл.",
+      "en": "идти is irregular: шёл."
+    }
+  ],
+  "summary": {
+    "tr": "-л, -ла, -ло, -ли: cinsiyet ve sayıya göre. был / была / было / были. идти → шёл, шла, шли.",
+    "en": "-л, -ла, -ло, -ли: by gender and number. был / была / было / были. идти → шёл, шла, шли."
+  },
+  "requires": [
+    "ru.a1.present"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Анна ___ в банке.",
+      "options": [
+        "работала",
+        "работал",
+        "работали"
+      ],
+      "answers": [
+        "работала"
+      ],
+      "hint": {
+        "tr": "Анна bir kadın.",
+        "en": "Анна is a woman."
+      },
+      "why": {
+        "tr": "она → -ла.",
+        "en": "она → -ла."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Мы ___ в театре.",
+      "options": [
+        "были",
+        "был",
+        "было"
+      ],
+      "answers": [
+        "были"
+      ],
+      "hint": {
+        "tr": "мы çoğul.",
+        "en": "мы is plural."
+      },
+      "why": {
+        "tr": "-ли: были.",
+        "en": "-ли: были."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Вчера он ___ домой пешком.",
+      "cue": {
+        "tr": "идти",
+        "en": "идти"
+      },
+      "answers": [
+        "шёл"
+      ],
+      "hint": {
+        "tr": "идти düzensiz.",
+        "en": "идти is irregular."
+      },
+      "why": {
+        "tr": "он шёл.",
+        "en": "он шёл."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Они не знали ответ."
+      ],
+      "hint": {
+        "tr": "Özne, не, fiil, nesne.",
+        "en": "Subject, не, verb, object."
+      },
+      "why": {
+        "tr": "Они + не знали + ответ.",
+        "en": "Они + не знали + ответ."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Она читал книгу.",
+      "answers": [
+        "Она читала книгу."
+      ],
+      "hint": {
+        "tr": "Özne dişil.",
+        "en": "The subject is feminine."
+      },
+      "why": {
+        "tr": "читала.",
+        "en": "читала."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Dün neredeydin? (bir kadına)",
+        "en": "Where were you yesterday? (to a woman)"
+      },
+      "answers": [
+        "Где ты была вчера?",
+        "Вчера где ты была?"
+      ],
+      "hint": {
+        "tr": "быть, dişil: была.",
+        "en": "быть, feminine: была."
+      },
+      "why": {
+        "tr": "ты + была.",
+        "en": "ты + была."
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "ru.a2.imperative",
+  "level": "A2",
+  "title": {
+    "tr": "Emir kipi: читай, читайте",
+    "en": "The imperative: читай, читайте"
+  },
+  "goal": {
+    "tr": "Rica ve talimat verin: Читай! Скажите, пожалуйста… Давай пойдём!",
+    "en": "Give requests and instructions: Читай! Скажите, пожалуйста… Давай пойдём!"
+  },
+  "explanation": {
+    "tr": [
+      "Emir kipi şimdiki / gelecek zamanın ты biçiminden yapılır: kökten sonra ünlü varsa -й (читаешь → читай, делаешь → делай), ünsüz varsa -и (говоришь → говори, пишешь → пиши). вы için -те eklenir: читайте, говорите.",
+      "Bazı vurgusuz -и sonlu biçimler -ь olur: встанешь → встань, сядешь → сядь. Düzensizler: дать → дай, есть → ешь, пить → пей. Kibar istek için вы biçimi ve пожалуйста: Скажите, пожалуйста, где метро?",
+      "Görünüş burada da önemlidir: tek seferlik rica СВ (Закрой дверь), olumsuz yasak ve genel öneri НСВ (Не закрывай дверь! Читайте каждый день). Birlikte yapma önerisi: давай / давайте + biz biçimi: Давай пойдём в кино."
+    ],
+    "en": [
+      "The imperative is formed from the ты present / future stem: after a vowel add -й (читаешь → читай, делаешь → делай), after a consonant -и (говоришь → говори, пишешь → пиши). For вы add -те: читайте, говорите.",
+      "When the ending is unstressed, -и may become -ь: встанешь → встань, сядешь → сядь. Irregular: дать → дай, есть → ешь, пить → пей. For polite requests use the вы form and пожалуйста: Скажите, пожалуйста, где метро?",
+      "Aspect matters here too: a one-off request is perfective (Закрой дверь), a negative command and general advice are imperfective (Не закрывай дверь! Читайте каждый день). Suggestion “let’s”: давай / давайте + мы form: Давай пойдём в кино."
+    ]
+  },
+  "pattern": {
+    "tr": "ты-kök + -й / -и / -ь · вы: + -те · olumsuz: не + НСВ · давай(те) + мы biçimi",
+    "en": "ты-stem + -й / -и / -ь · вы: + -те · negative: не + imperfective · давай(те) + мы form"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Mastar",
+        "ты",
+        "вы"
+      ],
+      "en": [
+        "Infinitive",
+        "ты",
+        "вы"
+      ]
+    },
+    "rows": [
+      [
+        "читать",
+        "читай",
+        "читайте"
+      ],
+      [
+        "говорить",
+        "говори",
+        "говорите"
+      ],
+      [
+        "писать",
+        "пиши",
+        "пишите"
+      ],
+      [
+        "сесть",
+        "сядь",
+        "сядьте"
+      ],
+      [
+        "дать",
+        "дай",
+        "дайте"
+      ],
+      [
+        "пить",
+        "пей",
+        "пейте"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Читай вслух, пожалуйста.",
+      "tr": "Sesli oku lütfen.",
+      "en": "Read aloud, please."
+    },
+    {
+      "text": "Скажите, пожалуйста, где метро?",
+      "tr": "Metro nerede, söyler misiniz?",
+      "en": "Could you tell me where the metro is?"
+    },
+    {
+      "text": "Закрой окно, холодно.",
+      "tr": "Pencereyi kapat, hava soğuk.",
+      "en": "Close the window, it’s cold."
+    },
+    {
+      "text": "Не опаздывайте на урок!",
+      "tr": "Derse geç kalmayın!",
+      "en": "Don’t be late for class!"
+    },
+    {
+      "text": "Давай пойдём в кино.",
+      "tr": "Hadi sinemaya gidelim.",
+      "en": "Let’s go to the cinema."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "ты biçimi: пишешь.",
+      "Kök ünsüzle biter: пиш- → -и.",
+      "пиши; вы için пишите."
+    ],
+    "en": [
+      "ты form: пишешь.",
+      "Stem ends in a consonant: пиш- → -и.",
+      "пиши; for вы пишите."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Говорий громче!",
+      "right": "Говори громче!",
+      "tr": "Ünsüzden sonra -и.",
+      "en": "After a consonant -и."
+    },
+    {
+      "wrong": "Не закрой дверь!",
+      "right": "Не закрывай дверь!",
+      "tr": "Olumsuz emir НСВ ile.",
+      "en": "Negative commands take the imperfective."
+    },
+    {
+      "wrong": "Скажи, пожалуйста, господин Иванов…",
+      "right": "Скажите, пожалуйста, господин Иванов…",
+      "tr": "Kibar hitap → вы biçimi.",
+      "en": "Polite address → вы form."
+    }
+  ],
+  "summary": {
+    "tr": "-й (ünlüden sonra), -и / -ь (ünsüzden sonra), вы: -те. Olumsuz: не + НСВ. Давай(те) + мы biçimi.",
+    "en": "-й (after a vowel), -и / -ь (after a consonant), вы: -те. Negative: не + imperfective. Давай(те) + мы form."
+  },
+  "requires": [
+    "ru.a2.aspect-intro"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "___ вслух, пожалуйста.",
+      "options": [
+        "Читай",
+        "Читаи",
+        "Читать"
+      ],
+      "answers": [
+        "Читай"
+      ],
+      "hint": {
+        "tr": "Kök ünlüyle biter: чита-.",
+        "en": "The stem ends in a vowel: чита-."
+      },
+      "why": {
+        "tr": "-й: читай.",
+        "en": "-й: читай."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ дверь, пожалуйста! Холодно.",
+      "options": [
+        "Закройте",
+        "Не закрывайте",
+        "Закрыть"
+      ],
+      "answers": [
+        "Закройте"
+      ],
+      "hint": {
+        "tr": "Tek seferlik kibar rica.",
+        "en": "A one-off polite request."
+      },
+      "why": {
+        "tr": "СВ, вы: закройте.",
+        "en": "Perfective, вы: закройте."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Не ___ на урок!",
+      "cue": {
+        "tr": "опаздывать, вы",
+        "en": "опаздывать, вы"
+      },
+      "answers": [
+        "опаздывайте"
+      ],
+      "hint": {
+        "tr": "Olumsuz emir, вы.",
+        "en": "Negative command, вы."
+      },
+      "why": {
+        "tr": "не + НСВ: опаздывайте.",
+        "en": "не + imperfective: опаздывайте."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Давай пойдём в кино."
+      ],
+      "hint": {
+        "tr": "Давай + мы biçimi + yön.",
+        "en": "Давай + мы form + destination."
+      },
+      "why": {
+        "tr": "Давай + пойдём + в кино.",
+        "en": "Давай + пойдём + в кино."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Говорий громче!",
+      "answers": [
+        "Говори громче!"
+      ],
+      "hint": {
+        "tr": "Kök ünsüzle biter.",
+        "en": "The stem ends in a consonant."
+      },
+      "why": {
+        "tr": "говори.",
+        "en": "говори."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Metro nerede, söyler misiniz?",
+        "en": "Could you tell me where the metro is?"
+      },
+      "answers": [
+        "Скажите, пожалуйста, где метро?",
+        "Скажите, где метро?",
+        "Подскажите, пожалуйста, где метро?"
+      ],
+      "hint": {
+        "tr": "Скажите + пожалуйста.",
+        "en": "Скажите + пожалуйста."
+      },
+      "why": {
+        "tr": "Kibar → вы biçimi.",
+        "en": "Polite → вы form."
+      }
+    }
+  ]
+}

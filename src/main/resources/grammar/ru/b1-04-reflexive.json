@@ -1,0 +1,249 @@
+{
+  "id": "ru.b1.reflexive",
+  "level": "B1",
+  "title": {
+    "tr": "-ся fiilleri",
+    "en": "Verbs in -ся"
+  },
+  "goal": {
+    "tr": "-ся fiillerini kullanın: Я одеваюсь. Мы встречаемся. Урок начинается в девять.",
+    "en": "Use verbs in -ся: Я одеваюсь. Мы встречаемся. Урок начинается в девять."
+  },
+  "explanation": {
+    "tr": [
+      "-ся eki ünsüzden sonra -ся, ünlüden sonra -сь olur: я умываюсь, ты умываешься, он умывается, мы умываемся, вы умываетесь, они умываются. Geçmişte: умывался, умывалась, умывались.",
+      "Anlamlar: dönüşlü — kişi eylemi kendine yapar (одеваться = giyinmek, умываться = yüzünü yıkamak); karşılıklı — birbirine (встречаться = buluşmak, знакомиться = tanışmak); nesnesiz süreç — начинаться, кончаться: Фильм начинается в восемь.",
+      "Karşılaştırın: Я начинаю урок (dersi başlatıyorum, nesne var) — Урок начинается (ders başlıyor, nesne yok). Bazı fiiller sadece -ся ile kullanılır: смеяться, бояться, нравиться, учиться. -ся fiilleri belirtme hâlinde nesne almaz."
+    ],
+    "en": [
+      "The ending is -ся after a consonant and -сь after a vowel: я умываюсь, ты умываешься, он умывается, мы умываемся, вы умываетесь, они умываются. Past: умывался, умывалась, умывались.",
+      "Meanings: reflexive — doing it to oneself (одеваться = get dressed, умываться = wash oneself); reciprocal — to each other (встречаться = meet, знакомиться = get acquainted); intransitive process — начинаться, кончаться: Фильм начинается в восемь.",
+      "Compare: Я начинаю урок (I start the lesson, with an object) — Урок начинается (the lesson starts, no object). Some verbs exist only with -ся: смеяться, бояться, нравиться, учиться. -ся verbs never take an accusative object."
+    ]
+  },
+  "pattern": {
+    "tr": "fiil + -ся (ünsüzden sonra) / -сь (ünlüden sonra) · dönüşlü, karşılıklı, nesnesiz süreç",
+    "en": "verb + -ся (after consonant) / -сь (after vowel) · reflexive, reciprocal, intransitive"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Özne",
+        "заниматься",
+        "Geçmiş"
+      ],
+      "en": [
+        "Subject",
+        "заниматься",
+        "Past"
+      ]
+    },
+    "rows": [
+      [
+        "я",
+        "занимаюсь",
+        "занимался / занималась"
+      ],
+      [
+        "ты",
+        "занимаешься",
+        "занимался / занималась"
+      ],
+      [
+        "он / она",
+        "занимается",
+        "занимался / занималась"
+      ],
+      [
+        "мы",
+        "занимаемся",
+        "занимались"
+      ],
+      [
+        "вы",
+        "занимаетесь",
+        "занимались"
+      ],
+      [
+        "они",
+        "занимаются",
+        "занимались"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Утром я встаю и умываюсь.",
+      "tr": "Sabah kalkıp yüzümü yıkarım.",
+      "en": "In the morning I get up and wash."
+    },
+    {
+      "text": "Мы часто встречаемся в кафе.",
+      "tr": "Sık sık kafede buluşuruz.",
+      "en": "We often meet in a café."
+    },
+    {
+      "text": "Урок начинается в девять.",
+      "tr": "Ders dokuzda başlıyor.",
+      "en": "The lesson starts at nine."
+    },
+    {
+      "text": "Она занимается спортом.",
+      "tr": "Spor yapıyor.",
+      "en": "She does sport."
+    },
+    {
+      "text": "Мы познакомились в университете.",
+      "tr": "Üniversitede tanıştık.",
+      "en": "We met at university."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Nesne var mı? Hayır → -ся biçimi.",
+      "Ünsüzden sonra -ся: начинает + ся.",
+      "Фильм начинается."
+    ],
+    "en": [
+      "Is there an object? No → -ся form.",
+      "After a consonant -ся: начинает + ся.",
+      "Фильм начинается."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Урок начинает в девять.",
+      "right": "Урок начинается в девять.",
+      "tr": "Nesnesiz süreç → -ся.",
+      "en": "No object → -ся."
+    },
+    {
+      "wrong": "Я занимаюся спортом.",
+      "right": "Я занимаюсь спортом.",
+      "tr": "Ünlüden sonra -сь.",
+      "en": "After a vowel -сь."
+    },
+    {
+      "wrong": "Я начинаюсь работу.",
+      "right": "Я начинаю работу.",
+      "tr": "Nesne varsa -ся kullanılmaz.",
+      "en": "With an object, no -ся."
+    }
+  ],
+  "summary": {
+    "tr": "-ся / -сь: dönüşlü, karşılıklı veya nesnesiz. Nesne alan fiilde -ся yok. Ünlüden sonra -сь.",
+    "en": "-ся / -сь: reflexive, reciprocal or intransitive. No -ся with an object. After a vowel -сь."
+  },
+  "requires": [
+    "ru.a2.instrumental"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Урок ___ в девять.",
+      "options": [
+        "начинается",
+        "начинает",
+        "начинаюсь"
+      ],
+      "answers": [
+        "начинается"
+      ],
+      "hint": {
+        "tr": "Nesne yok.",
+        "en": "No object."
+      },
+      "why": {
+        "tr": "-ся: начинается.",
+        "en": "-ся: начинается."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Я ___ спортом.",
+      "options": [
+        "занимаюсь",
+        "занимаюся",
+        "занимаю"
+      ],
+      "answers": [
+        "занимаюсь"
+      ],
+      "hint": {
+        "tr": "Ünlüden sonra hangi biçim?",
+        "en": "Which form after a vowel?"
+      },
+      "why": {
+        "tr": "-сь: занимаюсь.",
+        "en": "-сь: занимаюсь."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Мы ___ в университете.",
+      "cue": {
+        "tr": "tanışmak, geçmiş",
+        "en": "познакомиться, past"
+      },
+      "answers": [
+        "познакомились"
+      ],
+      "hint": {
+        "tr": "Karşılıklı, çoğul geçmiş.",
+        "en": "Reciprocal, plural past."
+      },
+      "why": {
+        "tr": "познакомились.",
+        "en": "познакомились."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Мы часто встречаемся в кафе."
+      ],
+      "hint": {
+        "tr": "Özne, zarf, -ся fiil, yer.",
+        "en": "Subject, adverb, -ся verb, place."
+      },
+      "why": {
+        "tr": "Мы + часто + встречаемся + в кафе.",
+        "en": "Мы + часто + встречаемся + в кафе."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Урок начинает в девять.",
+      "answers": [
+        "Урок начинается в девять."
+      ],
+      "hint": {
+        "tr": "Ders neyi başlatıyor?",
+        "en": "What does the lesson start?"
+      },
+      "why": {
+        "tr": "Nesne yok → начинается.",
+        "en": "No object → начинается."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Sabah yüzümü yıkarım.",
+        "en": "In the morning I wash."
+      },
+      "answers": [
+        "Утром я умываюсь.",
+        "Я умываюсь утром."
+      ],
+      "hint": {
+        "tr": "умываться: я умываюсь.",
+        "en": "умываться: я умываюсь."
+      },
+      "why": {
+        "tr": "Dönüşlü → -сь.",
+        "en": "Reflexive → -сь."
+      }
+    }
+  ]
+}

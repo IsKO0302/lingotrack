@@ -1,0 +1,267 @@
+{
+  "id": "ru.a1.accusative",
+  "level": "A1",
+  "title": {
+    "tr": "Belirtme hâli: Что? Кого?",
+    "en": "The accusative case: Что? Кого?"
+  },
+  "goal": {
+    "tr": "Fiilin nesnesini doğru biçimde kullanın: Я читаю книгу. Я люблю маму. Я вижу дом.",
+    "en": "Use the direct object correctly: Я читаю книгу. Я люблю маму. Я вижу дом."
+  },
+  "explanation": {
+    "tr": [
+      "Doğrudan nesne belirtme hâlinde (винительный падеж) olur: Что? Кого? Dişil -а → -у, -я → -ю: книга → Я читаю книгу, Таня → Я вижу Таню. Türkçedeki -(y)I ekine benzer.",
+      "Cansız eril ve nötr isimler değişmez: Я вижу дом. Я люблю молоко. -ь ile biten dişiller de değişmez: Я люблю ночь.",
+      "Canlı eril isimler -а / -я alır (bu biçim ileride öğreneceğiniz -in hâlinin biçimiyle aynıdır): брат → Я вижу брата, папа → папу, учитель → учителя."
+    ],
+    "en": [
+      "The direct object is in the accusative case (Что? Кого?). Feminine -а → -у, -я → -ю: книга → Я читаю книгу, Таня → Я вижу Таню.",
+      "Inanimate masculine and neuter nouns do not change: Я вижу дом. Я люблю молоко. Feminine nouns in -ь don’t change either: Я люблю ночь.",
+      "Animate masculine nouns take -а / -я (the same form as the genitive, which comes later): брат → Я вижу брата, учитель → учителя. Masculine nouns in -а behave like feminine ones: папа → папу."
+    ]
+  },
+  "pattern": {
+    "tr": "dişil -а → -у, -я → -ю · cansız eril / nötr: değişmez · canlı eril: -а / -я",
+    "en": "feminine -а → -у, -я → -ю · inanimate masc. / neuter: unchanged · animate masc.: -а / -я"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Yalın",
+        "Belirtme",
+        "Tür"
+      ],
+      "en": [
+        "Nominative",
+        "Accusative",
+        "Type"
+      ]
+    },
+    "rows": [
+      [
+        "книга",
+        "книгу",
+        {
+          "tr": "dişil -а",
+          "en": "fem. -а"
+        }
+      ],
+      [
+        "неделя",
+        "неделю",
+        {
+          "tr": "dişil -я",
+          "en": "fem. -я"
+        }
+      ],
+      [
+        "дом",
+        "дом",
+        {
+          "tr": "cansız eril",
+          "en": "inanimate masc."
+        }
+      ],
+      [
+        "окно",
+        "окно",
+        {
+          "tr": "nötr",
+          "en": "neuter"
+        }
+      ],
+      [
+        "брат",
+        "брата",
+        {
+          "tr": "canlı eril",
+          "en": "animate masc."
+        }
+      ],
+      [
+        "ночь",
+        "ночь",
+        {
+          "tr": "dişil -ь",
+          "en": "fem. -ь"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Я читаю книгу.",
+      "tr": "Kitap okuyorum.",
+      "en": "I am reading a book."
+    },
+    {
+      "text": "Я люблю маму.",
+      "tr": "Annemi seviyorum.",
+      "en": "I love my mum."
+    },
+    {
+      "text": "Мы видим дом.",
+      "tr": "Evi görüyoruz.",
+      "en": "We see the house."
+    },
+    {
+      "text": "Она знает брата.",
+      "tr": "O, kardeşimi tanıyor.",
+      "en": "She knows my brother."
+    },
+    {
+      "text": "Я пью воду.",
+      "tr": "Su içiyorum.",
+      "en": "I am drinking water."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Nesneyi bulun: вода.",
+      "Dişil -а → -у.",
+      "Я пью воду."
+    ],
+    "en": [
+      "Find the object: вода.",
+      "Feminine -а → -у.",
+      "Я пью воду."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Я читаю книга.",
+      "right": "Я читаю книгу.",
+      "tr": "Nesne belirtme hâlinde: -у.",
+      "en": "The object is accusative: -у."
+    },
+    {
+      "wrong": "Я вижу брат.",
+      "right": "Я вижу брата.",
+      "tr": "Canlı eril → -а.",
+      "en": "Animate masculine → -а."
+    },
+    {
+      "wrong": "Я вижу дома.",
+      "right": "Я вижу дом.",
+      "tr": "Cansız eril değişmez.",
+      "en": "Inanimate masculine doesn’t change."
+    }
+  ],
+  "summary": {
+    "tr": "Что? Кого? → -а → -у, -я → -ю; cansız eril / nötr aynı; canlı eril -а / -я.",
+    "en": "Что? Кого? → -а → -у, -я → -ю; inanimate masc. / neuter unchanged; animate masc. -а / -я."
+  },
+  "requires": [
+    "ru.a1.present"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Я читаю ___.",
+      "options": [
+        "книгу",
+        "книга",
+        "книге"
+      ],
+      "answers": [
+        "книгу"
+      ],
+      "hint": {
+        "tr": "Что? → nesne.",
+        "en": "Что? → object."
+      },
+      "why": {
+        "tr": "-а → -у.",
+        "en": "-а → -у."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Я вижу ___.",
+      "options": [
+        "брата",
+        "брат",
+        "брату"
+      ],
+      "answers": [
+        "брата"
+      ],
+      "hint": {
+        "tr": "брат canlı ve eril.",
+        "en": "брат is animate masculine."
+      },
+      "why": {
+        "tr": "Canlı eril → -а.",
+        "en": "Animate masc. → -а."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Я пью ___.",
+      "cue": {
+        "tr": "вода",
+        "en": "вода"
+      },
+      "answers": [
+        "воду"
+      ],
+      "hint": {
+        "tr": "Dişil -а.",
+        "en": "Feminine -а."
+      },
+      "why": {
+        "tr": "вода → воду.",
+        "en": "вода → воду."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Я люблю маму."
+      ],
+      "hint": {
+        "tr": "Özne, fiil, nesne.",
+        "en": "Subject, verb, object."
+      },
+      "why": {
+        "tr": "Я + люблю + маму.",
+        "en": "Я + люблю + маму."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Я вижу брат.",
+      "answers": [
+        "Я вижу брата."
+      ],
+      "hint": {
+        "tr": "брат canlı mı?",
+        "en": "Is брат animate?"
+      },
+      "why": {
+        "tr": "брата.",
+        "en": "брата."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Rusça öğreniyoruz (Rus dilini).",
+        "en": "We are learning the Russian language."
+      },
+      "answers": [
+        "Мы изучаем русский язык.",
+        "Мы учим русский язык."
+      ],
+      "hint": {
+        "tr": "язык cansız eril → değişmez.",
+        "en": "язык is inanimate masc. → unchanged."
+      },
+      "why": {
+        "tr": "русский язык.",
+        "en": "русский язык."
+      }
+    }
+  ]
+}

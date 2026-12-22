@@ -1,0 +1,248 @@
+{
+  "id": "ru.a1.present",
+  "level": "A1",
+  "title": {
+    "tr": "Şimdiki zaman: fiil çekimi",
+    "en": "Present tense: verb conjugation"
+  },
+  "goal": {
+    "tr": "Fiilleri şahıslara göre çekin: я читаю, ты говоришь, они работают.",
+    "en": "Conjugate verbs by person: я читаю, ты говоришь, они работают."
+  },
+  "explanation": {
+    "tr": [
+      "Rusçada tek bir şimdiki zaman vardır: я читаю hem “okurum” hem “okuyorum” demektir. Fiiller iki çekim grubuna ayrılır. I. grup (çoğu -ать / -ять fiili): читать → я читаю, ты читаешь, он читает, мы читаем, вы читаете, они читают.",
+      "II. grup (çoğu -ить fiili ve bazı -еть fiilleri): говорить → я говорю, ты говоришь, он говорит, мы говорим, вы говорите, они говорят. Kökü bulmak için -ть ve önceki ünlüyü atın: говор-.",
+      "Olumsuzluk için fiilden önce не gelir: Я не работаю. Soru, tonlamayla yapılır: Ты говоришь по-русски? Bazı sık fiiller düzensizdir: жить → живу, живёшь; хотеть → хочу, хочешь, хотим."
+    ],
+    "en": [
+      "Russian has one present tense: я читаю means both “I read” and “I am reading”. Verbs fall into two conjugations. Conjugation I (most verbs in -ать / -ять): читать → я читаю, ты читаешь, он читает, мы читаем, вы читаете, они читают.",
+      "Conjugation II (most verbs in -ить and some in -еть): говорить → я говорю, ты говоришь, он говорит, мы говорим, вы говорите, они говорят. For the stem drop -ть and the vowel before it: говор-.",
+      "Negation is не before the verb: Я не работаю. Questions are made with intonation only: Ты говоришь по-русски? Some common verbs are irregular: жить → живу, живёшь; хотеть → хочу, хочешь, хотим."
+    ]
+  },
+  "pattern": {
+    "tr": "I: -ю / -у, -ешь, -ет, -ем, -ете, -ют / -ут · II: -ю / -у, -ишь, -ит, -им, -ите, -ят / -ат · olumsuz: не + fiil",
+    "en": "I: -ю / -у, -ешь, -ет, -ем, -ете, -ют / -ут · II: -ю / -у, -ишь, -ит, -им, -ите, -ят / -ат · negative: не + verb"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Zamir",
+        "читать (I)",
+        "говорить (II)"
+      ],
+      "en": [
+        "Pronoun",
+        "читать (I)",
+        "говорить (II)"
+      ]
+    },
+    "rows": [
+      [
+        "я",
+        "читаю",
+        "говорю"
+      ],
+      [
+        "ты",
+        "читаешь",
+        "говоришь"
+      ],
+      [
+        "он / она",
+        "читает",
+        "говорит"
+      ],
+      [
+        "мы",
+        "читаем",
+        "говорим"
+      ],
+      [
+        "вы",
+        "читаете",
+        "говорите"
+      ],
+      [
+        "они",
+        "читают",
+        "говорят"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Я читаю книгу.",
+      "tr": "Kitap okuyorum.",
+      "en": "I am reading a book."
+    },
+    {
+      "text": "Ты говоришь по-русски?",
+      "tr": "Rusça konuşuyor musun?",
+      "en": "Do you speak Russian?"
+    },
+    {
+      "text": "Мы работаем в банке.",
+      "tr": "Bankada çalışıyoruz.",
+      "en": "We work in a bank."
+    },
+    {
+      "text": "Они не понимают.",
+      "tr": "Anlamıyorlar.",
+      "en": "They don’t understand."
+    },
+    {
+      "text": "Где ты живёшь?",
+      "tr": "Nerede yaşıyorsun?",
+      "en": "Where do you live?"
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Mastarı bulun: работать → -ать → I. grup.",
+      "Kökü alın: работа-.",
+      "Ekleri ekleyin: мы работаем, они работают."
+    ],
+    "en": [
+      "Take the infinitive: работать → -ать → conjugation I.",
+      "Take the stem: работа-.",
+      "Add endings: мы работаем, они работают."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Он читаешь.",
+      "right": "Он читает.",
+      "tr": "он için -ет.",
+      "en": "он takes -ет."
+    },
+    {
+      "wrong": "Они говорют.",
+      "right": "Они говорят.",
+      "tr": "говорить II. gruptadır: они говорят.",
+      "en": "говорить is conjugation II: они говорят."
+    },
+    {
+      "wrong": "Я не не работаю.",
+      "right": "Я не работаю.",
+      "tr": "Olumsuzlukta tek не yeterli.",
+      "en": "One не is enough."
+    }
+  ],
+  "summary": {
+    "tr": "Tek şimdiki zaman. I. grup: -ю, -ешь, -ет, -ем, -ете, -ют. II. grup: -ю, -ишь, -ит, -им, -ите, -ят. Olumsuz: не.",
+    "en": "One present tense. Conj. I: -ю, -ешь, -ет, -ем, -ете, -ют. Conj. II: -ю, -ишь, -ит, -им, -ите, -ят. Negative: не."
+  },
+  "requires": [
+    "ru.a1.pronouns"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Он ___ книгу.",
+      "options": [
+        "читает",
+        "читаешь",
+        "читают"
+      ],
+      "answers": [
+        "читает"
+      ],
+      "hint": {
+        "tr": "Özne он.",
+        "en": "Subject он."
+      },
+      "why": {
+        "tr": "он → -ет: читает.",
+        "en": "он → -ет: читает."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Они ___ по-русски.",
+      "options": [
+        "говорят",
+        "говорют",
+        "говорит"
+      ],
+      "answers": [
+        "говорят"
+      ],
+      "hint": {
+        "tr": "говорить II. grup.",
+        "en": "говорить is conjugation II."
+      },
+      "why": {
+        "tr": "они → -ят: говорят.",
+        "en": "они → -ят: говорят."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Мы ___ в банке.",
+      "cue": {
+        "tr": "работать",
+        "en": "работать"
+      },
+      "answers": [
+        "работаем"
+      ],
+      "hint": {
+        "tr": "мы için I. grup eki.",
+        "en": "Conjugation I ending for мы."
+      },
+      "why": {
+        "tr": "работа + ем.",
+        "en": "работа + ем."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Ты говоришь по-русски?"
+      ],
+      "hint": {
+        "tr": "Zamir, fiil, по-русски, soru işareti.",
+        "en": "Pronoun, verb, по-русски, question mark."
+      },
+      "why": {
+        "tr": "Ты + говоришь + по-русски.",
+        "en": "Ты + говоришь + по-русски."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Они говорют по-русски.",
+      "answers": [
+        "Они говорят по-русски."
+      ],
+      "hint": {
+        "tr": "говорить hangi grupta?",
+        "en": "Which conjugation is говорить?"
+      },
+      "why": {
+        "tr": "II. grup: говорят.",
+        "en": "Conjugation II: говорят."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Anlamıyorlar.",
+        "en": "They don’t understand."
+      },
+      "answers": [
+        "Они не понимают."
+      ],
+      "hint": {
+        "tr": "понимать I. grup; не fiilden önce.",
+        "en": "понимать is conj. I; не before the verb."
+      },
+      "why": {
+        "tr": "они не понимают.",
+        "en": "они не понимают."
+      }
+    }
+  ]
+}

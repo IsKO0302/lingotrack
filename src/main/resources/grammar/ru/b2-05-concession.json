@@ -1,0 +1,259 @@
+{
+  "id": "ru.b2.concession",
+  "level": "B2",
+  "title": {
+    "tr": "Karşıtlık: хотя, несмотря на, зато",
+    "en": "Concession: хотя, несмотря на, зато"
+  },
+  "goal": {
+    "tr": "Karşıt düşünceleri bağlayın: Хотя было холодно, мы гуляли. Несмотря на дождь, матч состоялся.",
+    "en": "Link contrasting ideas: Хотя было холодно, мы гуляли. Несмотря на дождь, матч состоялся."
+  },
+  "explanation": {
+    "tr": [
+      "хотя (-e rağmen, -diği hâlde) cümleyi bağlar: Хотя было холодно, мы долго гуляли. Ana cümlede но kullanılabilir ama gerekli değildir: Хотя он устал, (но) продолжал работать.",
+      "несмотря на + belirtme hâli bir isimle kullanılır: несмотря на дождь, несмотря на усталость. Cümleyle: несмотря на то что + cümle: Несмотря на то что шёл дождь, матч состоялся.",
+      "зато (buna karşılık, ama öte yandan) olumsuz bir şeyin arkasından olumlu bir telafi getirir: Квартира маленькая, зато в центре. однако (ancak) daha resmî bir karşıtlıktır."
+    ],
+    "en": [
+      "хотя (although) introduces a clause: Хотя было холодно, мы долго гуляли. но may appear in the main clause but is not required: Хотя он устал, (но) продолжал работать.",
+      "несмотря на + accusative goes with a noun: несмотря на дождь, несмотря на усталость. With a clause: несмотря на то что + clause: Несмотря на то что шёл дождь, матч состоялся.",
+      "зато (but on the other hand) adds a positive compensation after a negative: Квартира маленькая, зато в центре. однако (however) is a more formal contrast."
+    ]
+  },
+  "pattern": {
+    "tr": "хотя + cümle · несмотря на + belirtme hâli · несмотря на то что + cümle · …, зато …",
+    "en": "хотя + clause · несмотря на + accusative · несмотря на то что + clause · …, зато …"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Bağlaç",
+        "Ne ile",
+        "Örnek"
+      ],
+      "en": [
+        "Connector",
+        "With",
+        "Example"
+      ]
+    },
+    "rows": [
+      [
+        "хотя",
+        {
+          "tr": "cümle",
+          "en": "clause"
+        },
+        "Хотя было поздно, он позвонил."
+      ],
+      [
+        "несмотря на",
+        {
+          "tr": "isim, belirtme",
+          "en": "noun, accusative"
+        },
+        "несмотря на дождь"
+      ],
+      [
+        "несмотря на то что",
+        {
+          "tr": "cümle",
+          "en": "clause"
+        },
+        "несмотря на то что он болел"
+      ],
+      [
+        "зато",
+        {
+          "tr": "telafi",
+          "en": "compensation"
+        },
+        "дорого, зато удобно"
+      ],
+      [
+        "однако",
+        {
+          "tr": "resmî karşıtlık",
+          "en": "formal contrast"
+        },
+        "Однако результат был хорошим."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Хотя было холодно, мы долго гуляли.",
+      "tr": "Hava soğuk olduğu hâlde uzun süre yürüdük.",
+      "en": "Although it was cold, we walked for a long time."
+    },
+    {
+      "text": "Несмотря на дождь, матч состоялся.",
+      "tr": "Yağmura rağmen maç yapıldı.",
+      "en": "Despite the rain, the match took place."
+    },
+    {
+      "text": "Несмотря на то что он болел, он пришёл на работу.",
+      "tr": "Hasta olmasına rağmen işe geldi.",
+      "en": "Even though he was ill, he came to work."
+    },
+    {
+      "text": "Квартира маленькая, зато в центре.",
+      "tr": "Daire küçük ama merkezde.",
+      "en": "The flat is small, but it’s in the centre."
+    },
+    {
+      "text": "Мы готовились долго, однако экзамен оказался трудным.",
+      "tr": "Uzun süre hazırlandık, ancak sınav zor çıktı.",
+      "en": "We prepared for a long time; however, the exam turned out difficult."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İsim mi cümle mi? “усталость” → isim.",
+      "несмотря на + belirtme hâli.",
+      "Несмотря на усталость, он работал."
+    ],
+    "en": [
+      "Noun or clause? “усталость” → noun.",
+      "несмотря на + accusative.",
+      "Несмотря на усталость, он работал."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Несмотря на дождя, мы гуляли.",
+      "right": "Несмотря на дождь, мы гуляли.",
+      "tr": "несмотря на + belirtme hâli.",
+      "en": "несмотря на + accusative."
+    },
+    {
+      "wrong": "Несмотря на что он болел, он пришёл.",
+      "right": "Несмотря на то что он болел, он пришёл.",
+      "tr": "Cümleyle: несмотря на то что.",
+      "en": "With a clause: несмотря на то что."
+    },
+    {
+      "wrong": "Квартира в центре, зато маленькая.",
+      "right": "Квартира маленькая, зато в центре.",
+      "tr": "зато’dan sonra olumlu telafi gelir.",
+      "en": "зато introduces the positive side."
+    }
+  ],
+  "summary": {
+    "tr": "хотя + cümle; несмотря на + isim (belirtme); несмотря на то что + cümle; зато = olumlu telafi; однако = resmî.",
+    "en": "хотя + clause; несмотря на + noun (accusative); несмотря на то что + clause; зато = positive side; однако = formal."
+  },
+  "requires": [
+    "ru.b1.kotoryj"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "___ было холодно, мы долго гуляли.",
+      "options": [
+        "Хотя",
+        "Несмотря на",
+        "Зато"
+      ],
+      "answers": [
+        "Хотя"
+      ],
+      "hint": {
+        "tr": "Ardından bir cümle geliyor.",
+        "en": "A clause follows."
+      },
+      "why": {
+        "tr": "хотя + cümle.",
+        "en": "хотя + clause."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Несмотря на ___, матч состоялся.",
+      "options": [
+        "дождь",
+        "дождя",
+        "дождём"
+      ],
+      "answers": [
+        "дождь"
+      ],
+      "hint": {
+        "tr": "несмотря на + hangi hâl?",
+        "en": "Which case after несмотря на?"
+      },
+      "why": {
+        "tr": "Belirtme: дождь.",
+        "en": "Accusative: дождь."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Квартира маленькая, ___ в центре.",
+      "cue": {
+        "tr": "olumlu telafi",
+        "en": "positive side"
+      },
+      "answers": [
+        "зато"
+      ],
+      "hint": {
+        "tr": "Küçük ama…",
+        "en": "Small, but…"
+      },
+      "why": {
+        "tr": "зато.",
+        "en": "зато."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Несмотря на то что он болел, он пришёл на работу."
+      ],
+      "hint": {
+        "tr": "Несмотря на то что + cümle, ana cümle.",
+        "en": "Несмотря на то что + clause, main clause."
+      },
+      "why": {
+        "tr": "Несмотря на то что + он болел + он пришёл на работу.",
+        "en": "Несмотря на то что + он болел + он пришёл на работу."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Несмотря на что он болел, он пришёл.",
+      "answers": [
+        "Несмотря на то что он болел, он пришёл."
+      ],
+      "hint": {
+        "tr": "Cümleyle hangi biçim?",
+        "en": "Which form with a clause?"
+      },
+      "why": {
+        "tr": "несмотря на то что.",
+        "en": "несмотря на то что."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Yağmura rağmen maç yapıldı.",
+        "en": "Despite the rain, the match took place."
+      },
+      "answers": [
+        "Несмотря на дождь, матч состоялся.",
+        "Матч состоялся, несмотря на дождь."
+      ],
+      "hint": {
+        "tr": "несмотря на + дождь.",
+        "en": "несмотря на + дождь."
+      },
+      "why": {
+        "tr": "İsimle несмотря на.",
+        "en": "несмотря на with a noun."
+      }
+    }
+  ]
+}

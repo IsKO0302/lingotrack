@@ -1,0 +1,249 @@
+{
+  "id": "ru.a2.future",
+  "level": "A2",
+  "title": {
+    "tr": "Gelecek zaman: буду читать / прочитаю",
+    "en": "The future: буду читать / прочитаю"
+  },
+  "goal": {
+    "tr": "Gelecekten söz edin: Завтра я буду работать. Я прочитаю книгу и позвоню тебе.",
+    "en": "Talk about the future: Завтра я буду работать. Я прочитаю книгу и позвоню тебе."
+  },
+  "explanation": {
+    "tr": [
+      "Gelecek zamanın iki biçimi vardır ve görünüşe bağlıdır. Bitmemiş görünüş: быть’in gelecek biçimi + mastar: я буду читать, ты будешь, он будет, мы будем, вы будете, они будут читать (okuyacağım, süreç).",
+      "Bitmiş görünüş: fiil şimdiki zaman ekleriyle çekilir, ama anlam gelecektir: я прочитаю (okuyup bitireceğim), он сделает, мы купим. Burada буду kullanılmaz.",
+      "Gelecekte belli bir sonucu, sözü veya tek seferlik eylemi anlatırken СВ seçilir: Я позвоню тебе вечером. Süreci, süreyi veya tekrarı anlatırken НСВ: Завтра я весь день буду отдыхать."
+    ],
+    "en": [
+      "The future has two forms, depending on aspect. Imperfective: the future of быть + infinitive: я буду читать, ты будешь, он будет, мы будем, вы будете, они будут читать (I will be reading / will read, process).",
+      "Perfective: the verb is conjugated with present-tense endings, but the meaning is future: я прочитаю (I will read it through), он сделает, мы купим. No буду here.",
+      "Choose the perfective for a definite result, a promise or a one-off action: Я позвоню тебе вечером. Choose the imperfective for a process, duration or repetition: Завтра я весь день буду отдыхать."
+    ]
+  },
+  "pattern": {
+    "tr": "НСВ: буду / будешь / будет … + mastar · СВ: çekimli fiil (прочитаю, сделаем)",
+    "en": "imperfective: буду / будешь / будет … + infinitive · perfective: conjugated verb (прочитаю, сделаем)"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Özne",
+        "НСВ (читать)",
+        "СВ (прочитать)"
+      ],
+      "en": [
+        "Subject",
+        "Imperfective (читать)",
+        "Perfective (прочитать)"
+      ]
+    },
+    "rows": [
+      [
+        "я",
+        "буду читать",
+        "прочитаю"
+      ],
+      [
+        "ты",
+        "будешь читать",
+        "прочитаешь"
+      ],
+      [
+        "он / она",
+        "будет читать",
+        "прочитает"
+      ],
+      [
+        "мы",
+        "будем читать",
+        "прочитаем"
+      ],
+      [
+        "вы",
+        "будете читать",
+        "прочитаете"
+      ],
+      [
+        "они",
+        "будут читать",
+        "прочитают"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Завтра я буду работать весь день.",
+      "tr": "Yarın bütün gün çalışacağım.",
+      "en": "Tomorrow I will be working all day."
+    },
+    {
+      "text": "Я позвоню тебе вечером.",
+      "tr": "Akşam seni arayacağım.",
+      "en": "I will call you in the evening."
+    },
+    {
+      "text": "Летом мы будем жить на даче.",
+      "tr": "Yazın yazlıkta yaşayacağız.",
+      "en": "In the summer we will live at the dacha."
+    },
+    {
+      "text": "Она купит хлеб и придёт домой.",
+      "tr": "Ekmek alıp eve gelecek.",
+      "en": "She will buy bread and come home."
+    },
+    {
+      "text": "Что ты будешь делать в субботу?",
+      "tr": "Cumartesi ne yapacaksın?",
+      "en": "What will you do on Saturday?"
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Tek seferlik sonuç mu? Evet → СВ.",
+      "Fiil: позвонить → позвоню.",
+      "Я позвоню тебе."
+    ],
+    "en": [
+      "A single result? Yes → perfective.",
+      "Verb: позвонить → позвоню.",
+      "Я позвоню тебе."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Я буду прочитать книгу.",
+      "right": "Я прочитаю книгу.",
+      "tr": "СВ ile буду kullanılmaz.",
+      "en": "No буду with a perfective."
+    },
+    {
+      "wrong": "Завтра я буду работаю.",
+      "right": "Завтра я буду работать.",
+      "tr": "буду + mastar.",
+      "en": "буду + infinitive."
+    },
+    {
+      "wrong": "Они будет отдыхать.",
+      "right": "Они будут отдыхать.",
+      "tr": "они → будут.",
+      "en": "они → будут."
+    }
+  ],
+  "summary": {
+    "tr": "Gelecek: НСВ → буду + mastar (süreç); СВ → çekimli fiil (sonuç). буду + СВ asla.",
+    "en": "Future: imperfective → буду + infinitive (process); perfective → conjugated verb (result). Never буду + perfective."
+  },
+  "requires": [
+    "ru.a2.aspect-intro"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Завтра я ___ весь день.",
+      "options": [
+        "буду работать",
+        "буду работаю",
+        "работал"
+      ],
+      "answers": [
+        "буду работать"
+      ],
+      "hint": {
+        "tr": "весь день → süreç.",
+        "en": "весь день → process."
+      },
+      "why": {
+        "tr": "НСВ gelecek: буду работать.",
+        "en": "Imperfective future: буду работать."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Я ___ тебе вечером.",
+      "options": [
+        "позвоню",
+        "буду позвонить",
+        "звонил"
+      ],
+      "answers": [
+        "позвоню"
+      ],
+      "hint": {
+        "tr": "Tek seferlik söz.",
+        "en": "A one-off promise."
+      },
+      "why": {
+        "tr": "СВ gelecek: позвоню.",
+        "en": "Perfective future: позвоню."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Что ты ___ делать в субботу?",
+      "cue": {
+        "tr": "быть, ты",
+        "en": "быть, ты"
+      },
+      "answers": [
+        "будешь"
+      ],
+      "hint": {
+        "tr": "ты için быть’in gelecek biçimi.",
+        "en": "Future of быть for ты."
+      },
+      "why": {
+        "tr": "будешь делать.",
+        "en": "будешь делать."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Летом мы будем жить на даче."
+      ],
+      "hint": {
+        "tr": "Zaman, özne, будем + mastar, yer.",
+        "en": "Time, subject, будем + infinitive, place."
+      },
+      "why": {
+        "tr": "Летом + мы + будем жить + на даче.",
+        "en": "Летом + мы + будем жить + на даче."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Я буду прочитать книгу.",
+      "answers": [
+        "Я прочитаю книгу."
+      ],
+      "hint": {
+        "tr": "прочитать bitmiş görünüş mü?",
+        "en": "Is прочитать perfective?"
+      },
+      "why": {
+        "tr": "СВ: прочитаю.",
+        "en": "Perfective: прочитаю."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Cumartesi ne yapacaksın?",
+        "en": "What will you do on Saturday?"
+      },
+      "answers": [
+        "Что ты будешь делать в субботу?",
+        "Что ты будешь делать в эту субботу?"
+      ],
+      "hint": {
+        "tr": "будешь + делать.",
+        "en": "будешь + делать."
+      },
+      "why": {
+        "tr": "Genel plan → НСВ.",
+        "en": "General plan → imperfective."
+      }
+    }
+  ]
+}

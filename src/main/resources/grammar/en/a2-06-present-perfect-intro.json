@@ -1,0 +1,249 @@
+{
+  "id": "en.a2.present-perfect",
+  "level": "A2",
+  "title": {
+    "tr": "Present Perfect’e giriş: have done",
+    "ru": "Введение в Present Perfect: have done"
+  },
+  "goal": {
+    "tr": "Deneyimleri ve sonucu şimdi önemli olan olayları anlatın: I have been to London. She has lost her keys.",
+    "ru": "Говорить об опыте и событиях с результатом сейчас: I have been to London. She has lost her keys."
+  },
+  "explanation": {
+    "tr": [
+      "Present Perfect = have / has + fiilin 3. hâli (past participle). Düzenli fiillerde 3. hâl -ed ile biter (worked); düzensizlerin ayrı biçimi vardır: go → gone / been, see → seen, do → done, eat → eaten, lose → lost.",
+      "Zamanı belirtilmeyen hayat deneyimleri için kullanılır: Have you ever been to Japan? I have never eaten sushi. Ayrıca sonucu şimdi görülen yakın olaylar için: She has lost her keys (anahtarları hâlâ yok). just, already, yet sık kullanılır.",
+      "Belli bir geçmiş zaman (yesterday, last year, in 2020) varsa Present Perfect değil Past Simple kullanılır: I saw him yesterday (not: I have seen him yesterday)."
+    ],
+    "ru": [
+      "Present Perfect = have / has + третья форма глагола (причастие прошедшего времени). У правильных глаголов это -ed (worked); у неправильных — особая форма: go → gone / been, see → seen, do → done, eat → eaten, lose → lost.",
+      "Используется для жизненного опыта без указания времени: Have you ever been to Japan? I have never eaten sushi. А также для недавних событий с результатом сейчас: She has lost her keys (ключей до сих пор нет). Часто с just, already, yet.",
+      "Если указано конкретное прошлое время (yesterday, last year, in 2020), нужен Past Simple, а не Present Perfect: I saw him yesterday (а не I have seen him yesterday)."
+    ]
+  },
+  "pattern": {
+    "tr": "have / has + 3. hâl · ever, never, just, already, yet · belli zaman → Past Simple",
+    "ru": "have / has + 3-я форма · ever, never, just, already, yet · конкретное время → Past Simple"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Yalın",
+        "Past Simple",
+        "3. hâl"
+      ],
+      "ru": [
+        "Начальная форма",
+        "Past Simple",
+        "3-я форма"
+      ]
+    },
+    "rows": [
+      [
+        "work",
+        "worked",
+        "worked"
+      ],
+      [
+        "go",
+        "went",
+        "gone / been"
+      ],
+      [
+        "see",
+        "saw",
+        "seen"
+      ],
+      [
+        "eat",
+        "ate",
+        "eaten"
+      ],
+      [
+        "do",
+        "did",
+        "done"
+      ],
+      [
+        "lose",
+        "lost",
+        "lost"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I have been to London twice.",
+      "tr": "Londra’ya iki kez gittim.",
+      "ru": "Я был в Лондоне дважды."
+    },
+    {
+      "text": "Have you ever eaten sushi?",
+      "tr": "Hiç suşi yedin mi?",
+      "ru": "Ты когда-нибудь ел суши?"
+    },
+    {
+      "text": "She has lost her keys.",
+      "tr": "Anahtarlarını kaybetti.",
+      "ru": "Она потеряла ключи."
+    },
+    {
+      "text": "I have just finished my homework.",
+      "tr": "Ödevimi az önce bitirdim.",
+      "ru": "Я только что закончил домашнее задание."
+    },
+    {
+      "text": "We haven’t seen this film yet.",
+      "tr": "Bu filmi henüz izlemedik.",
+      "ru": "Мы ещё не смотрели этот фильм."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Zaman belirtilmiş mi? Hayır → Present Perfect.",
+      "Özneye göre have / has: she → has.",
+      "3. hâl: lose → lost: She has lost her keys."
+    ],
+    "ru": [
+      "Указано время? Нет → Present Perfect.",
+      "have / has по подлежащему: she → has.",
+      "3-я форма: lose → lost: She has lost her keys."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I have saw this film.",
+      "right": "I have seen this film.",
+      "tr": "have’den sonra 3. hâl gelir: seen.",
+      "ru": "После have нужна 3-я форма: seen."
+    },
+    {
+      "wrong": "She have finished.",
+      "right": "She has finished.",
+      "tr": "she ile has kullanılır.",
+      "ru": "С she используется has."
+    },
+    {
+      "wrong": "I have seen him yesterday.",
+      "right": "I saw him yesterday.",
+      "tr": "yesterday belli bir zaman → Past Simple.",
+      "ru": "yesterday — конкретное время → Past Simple."
+    }
+  ],
+  "summary": {
+    "tr": "have / has + 3. hâl: deneyim (ever, never) ve şimdiki sonuç (just, already, yet). Belli geçmiş zaman → Past Simple.",
+    "ru": "have / has + 3-я форма: опыт (ever, never) и результат сейчас (just, already, yet). Конкретное прошлое → Past Simple."
+  },
+  "requires": [
+    "en.a2.past-simple"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Have you ever ___ sushi?",
+      "options": [
+        "eaten",
+        "ate",
+        "eat"
+      ],
+      "answers": [
+        "eaten"
+      ],
+      "hint": {
+        "tr": "have’den sonra 3. hâl.",
+        "ru": "После have — 3-я форма."
+      },
+      "why": {
+        "tr": "eat → eaten.",
+        "ru": "eat → eaten."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "I ___ him yesterday.",
+      "options": [
+        "saw",
+        "have seen",
+        "seen"
+      ],
+      "answers": [
+        "saw"
+      ],
+      "hint": {
+        "tr": "yesterday belli bir zamandır.",
+        "ru": "yesterday — конкретное время."
+      },
+      "why": {
+        "tr": "Belli zaman → Past Simple: saw.",
+        "ru": "Конкретное время → Past Simple: saw."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "She ___ lost her keys.",
+      "cue": {
+        "tr": "have / has",
+        "ru": "have / has"
+      },
+      "answers": [
+        "has"
+      ],
+      "hint": {
+        "tr": "Özne she.",
+        "ru": "Подлежащее she."
+      },
+      "why": {
+        "tr": "she → has.",
+        "ru": "she → has."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "We haven't seen this film yet."
+      ],
+      "hint": {
+        "tr": "Özne, haven’t, 3. hâl, nesne, yet.",
+        "ru": "Подлежащее, haven’t, 3-я форма, объект, yet."
+      },
+      "why": {
+        "tr": "We + haven’t seen + this film + yet.",
+        "ru": "We + haven’t seen + this film + yet."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I have saw this film.",
+      "answers": [
+        "I have seen this film.",
+        "I've seen this film."
+      ],
+      "hint": {
+        "tr": "see’nin 3. hâli nedir?",
+        "ru": "Какая 3-я форма у see?"
+      },
+      "why": {
+        "tr": "see → seen.",
+        "ru": "see → seen."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Londra’ya hiç gittin mi?",
+        "ru": "Ты когда-нибудь был в Лондоне?"
+      },
+      "answers": [
+        "Have you ever been to London?"
+      ],
+      "hint": {
+        "tr": "Have you ever + been to …?",
+        "ru": "Have you ever + been to …?"
+      },
+      "why": {
+        "tr": "Deneyim → Present Perfect; gitmiş ve dönmüş → been.",
+        "ru": "Опыт → Present Perfect; съездил и вернулся → been."
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "tr.b1.reported-past",
+  "level": "B1",
+  "title": {
+    "en": "The heard or inferred past: -mış",
+    "ru": "Неочевидное прошедшее: -mış"
+  },
+  "goal": {
+    "en": "Tell what you heard, read or only see the result of: Ali gelmiş. Hava çok soğukmuş.",
+    "ru": "Рассказывать то, что вы услышали, прочитали или видите только по результату: Ali gelmiş. Hava çok soğukmuş."
+  },
+  "explanation": {
+    "en": [
+      "Turkish has two past tenses. -DI is used for what the speaker saw or knows for sure. -mIş is used for what the speaker heard from others, read, or concludes from a result: Ali gelmiş (Apparently Ali has come — his shoes are at the door).",
+      "-mIş has four-way harmony: gelmiş, yapmış, okumuş, görmüş. The personal endings are those of “to be”: -Im, -sIn, —, -Iz, -sInIz, -lAr: gelmişim, gelmişsin, gelmiş, gelmişiz, gelmişsiniz, gelmişler. The negative is -mAmIş: gelmemiş.",
+      "Fairy tales and stories about the far past use -mIş: Bir varmış, bir yokmuş (Once upon a time). After a noun or adjective -(y)mIş means “it turns out / they say it is”: Hava soğukmuş (It turns out the weather is cold)."
+    ],
+    "ru": [
+      "В турецком два прошедших времени. -DI — то, что говорящий видел сам или знает точно. -mIş — то, что он услышал, прочитал или понял по результату: Ali gelmiş (Похоже, Али пришёл — у двери его обувь).",
+      "У -mIş четырёхвариантная гармония: gelmiş, yapmış, okumuş, görmüş. Личные окончания — как у «быть»: -Im, -sIn, —, -Iz, -sInIz, -lAr: gelmişim, gelmişsin, gelmiş, gelmişiz, gelmişsiniz, gelmişler. Отрицание — -mAmIş: gelmemiş.",
+      "Сказки и рассказы о далёком прошлом используют -mIş: Bir varmış, bir yokmuş (Жили-были). После существительного или прилагательного -(y)mIş значит «оказывается / говорят»: Hava soğukmuş (Оказывается, на улице холодно)."
+    ]
+  },
+  "pattern": {
+    "en": "stem + -mIş + -Im / -sIn / — / -Iz / -sInIz / -lAr · noun / adjective + -(y)mIş",
+    "ru": "основа + -mIş + -Im / -sIn / — / -Iz / -sInIz / -lAr · сущ. / прил. + -(y)mIş"
+  },
+  "table": {
+    "columns": {
+      "en": [
+        "What you know",
+        "Tense",
+        "Sentence"
+      ],
+      "ru": [
+        "Откуда известно",
+        "Время",
+        "Предложение"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "en": "I saw it",
+          "ru": "видел сам"
+        },
+        "-DI",
+        "Ali dün geldi."
+      ],
+      [
+        {
+          "en": "I heard it",
+          "ru": "слышал от других"
+        },
+        "-mIş",
+        "Ali dün gelmiş."
+      ],
+      [
+        {
+          "en": "I see the result",
+          "ru": "вижу результат"
+        },
+        "-mIş",
+        "Yağmur yağmış, yerler ıslak."
+      ],
+      [
+        {
+          "en": "a story",
+          "ru": "сказка"
+        },
+        "-mIş",
+        "Bir varmış, bir yokmuş."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Ali İstanbul’a taşınmış.",
+      "en": "Ali has moved to Istanbul (I heard).",
+      "ru": "Говорят, Али переехал в Стамбул."
+    },
+    {
+      "text": "Gece kar yağmış.",
+      "en": "It snowed at night (I see the snow now).",
+      "ru": "Ночью, оказывается, выпал снег."
+    },
+    {
+      "text": "Bu film çok güzelmiş.",
+      "en": "They say this film is very good.",
+      "ru": "Говорят, этот фильм очень хороший."
+    },
+    {
+      "text": "Ben çocukken çok yaramazmışım.",
+      "en": "Apparently I was very naughty as a child.",
+      "ru": "Говорят, в детстве я был очень непослушным."
+    },
+    {
+      "text": "Toplantı iptal edilmemiş.",
+      "en": "The meeting has not been cancelled, it seems.",
+      "ru": "Оказывается, встречу не отменили."
+    }
+  ],
+  "steps": {
+    "en": [
+      "Ask yourself: did I see it, or do I know it from someone else or from a result?",
+      "If from someone else: stem + -mIş with four-way harmony: taşın + mış.",
+      "Add the ending if needed: onlar → taşınmışlar (they have moved, I heard)."
+    ],
+    "ru": [
+      "Спросите себя: я видел это сам или знаю от других / по результату?",
+      "Если от других: основа + -mIş с четырёхвариантной гармонией: taşın + mış.",
+      "Добавьте окончание, если нужно: onlar → taşınmışlar (они переехали, как я слышал)."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Ali gelmış.",
+      "right": "Ali gelmiş.",
+      "en": "gel has the front vowel e, so the suffix is -miş.",
+      "ru": "В gel гласная переднего ряда e, поэтому -miş."
+    },
+    {
+      "wrong": "Hava soğukmışmış.",
+      "right": "Hava soğukmuş.",
+      "en": "One -mIş is enough; its vowel follows u: -muş.",
+      "ru": "Достаточно одного -mIş; после u — -muş."
+    },
+    {
+      "wrong": "Ben dün okula gitmişim, gördüm.",
+      "right": "Ben dün okula gittim.",
+      "en": "For your own experience you know for sure, use -DI.",
+      "ru": "Для собственного опыта, который вы точно знаете, нужно -DI."
+    }
+  ],
+  "summary": {
+    "en": "-DI = I know it for sure. -mIş = I heard it, read it or see the result; also for tales. -mIş takes -Im, -sIn, —, -Iz, -sInIz, -lAr; negative -mAmIş.",
+    "ru": "-DI = знаю точно. -mIş = услышал, прочитал или вижу результат; также в сказках. -mIş + -Im, -sIn, —, -Iz, -sInIz, -lAr; отрицание -mAmIş."
+  },
+  "requires": [
+    "tr.a2.past"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Komşumdan duydum: Ali İstanbul’a taşın___.",
+      "options": [
+        "mış",
+        "miş",
+        "muş"
+      ],
+      "answers": [
+        "mış"
+      ],
+      "hint": {
+        "en": "Hearsay → -mIş; look at the last vowel of taşın-.",
+        "ru": "Сведения от других → -mIş; посмотрите на последнюю гласную taşın-."
+      },
+      "why": {
+        "en": "Information from someone else → -mIş; after ı the vowel is ı: taşınmış.",
+        "ru": "Информация от другого человека → -mIş; после ı гласная ı: taşınmış."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Bak, yerler ıslak. Gece yağmur yağ___.",
+      "options": [
+        "mış",
+        "acak",
+        "maz"
+      ],
+      "answers": [
+        "mış"
+      ],
+      "hint": {
+        "en": "Nobody saw the rain, only the wet ground.",
+        "ru": "Дождь никто не видел, видна только мокрая земля."
+      },
+      "why": {
+        "en": "A conclusion from a result in the past → -mIş: yağmış. -acak is future, -maz is the negative aorist.",
+        "ru": "Вывод по результату в прошлом → -mIş: yağmış. -acak — будущее, -maz — отрицание широкого времени."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Onlar yeni bir eve taşın___.",
+      "cue": {
+        "en": "(they have moved, I heard)",
+        "ru": "(они переехали, как я слышал)"
+      },
+      "answers": [
+        "mışlar"
+      ],
+      "hint": {
+        "en": "-mIş + the ending of onlar.",
+        "ru": "-mIş + окончание для onlar."
+      },
+      "why": {
+        "en": "taşın + mış + lar = taşınmışlar.",
+        "ru": "taşın + mış + lar = taşınmışlar."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Bu film çok güzelmiş."
+      ],
+      "hint": {
+        "en": "-mIş is attached to the adjective.",
+        "ru": "-mIş присоединяется к прилагательному."
+      },
+      "why": {
+        "en": "güzel + miş = they say it is beautiful.",
+        "ru": "güzel + miş = говорят, что хороший."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Ali gelmış.",
+      "answers": [
+        "Ali gelmiş."
+      ],
+      "hint": {
+        "en": "Check the vowel of the suffix.",
+        "ru": "Проверьте гласную в аффиксе."
+      },
+      "why": {
+        "en": "gel → front vowel → -miş.",
+        "ru": "gel → передний ряд → -miş."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "en": "It snowed at night (I see the snow now).",
+        "ru": "Ночью, оказывается, выпал снег."
+      },
+      "answers": [
+        "Gece kar yağmış."
+      ],
+      "hint": {
+        "en": "kar yağmak = to snow; gece = at night.",
+        "ru": "kar yağmak = идти (о снеге); gece = ночью."
+      },
+      "why": {
+        "en": "The speaker sees only the result → yağmış.",
+        "ru": "Говорящий видит только результат → yağmış."
+      }
+    }
+  ]
+}

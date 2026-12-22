@@ -1,0 +1,257 @@
+{
+  "id": "en.b2.narrative-tenses",
+  "level": "B2",
+  "title": {
+    "tr": "Hikâye anlatma zamanları ve Past Perfect",
+    "ru": "Времена повествования и Past Perfect"
+  },
+  "goal": {
+    "tr": "Geçmişteki olayları sırasıyla anlatın: When I arrived, the film had already started.",
+    "ru": "Рассказывать о прошлом в правильной последовательности: When I arrived, the film had already started."
+  },
+  "explanation": {
+    "tr": [
+      "Hikâyede ana olaylar Past Simple ile sırayla anlatılır, arka plan Past Continuous ile verilir: It was raining. I was walking home when I saw an old friend.",
+      "Past Perfect (had + 3. hâl), geçmişteki bir andan daha önce olan olayı gösterir: When I arrived, the film had already started (film benden önce başlamıştı). Karşılaştırın: When I arrived, the film started (geldim, sonra başladı).",
+      "Past Perfect Continuous (had been + -ing), geçmişteki bir ana kadar süren eylemi gösterir: She was tired because she had been working all day. by the time, before, after, already ile sık kullanılır."
+    ],
+    "ru": [
+      "В рассказе основные события идут в Past Simple, фон — в Past Continuous: It was raining. I was walking home when I saw an old friend.",
+      "Past Perfect (had + 3-я форма) показывает действие, случившееся раньше другого момента в прошлом: When I arrived, the film had already started (фильм начался до моего прихода). Сравните: When I arrived, the film started (я пришёл — и фильм начался).",
+      "Past Perfect Continuous (had been + -ing) — действие, которое длилось до момента в прошлом: She was tired because she had been working all day. Часто с by the time, before, after, already."
+    ]
+  },
+  "pattern": {
+    "tr": "ana olay: Past Simple · arka plan: Past Continuous · daha önce: had + 3. hâl · daha önce süren: had been + -ing",
+    "ru": "основное событие: Past Simple · фон: Past Continuous · раньше: had + 3-я форма · длилось до: had been + -ing"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Zaman",
+        "Görev",
+        "Örnek"
+      ],
+      "ru": [
+        "Время",
+        "Роль",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        "Past Simple",
+        {
+          "tr": "ana olaylar",
+          "ru": "основные события"
+        },
+        "I opened the door."
+      ],
+      [
+        "Past Continuous",
+        {
+          "tr": "arka plan",
+          "ru": "фон"
+        },
+        "It was raining."
+      ],
+      [
+        "Past Perfect",
+        {
+          "tr": "daha önceki olay",
+          "ru": "более раннее событие"
+        },
+        "The train had left."
+      ],
+      [
+        "Past Perfect Continuous",
+        {
+          "tr": "daha önce süren eylem",
+          "ru": "длилось до"
+        },
+        "She had been waiting for hours."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "When I arrived, the film had already started.",
+      "tr": "Vardığımda film çoktan başlamıştı.",
+      "ru": "Когда я пришёл, фильм уже начался."
+    },
+    {
+      "text": "It was raining and the wind was blowing.",
+      "tr": "Yağmur yağıyordu ve rüzgâr esiyordu.",
+      "ru": "Шёл дождь, дул ветер."
+    },
+    {
+      "text": "I realised that I had left my keys at work.",
+      "tr": "Anahtarlarımı işte unuttuğumu fark ettim.",
+      "ru": "Я понял, что оставил ключи на работе."
+    },
+    {
+      "text": "She was tired because she had been working all day.",
+      "tr": "Bütün gün çalıştığı için yorgundu.",
+      "ru": "Она устала, потому что весь день работала."
+    },
+    {
+      "text": "By the time we got to the station, the train had left.",
+      "tr": "İstasyona vardığımızda tren gitmişti.",
+      "ru": "К тому времени, как мы добрались до вокзала, поезд ушёл."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İki geçmiş olayı bulun: we got to the station, the train left.",
+      "Hangisi önce oldu? Tren gitti.",
+      "Önceki olay → Past Perfect: the train had left."
+    ],
+    "ru": [
+      "Найдите два события прошлого: we got to the station, the train left.",
+      "Что произошло раньше? Поезд ушёл.",
+      "Более раннее → Past Perfect: the train had left."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "When I arrived, the film already started.",
+      "right": "When I arrived, the film had already started.",
+      "tr": "Daha önceki olay → had started.",
+      "ru": "Более раннее событие → had started."
+    },
+    {
+      "wrong": "I realised I have left my keys.",
+      "right": "I realised I had left my keys.",
+      "tr": "Geçmişte daha önce → Past Perfect.",
+      "ru": "Раньше в прошлом → Past Perfect."
+    },
+    {
+      "wrong": "She was tired because she has been working.",
+      "right": "She was tired because she had been working.",
+      "tr": "Geçmişteki ana kadar süren → had been + -ing.",
+      "ru": "Длилось до момента в прошлом → had been + -ing."
+    }
+  ],
+  "summary": {
+    "tr": "Ana olay: Past Simple; arka plan: Past Continuous; daha önceki olay: had + 3. hâl; daha önce süren: had been + -ing.",
+    "ru": "Основное: Past Simple; фон: Past Continuous; более раннее: had + 3-я форма; длилось до: had been + -ing."
+  },
+  "requires": [
+    "en.b1.perfect-vs-past",
+    "en.a2.past-continuous"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "When I arrived, the film ___ already started.",
+      "options": [
+        "had",
+        "has",
+        "was"
+      ],
+      "answers": [
+        "had"
+      ],
+      "hint": {
+        "tr": "Film benden önce başladı.",
+        "ru": "Фильм начался до моего прихода."
+      },
+      "why": {
+        "tr": "Past Perfect: had started.",
+        "ru": "Past Perfect: had started."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "By the time we got to the station, the train ___.",
+      "options": [
+        "had left",
+        "left",
+        "has left"
+      ],
+      "answers": [
+        "had left"
+      ],
+      "hint": {
+        "tr": "Tren daha önce gitti.",
+        "ru": "Поезд ушёл раньше."
+      },
+      "why": {
+        "tr": "Önceki olay → had left.",
+        "ru": "Более раннее → had left."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "She was tired because she had ___ working all day.",
+      "cue": {
+        "tr": "süren eylem",
+        "ru": "длительное действие"
+      },
+      "answers": [
+        "been"
+      ],
+      "hint": {
+        "tr": "had + ? + -ing.",
+        "ru": "had + ? + -ing."
+      },
+      "why": {
+        "tr": "had been working.",
+        "ru": "had been working."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "I realised that I had left my keys at work."
+      ],
+      "hint": {
+        "tr": "Ana olay, that, daha önceki olay.",
+        "ru": "Основное событие, that, более раннее."
+      },
+      "why": {
+        "tr": "I realised + that + I had left + my keys + at work.",
+        "ru": "I realised + that + I had left + my keys + at work."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I realised I have left my keys at work.",
+      "answers": [
+        "I realised I had left my keys at work.",
+        "I realised that I had left my keys at work.",
+        "I realized I had left my keys at work.",
+        "I realized that I had left my keys at work."
+      ],
+      "hint": {
+        "tr": "Geçmişte daha önceki olay.",
+        "ru": "Более раннее событие в прошлом."
+      },
+      "why": {
+        "tr": "had left.",
+        "ru": "had left."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Vardığımda film çoktan başlamıştı.",
+        "ru": "Когда я пришёл, фильм уже начался."
+      },
+      "answers": [
+        "When I arrived, the film had already started.",
+        "When I arrived, the film had already begun.",
+        "The film had already started when I arrived.",
+        "The film had already begun when I arrived."
+      ],
+      "hint": {
+        "tr": "arrived + had already started.",
+        "ru": "arrived + had already started."
+      },
+      "why": {
+        "tr": "Önceki olay → Past Perfect.",
+        "ru": "Более раннее → Past Perfect."
+      }
+    }
+  ]
+}

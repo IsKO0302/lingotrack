@@ -1,0 +1,261 @@
+{
+  "id": "en.b1.relative-clauses",
+  "level": "B1",
+  "title": {
+    "tr": "İlgi cümlecikleri: who, which, that, where",
+    "ru": "Определительные придаточные: who, which, that, where"
+  },
+  "goal": {
+    "tr": "İsimleri cümlecikle tanımlayın: The woman who lives next door is a doctor. This is the book that I bought.",
+    "ru": "Описывать существительные придаточными: The woman who lives next door is a doctor. This is the book that I bought."
+  },
+  "explanation": {
+    "tr": [
+      "İngilizcede ilgi cümleciği ismin arkasından gelir (Türkçede önüne gelir: yan dairede oturan kadın → the woman who lives next door). who insanlar için, which eşya ve hayvanlar için, that her ikisi için kullanılır.",
+      "where yer, whose iyelik bildirir: the town where I was born, the man whose car was stolen. İlgi zamiri cümleciğin nesnesiyse atılabilir: The book (that) I bought is great. Özne ise atılamaz: The man who called you (who gerekli).",
+      "Virgülle ayrılan (ek bilgi veren) cümleciklerde that kullanılmaz ve zamir atılamaz: My brother, who lives in Bursa, is a teacher."
+    ],
+    "ru": [
+      "Определительное придаточное идёт после существительного и вводится словом who (для людей), which (для предметов и животных) или that (для обоих) — как русское «который»: the woman who lives next door (женщина, которая живёт по соседству).",
+      "where — для места, whose — для принадлежности: the town where I was born, the man whose car was stolen. Если относительное слово — дополнение в придаточном, его можно опустить: The book (that) I bought is great. Если подлежащее — нельзя: The man who called you.",
+      "В придаточных с запятыми (дополнительная информация) that не используется, а относительное слово нельзя опустить: My brother, who lives in Bursa, is a teacher."
+    ]
+  },
+  "pattern": {
+    "tr": "isim + who / which / that / where / whose + cümlecik",
+    "ru": "сущ. + who / which / that / where / whose + придаточное"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Sözcük",
+        "Ne için",
+        "Örnek"
+      ],
+      "ru": [
+        "Слово",
+        "Для чего",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        "who",
+        {
+          "tr": "insanlar",
+          "ru": "люди"
+        },
+        "the girl who sings"
+      ],
+      [
+        "which",
+        {
+          "tr": "eşya, hayvan",
+          "ru": "предметы, животные"
+        },
+        "the car which I bought"
+      ],
+      [
+        "that",
+        {
+          "tr": "ikisi de",
+          "ru": "и то, и другое"
+        },
+        "the film that we saw"
+      ],
+      [
+        "where",
+        {
+          "tr": "yer",
+          "ru": "место"
+        },
+        "the city where I live"
+      ],
+      [
+        "whose",
+        {
+          "tr": "iyelik",
+          "ru": "принадлежность"
+        },
+        "the man whose dog barks"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "The woman who lives next door is a doctor.",
+      "tr": "Yan dairede oturan kadın doktordur.",
+      "ru": "Женщина, которая живёт по соседству, — врач."
+    },
+    {
+      "text": "This is the book that I bought yesterday.",
+      "tr": "Bu dün aldığım kitap.",
+      "ru": "Это книга, которую я купил вчера."
+    },
+    {
+      "text": "That’s the restaurant where we met.",
+      "tr": "Burası tanıştığımız restoran.",
+      "ru": "Это ресторан, где мы познакомились."
+    },
+    {
+      "text": "I have a friend whose father is a pilot.",
+      "tr": "Babası pilot olan bir arkadaşım var.",
+      "ru": "У меня есть друг, чей отец — пилот."
+    },
+    {
+      "text": "My sister, who lives in Bursa, is a teacher.",
+      "tr": "Bursa’da yaşayan kız kardeşim öğretmendir.",
+      "ru": "Моя сестра, которая живёт в Бурсе, — учитель."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Tanımlanan ismi bulun: the city (yer).",
+      "Yer → where.",
+      "Cümleciği arkasına koyun: the city where I was born."
+    ],
+    "ru": [
+      "Найдите определяемое слово: the city (место).",
+      "Место → where.",
+      "Поставьте придаточное после него: the city where I was born."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "The man which called you is my uncle.",
+      "right": "The man who called you is my uncle.",
+      "tr": "İnsanlar için who.",
+      "ru": "Для людей — who."
+    },
+    {
+      "wrong": "The book who I read was boring.",
+      "right": "The book that I read was boring.",
+      "tr": "Eşya için which / that.",
+      "ru": "Для предметов — which / that."
+    },
+    {
+      "wrong": "My father, that is a doctor, works a lot.",
+      "right": "My father, who is a doctor, works a lot.",
+      "tr": "Virgüllü cümlecikte that kullanılmaz.",
+      "ru": "В придаточном с запятыми that не используется."
+    }
+  ],
+  "summary": {
+    "tr": "who insan, which eşya, that ikisi, where yer, whose iyelik. Nesne ise zamir atılabilir. Virgüllü cümlecikte that yok.",
+    "ru": "who — люди, which — предметы, that — оба, where — место, whose — чей. Если дополнение — слово можно опустить. С запятыми — без that."
+  },
+  "requires": [
+    "en.b1.passive"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "The woman ___ lives next door is a doctor.",
+      "options": [
+        "who",
+        "which",
+        "where"
+      ],
+      "answers": [
+        "who"
+      ],
+      "hint": {
+        "tr": "Kadın bir insandır.",
+        "ru": "Женщина — человек."
+      },
+      "why": {
+        "tr": "İnsan → who.",
+        "ru": "Человек → who."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "That’s the restaurant ___ we met.",
+      "options": [
+        "where",
+        "who",
+        "whose"
+      ],
+      "answers": [
+        "where"
+      ],
+      "hint": {
+        "tr": "Restoran bir yerdir.",
+        "ru": "Ресторан — место."
+      },
+      "why": {
+        "tr": "Yer → where.",
+        "ru": "Место → where."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "I have a friend ___ father is a pilot.",
+      "cue": {
+        "tr": "onun babası",
+        "ru": "чей отец"
+      },
+      "answers": [
+        "whose"
+      ],
+      "hint": {
+        "tr": "İyelik.",
+        "ru": "Принадлежность."
+      },
+      "why": {
+        "tr": "whose father.",
+        "ru": "whose father."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "This is the book that I bought yesterday."
+      ],
+      "hint": {
+        "tr": "İsim, that, cümlecik.",
+        "ru": "Существительное, that, придаточное."
+      },
+      "why": {
+        "tr": "This is + the book + that I bought + yesterday.",
+        "ru": "This is + the book + that I bought + yesterday."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "The man which called you is my uncle.",
+      "answers": [
+        "The man who called you is my uncle.",
+        "The man that called you is my uncle."
+      ],
+      "hint": {
+        "tr": "İnsan için hangi sözcük?",
+        "ru": "Какое слово для человека?"
+      },
+      "why": {
+        "tr": "who / that.",
+        "ru": "who / that."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Doğduğum şehir çok güzel.",
+        "ru": "Город, где я родился, очень красивый."
+      },
+      "answers": [
+        "The city where I was born is very beautiful.",
+        "The city I was born in is very beautiful.",
+        "The town where I was born is very beautiful."
+      ],
+      "hint": {
+        "tr": "the city + where + I was born.",
+        "ru": "the city + where + I was born."
+      },
+      "why": {
+        "tr": "Yer → where.",
+        "ru": "Место → where."
+      }
+    }
+  ]
+}

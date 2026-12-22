@@ -1,0 +1,251 @@
+{
+  "id": "en.a1.present-continuous",
+  "level": "A1",
+  "title": {
+    "tr": "Şimdiki zaman: Present Continuous",
+    "ru": "Настоящее длительное: Present Continuous"
+  },
+  "goal": {
+    "tr": "Şu anda olanları anlatın: I am reading now. They are playing football.",
+    "ru": "Рассказывать о том, что происходит сейчас: I am reading now. They are playing football."
+  },
+  "explanation": {
+    "tr": [
+      "Present Continuous, konuşma anında veya bu günlerde süren eylemler için kullanılır: Look! It is raining. I am studying for an exam this week. Yapı: am / is / are + fiil-ing.",
+      "-ing yazımı: sessiz -e düşer: make → making; tek heceli ünlü + ünsüz ile biten fiilde son ünsüz ikilenir: sit → sitting, run → running; -ie → -ying: lie → lying.",
+      "Present Simple ile karşılaştırın: I work in a bank (her zaman) — I am working at home today (bugün). know, like, want, understand gibi durum fiilleri genelde -ing almaz: I know him (not: I am knowing)."
+    ],
+    "ru": [
+      "Present Continuous описывает действие, которое идёт в момент речи или в этот период: Look! It is raining. I am studying for an exam this week. Строение: am / is / are + глагол-ing.",
+      "Правописание -ing: немая -e выпадает: make → making; в односложном глаголе на гласную + согласную согласная удваивается: sit → sitting, run → running; -ie → -ying: lie → lying.",
+      "Сравните с Present Simple: I work in a bank (всегда) — I am working at home today (сегодня). Глаголы состояния know, like, want, understand обычно не используются с -ing: I know him (а не I am knowing)."
+    ]
+  },
+  "pattern": {
+    "tr": "özne + am / is / are + fiil-ing · olumsuz: + not · soru: Am / Is / Are + özne + fiil-ing?",
+    "ru": "подлежащее + am / is / are + глагол-ing · отрицание: + not · вопрос: Am / Is / Are + подлежащее + глагол-ing?"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Fiil",
+        "-ing",
+        "Kural"
+      ],
+      "ru": [
+        "Глагол",
+        "-ing",
+        "Правило"
+      ]
+    },
+    "rows": [
+      [
+        "read",
+        "reading",
+        {
+          "tr": "+ ing",
+          "ru": "+ ing"
+        }
+      ],
+      [
+        "make",
+        "making",
+        {
+          "tr": "-e düşer",
+          "ru": "-e выпадает"
+        }
+      ],
+      [
+        "sit",
+        "sitting",
+        {
+          "tr": "son ünsüz ikilenir",
+          "ru": "согласная удваивается"
+        }
+      ],
+      [
+        "lie",
+        "lying",
+        {
+          "tr": "ie → y",
+          "ru": "ie → y"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I am reading a book now.",
+      "tr": "Şu anda kitap okuyorum.",
+      "ru": "Сейчас я читаю книгу."
+    },
+    {
+      "text": "Look! It is raining.",
+      "tr": "Bak! Yağmur yağıyor.",
+      "ru": "Смотри! Идёт дождь."
+    },
+    {
+      "text": "They are playing football in the park.",
+      "tr": "Parkta futbol oynuyorlar.",
+      "ru": "Они играют в футбол в парке."
+    },
+    {
+      "text": "She isn’t working today.",
+      "tr": "O bugün çalışmıyor.",
+      "ru": "Она сегодня не работает."
+    },
+    {
+      "text": "What are you doing?",
+      "tr": "Ne yapıyorsun?",
+      "ru": "Что ты делаешь?"
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Eylem şu anda mı oluyor? Evet → Present Continuous.",
+      "Özneye göre be: they → are.",
+      "Fiile -ing ekleyin: play → playing: They are playing."
+    ],
+    "ru": [
+      "Действие идёт сейчас? Да → Present Continuous.",
+      "Глагол be по подлежащему: they → are.",
+      "Добавьте -ing: play → playing: They are playing."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I reading now.",
+      "right": "I am reading now.",
+      "tr": "be fiili (am) düşürülmez.",
+      "ru": "Нельзя пропускать am."
+    },
+    {
+      "wrong": "She is siting on the chair.",
+      "right": "She is sitting on the chair.",
+      "tr": "sit → sitting: son ünsüz ikilenir.",
+      "ru": "sit → sitting: согласная удваивается."
+    },
+    {
+      "wrong": "I am knowing the answer.",
+      "right": "I know the answer.",
+      "tr": "know bir durum fiilidir, -ing almaz.",
+      "ru": "know — глагол состояния, без -ing."
+    }
+  ],
+  "summary": {
+    "tr": "Şimdi / bu günlerde: am / is / are + -ing. Durum fiilleri (know, like, want) -ing almaz.",
+    "ru": "Сейчас / в этот период: am / is / are + -ing. Глаголы состояния (know, like, want) без -ing."
+  },
+  "requires": [
+    "en.a1.present-simple"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Look! It ___.",
+      "options": [
+        "is raining",
+        "rains",
+        "raining"
+      ],
+      "answers": [
+        "is raining"
+      ],
+      "hint": {
+        "tr": "“Bak!” → şu anda oluyor.",
+        "ru": "«Смотри!» → происходит сейчас."
+      },
+      "why": {
+        "tr": "Şu an → is + raining.",
+        "ru": "Сейчас → is + raining."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "I ___ the answer.",
+      "options": [
+        "know",
+        "am knowing",
+        "knowing"
+      ],
+      "answers": [
+        "know"
+      ],
+      "hint": {
+        "tr": "know bir durum fiilidir.",
+        "ru": "know — глагол состояния."
+      },
+      "why": {
+        "tr": "Durum fiili → Present Simple: I know.",
+        "ru": "Глагол состояния → Present Simple: I know."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "She is ___ on the chair.",
+      "cue": {
+        "tr": "sit, -ing",
+        "ru": "sit, -ing"
+      },
+      "answers": [
+        "sitting"
+      ],
+      "hint": {
+        "tr": "Tek heceli, ünlü + ünsüz.",
+        "ru": "Односложный, гласная + согласная."
+      },
+      "why": {
+        "tr": "sit → sitting.",
+        "ru": "sit → sitting."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "They are playing football in the park."
+      ],
+      "hint": {
+        "tr": "Özne, are, fiil-ing, nesne, yer.",
+        "ru": "Подлежащее, are, глагол-ing, объект, место."
+      },
+      "why": {
+        "tr": "They + are playing + football + in the park.",
+        "ru": "They + are playing + football + in the park."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I reading a book now.",
+      "answers": [
+        "I am reading a book now.",
+        "I'm reading a book now."
+      ],
+      "hint": {
+        "tr": "Ne eksik?",
+        "ru": "Чего не хватает?"
+      },
+      "why": {
+        "tr": "am + reading.",
+        "ru": "am + reading."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Ne yapıyorsun?",
+        "ru": "Что ты делаешь?"
+      },
+      "answers": [
+        "What are you doing?"
+      ],
+      "hint": {
+        "tr": "What + are + you + doing?",
+        "ru": "What + are + you + doing?"
+      },
+      "why": {
+        "tr": "Soruda be fiili özneden önce gelir.",
+        "ru": "В вопросе be стоит перед подлежащим."
+      }
+    }
+  ]
+}

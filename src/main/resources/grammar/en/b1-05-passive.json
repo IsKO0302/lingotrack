@@ -1,0 +1,246 @@
+{
+  "id": "en.b1.passive",
+  "level": "B1",
+  "title": {
+    "tr": "Edilgen çatı: The Passive",
+    "ru": "Страдательный залог: The Passive"
+  },
+  "goal": {
+    "tr": "Eylemi yapanı değil, eylemi vurgulayın: English is spoken here. The bridge was built in 1973.",
+    "ru": "Делать акцент на действии, а не на исполнителе: English is spoken here. The bridge was built in 1973."
+  },
+  "explanation": {
+    "tr": [
+      "Edilgen çatı be + 3. hâl ile kurulur. Zamanı be fiili gösterir: English is spoken (Present Simple), The house was built (Past Simple), The road is being repaired (Present Continuous), The letter has been sent (Present Perfect), It will be finished (Future).",
+      "Yapan kişi bilinmiyorsa, önemli değilse veya belliyse edilgen kullanılır: My bike was stolen. Yapanı söylemek gerekirse by kullanılır: The novel was written by Orhan Pamuk.",
+      "Etken cümlenin nesnesi edilgen cümlenin öznesi olur: They make cars in this factory → Cars are made in this factory. Olumsuz ve soru be ile kurulur: The room wasn’t cleaned. Where was this photo taken?"
+    ],
+    "ru": [
+      "Страдательный залог строится как be + 3-я форма. Время показывает глагол be: English is spoken (Present Simple), The house was built (Past Simple), The road is being repaired (Present Continuous), The letter has been sent (Present Perfect), It will be finished (Future).",
+      "Пассив используется, когда исполнитель неизвестен, неважен или очевиден: My bike was stolen. Если исполнителя нужно назвать, используется by: The novel was written by Orhan Pamuk.",
+      "Дополнение активного предложения становится подлежащим пассивного: They make cars in this factory → Cars are made in this factory. Отрицание и вопрос строятся с be: The room wasn’t cleaned. Where was this photo taken?"
+    ]
+  },
+  "pattern": {
+    "tr": "özne + be (zamana göre) + 3. hâl (+ by + yapan)",
+    "ru": "подлежащее + be (в нужном времени) + 3-я форма (+ by + исполнитель)"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Zaman",
+        "Etken",
+        "Edilgen"
+      ],
+      "ru": [
+        "Время",
+        "Действительный",
+        "Страдательный"
+      ]
+    },
+    "rows": [
+      [
+        "Present Simple",
+        "They make cars.",
+        "Cars are made."
+      ],
+      [
+        "Past Simple",
+        "They built the bridge.",
+        "The bridge was built."
+      ],
+      [
+        "Present Continuous",
+        "They are repairing the road.",
+        "The road is being repaired."
+      ],
+      [
+        "Present Perfect",
+        "They have sent the letter.",
+        "The letter has been sent."
+      ],
+      [
+        "will",
+        "They will finish it.",
+        "It will be finished."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "English is spoken all over the world.",
+      "tr": "İngilizce dünyanın her yerinde konuşulur.",
+      "ru": "На английском говорят во всём мире."
+    },
+    {
+      "text": "This bridge was built in 1973.",
+      "tr": "Bu köprü 1973’te yapıldı.",
+      "ru": "Этот мост построен в 1973 году."
+    },
+    {
+      "text": "My bike was stolen last night.",
+      "tr": "Bisikletim dün gece çalındı.",
+      "ru": "Вчера вечером у меня украли велосипед."
+    },
+    {
+      "text": "The road is being repaired.",
+      "tr": "Yol onarılıyor.",
+      "ru": "Дорогу ремонтируют."
+    },
+    {
+      "text": "The novel was written by Orhan Pamuk.",
+      "tr": "Roman Orhan Pamuk tarafından yazıldı.",
+      "ru": "Роман написал Орхан Памук."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Nesneyi özne yapın: the window.",
+      "Zamana uygun be: Past Simple → was.",
+      "3. hâl: break → broken: The window was broken."
+    ],
+    "ru": [
+      "Сделайте дополнение подлежащим: the window.",
+      "be в нужном времени: Past Simple → was.",
+      "3-я форма: break → broken: The window was broken."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "The bridge built in 1973.",
+      "right": "The bridge was built in 1973.",
+      "tr": "Edilgen çatıda be gerekir.",
+      "ru": "В пассиве нужен be."
+    },
+    {
+      "wrong": "English is speaking here.",
+      "right": "English is spoken here.",
+      "tr": "Edilgende 3. hâl kullanılır.",
+      "ru": "В пассиве нужна 3-я форма."
+    },
+    {
+      "wrong": "The book was written from Pamuk.",
+      "right": "The book was written by Pamuk.",
+      "tr": "Yapan by ile verilir.",
+      "ru": "Исполнитель вводится через by."
+    }
+  ],
+  "summary": {
+    "tr": "Edilgen = be + 3. hâl; zaman be’de. Yapan: by. Yapan önemsiz veya bilinmiyorsa kullanılır.",
+    "ru": "Пассив = be + 3-я форма; время — в be. Исполнитель: by. Используется, когда исполнитель неважен или неизвестен."
+  },
+  "requires": [
+    "en.a2.present-perfect"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "This bridge ___ in 1973.",
+      "options": [
+        "was built",
+        "built",
+        "is building"
+      ],
+      "answers": [
+        "was built"
+      ],
+      "hint": {
+        "tr": "Köprü kendisi yapmadı.",
+        "ru": "Мост сам себя не строил."
+      },
+      "why": {
+        "tr": "Edilgen geçmiş: was built.",
+        "ru": "Пассив в прошлом: was built."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "English ___ all over the world.",
+      "options": [
+        "is spoken",
+        "speaks",
+        "is speaking"
+      ],
+      "answers": [
+        "is spoken"
+      ],
+      "hint": {
+        "tr": "Dil konuşulur.",
+        "ru": "На языке говорят."
+      },
+      "why": {
+        "tr": "Present Simple edilgen: is spoken.",
+        "ru": "Пассив Present Simple: is spoken."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "The road is ___ repaired.",
+      "cue": {
+        "tr": "şu anda",
+        "ru": "сейчас"
+      },
+      "answers": [
+        "being"
+      ],
+      "hint": {
+        "tr": "Present Continuous edilgen.",
+        "ru": "Пассив Present Continuous."
+      },
+      "why": {
+        "tr": "is being repaired.",
+        "ru": "is being repaired."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "The novel was written by Orhan Pamuk."
+      ],
+      "hint": {
+        "tr": "Özne, was + 3. hâl, by + yapan.",
+        "ru": "Подлежащее, was + 3-я форма, by + исполнитель."
+      },
+      "why": {
+        "tr": "The novel + was written + by Orhan Pamuk.",
+        "ru": "The novel + was written + by Orhan Pamuk."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "English is speaking here.",
+      "answers": [
+        "English is spoken here."
+      ],
+      "hint": {
+        "tr": "Dil kendisi konuşmaz.",
+        "ru": "Язык сам не говорит."
+      },
+      "why": {
+        "tr": "Edilgen → spoken.",
+        "ru": "Пассив → spoken."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bisikletim dün gece çalındı.",
+        "ru": "Вчера вечером у меня украли велосипед."
+      },
+      "answers": [
+        "My bike was stolen last night.",
+        "My bicycle was stolen last night.",
+        "Last night my bike was stolen.",
+        "Last night my bicycle was stolen."
+      ],
+      "hint": {
+        "tr": "steal → stolen.",
+        "ru": "steal → stolen."
+      },
+      "why": {
+        "tr": "Yapan bilinmiyor → edilgen.",
+        "ru": "Исполнитель неизвестен → пассив."
+      }
+    }
+  ]
+}

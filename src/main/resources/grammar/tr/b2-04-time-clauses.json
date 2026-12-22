@@ -1,0 +1,67 @@
+{
+  "id": "tr.b2.time-clauses",
+  "level": "B2",
+  "title": {"en": "Time clauses: -dıkça, -alı, -ana kadar, -madan", "ru": "Придаточные времени: -dıkça, -alı, -ana kadar, -madan"},
+  "goal": {"en": "Link actions in time: Okudukça öğreniyorum. Geleli iki yıl oldu. Sen gelene kadar bekledim. Yemeden çıktı.", "ru": "Связывать действия во времени: Okudukça öğreniyorum. Geleli iki yıl oldu. Sen gelene kadar bekledim. Yemeden çıktı."},
+  "explanation": {
+    "en": [
+      "-DIkçA means “the more / whenever”: Okudukça öğreniyorum (The more I read, the more I learn). Seni gördükçe mutlu oluyorum (Whenever I see you, I’m happy). It has four-way harmony and t after voiceless consonants.",
+      "-(y)AlI means “since” and is usually followed by a length of time + oldu: Türkiye’ye geleli iki yıl oldu (It has been two years since I came to Turkey). -(y)AnA kadar means “until”: Sen gelene kadar bekledim (I waited until you came).",
+      "-mAdAn means “without doing / before doing”: Kahvaltı yapmadan evden çıktı (He left home without having breakfast). Yatmadan önce dişlerini fırçala (Brush your teeth before going to bed): -mAdAn önce = before."
+    ],
+    "ru": [
+      "-DIkçA значит «чем больше / всякий раз, когда»: Okudukça öğreniyorum (Чем больше читаю, тем больше узнаю). Seni gördükçe mutlu oluyorum (Каждый раз, когда тебя вижу, я счастлив). Четырёхвариантная гармония и t после глухих.",
+      "-(y)AlI значит «с тех пор как», обычно далее идёт срок + oldu: Türkiye’ye geleli iki yıl oldu (Прошло два года с тех пор, как я приехал в Турцию). -(y)AnA kadar значит «пока не / до тех пор, пока»: Sen gelene kadar bekledim (Я ждал, пока ты не пришёл).",
+      "-mAdAn значит «не сделав / до того как»: Kahvaltı yapmadan evden çıktı (Он вышел из дома, не позавтракав). Yatmadan önce dişlerini fırçala (Перед сном почисти зубы): -mAdAn önce = перед тем как."
+    ]
+  },
+  "pattern": {"en": "-DIkçA = the more · -(y)AlI + time + oldu = since · -(y)AnA kadar = until · -mAdAn (önce) = without / before", "ru": "-DIkçA = чем больше · -(y)AlI + срок + oldu = с тех пор как · -(y)AnA kadar = пока не · -mAdAn (önce) = не сделав / перед тем как"},
+  "table": {
+    "columns": {"en": ["Suffix", "Meaning", "Example"], "ru": ["Аффикс", "Значение", "Пример"]},
+    "rows": [
+      ["-DIkçA", {"en": "the more, whenever", "ru": "чем больше, всякий раз"}, "Okudukça öğreniyorum."],
+      ["-(y)AlI", {"en": "since", "ru": "с тех пор как"}, "Taşınalı bir ay oldu."],
+      ["-(y)AnA kadar", {"en": "until", "ru": "пока не, до"}, "Akşam olana kadar çalıştık."],
+      ["-mAdAn", {"en": "without", "ru": "не сделав"}, "Sormadan aldı."],
+      ["-mAdAn önce", {"en": "before", "ru": "перед тем как"}, "Yatmadan önce kitap okurum."]
+    ]
+  },
+  "examples": [
+    {"text": "Türkçe konuştukça daha rahat oluyorum.", "en": "The more I speak Turkish, the more relaxed I feel.", "ru": "Чем больше я говорю по-турецки, тем свободнее себя чувствую."},
+    {"text": "İstanbul’a taşınalı üç yıl oldu.", "en": "It has been three years since we moved to Istanbul.", "ru": "Прошло три года с тех пор, как мы переехали в Стамбул."},
+    {"text": "Sen gelene kadar burada bekleyeceğim.", "en": "I will wait here until you come.", "ru": "Я буду ждать здесь, пока ты не придёшь."},
+    {"text": "Kahvaltı yapmadan evden çıktı.", "en": "He left home without having breakfast.", "ru": "Он вышел из дома, не позавтракав."},
+    {"text": "Yatmadan önce dişlerini fırçala.", "en": "Brush your teeth before going to bed.", "ru": "Перед сном почисти зубы."}
+  ],
+  "steps": {
+    "en": ["Decide the relation: “without” → -mAdAn.", "Add it to the stem with two-way harmony: sor + madan.", "Put the main clause after it: Sormadan aldı (He took it without asking)."],
+    "ru": ["Определите отношение: «не сделав» → -mAdAn.", "Добавьте к основе с двухвариантной гармонией: sor + madan.", "Затем главное предложение: Sormadan aldı (Взял, не спросив)."]
+  },
+  "mistakes": [
+    {"wrong": "Sen geldiğe kadar bekledim.", "right": "Sen gelene kadar bekledim.", "en": "“Until” is -(y)AnA kadar.", "ru": "«Пока не» — это -(y)AnA kadar."},
+    {"wrong": "Yatmadan sonra kitap okurum.", "right": "Yatmadan önce kitap okurum.", "en": "-mAdAn combines with önce (before), not sonra.", "ru": "-mAdAn сочетается с önce (перед), а не с sonra."},
+    {"wrong": "Okudukca öğreniyorum.", "right": "Okudukça öğreniyorum.", "en": "The suffix is -çA with ç.", "ru": "Аффикс пишется через ç: -çA."}
+  ],
+  "summary": {"en": "-dıkça = the more / whenever; -alı … oldu = since; -ana kadar = until; -madan = without; -madan önce = before.", "ru": "-dıkça = чем больше / всякий раз; -alı … oldu = с тех пор как; -ana kadar = пока не; -madan = не сделав; -madan önce = перед тем как."},
+  "requires": ["tr.b1.converbs"],
+  "exercises": [
+    {"type": "choice", "text": "İstanbul’a taşın___ üç yıl oldu.", "options": ["alı", "madan", "dıkça"], "answers": ["alı"],
+     "hint": {"en": "“since” + a length of time + oldu.", "ru": "«с тех пор как» + срок + oldu."},
+     "why": {"en": "-(y)AlI + üç yıl oldu: taşınalı.", "ru": "-(y)AlI + üç yıl oldu: taşınalı."}},
+    {"type": "choice", "text": "Kahvaltı yap___ evden çıktı.", "options": ["madan", "alı", "tıkça"], "answers": ["madan"],
+     "hint": {"en": "He did not have breakfast.", "ru": "Он не позавтракал."},
+     "why": {"en": "“without doing” → -mAdAn: yapmadan.", "ru": "«не сделав» → -mAdAn: yapmadan."}},
+    {"type": "fill", "text": "Sen gel___ kadar burada bekleyeceğim.", "cue": {"en": "(until you come)", "ru": "(пока ты не придёшь)"}, "answers": ["ene"],
+     "hint": {"en": "-(y)An + dative + kadar.", "ru": "-(y)An + дательный + kadar."},
+     "why": {"en": "gel + en + e kadar = gelene kadar.", "ru": "gel + en + e kadar = gelene kadar."}},
+    {"type": "build", "answers": ["Türkçe konuştukça daha rahat oluyorum."],
+     "hint": {"en": "“The more I speak Turkish” comes first.", "ru": "Сначала «чем больше говорю по-турецки»."},
+     "why": {"en": "konuş + tuk + ça = the more I speak.", "ru": "konuş + tuk + ça = чем больше говорю."}},
+    {"type": "correct", "text": "Yatmadan sonra kitap okurum.", "answers": ["Yatmadan önce kitap okurum."],
+     "hint": {"en": "-mAdAn + which word means “before”?", "ru": "-mAdAn + какое слово значит «перед»?"},
+     "why": {"en": "-mAdAn önce = before doing.", "ru": "-mAdAn önce = перед тем как."}},
+    {"type": "translate", "source": {"en": "He took it without asking.", "ru": "Он взял, не спросив."}, "answers": ["Sormadan aldı.", "O sormadan aldı."],
+     "hint": {"en": "sormak = to ask; almak = to take.", "ru": "sormak = спрашивать; almak = брать."},
+     "why": {"en": "sor + madan = without asking; aldı = he took.", "ru": "sor + madan = не спросив; aldı = взял."}}
+  ]
+}

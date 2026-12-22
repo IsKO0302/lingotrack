@@ -1,0 +1,128 @@
+image	topic	type	part_of_speech	level	term	ipa	pronunciation	translation_tr	translation_ru	example	example_tr	example_ru	note_tr	note_ru
+toothbrush	everyday-life	WORD	NOUN	A2	toothbrush	ˈtuːθbrʌʃ	TUUT-braş	diş fırçası	зубная щётка	I need a new [toothbrush].	Yeni bir diş fırçasına ihtiyacım var.	Мне нужна новая зубная щётка.		
+shower	everyday-life	WORD	NOUN	A1	shower	ˈʃaʊər	ŞAU-ır	duş	душ	I take a [shower] every morning.	Her sabah duş alırım.	Я принимаю душ каждое утро.		
+recycle	everyday-life	WORD	VERB	B1	recycle	ˌriːˈsaɪkəl	rii-SAY-kıl	geri dönüştürmek	перерабатывать; сдавать на переработку	We [recycle] paper and glass.	Kâğıdı ve camı geri dönüştürüyoruz.	Мы сдаём на переработку бумагу и стекло.		
+laundry	everyday-life	WORD	NOUN	B1	laundry	ˈlɔːndri	LOON-dri	çamaşır	стирка; бельё	I do the [laundry] on Sundays.	Pazar günleri çamaşır yıkarım.	По воскресеньям я занимаюсь стиркой.	do the laundry: çamaşır yıkamak.	do the laundry – стирать бельё.
+scissors	everyday-life	WORD	NOUN	A2	scissors	ˈsɪzərz	Sİ-zırz	makas	ножницы	Be careful with the [scissors].	Makasla dikkatli ol.	Осторожно с ножницами.	Her zaman çoğuldur: The scissors are sharp. Tek bir makas: a pair of scissors.	Всегда множественное число: The scissors are sharp. Одни ножницы: a pair of scissors.
+hurry	everyday-life	WORD	VERB	B1	hurry	ˈhɜːri	HÖR-i	acele etmek	торопиться; спешить	[Hurry] up, the bus is leaving!	Acele et, otobüs kalkıyor!	Поторопись, автобус уходит!		
+apple	food	WORD	NOUN	A1	apple	ˈæpəl	E-pıl	elma	яблоко	An [apple] a day keeps the doctor away.	Günde bir elma doktoru uzak tutar.	Кто яблоко в день съедает, у того доктор не бывает.	Örnek cümle bir atasözüdür.	Пример – английская пословица.
+sandwich	food	WORD	NOUN	A1	sandwich	ˈsænwɪtʃ	SEN-wiç	sandviç	бутерброд; сэндвич	I had a cheese [sandwich] for lunch.	Öğle yemeğinde peynirli sandviç yedim.	На обед я съел бутерброд с сыром.		
+breakfast	food	WORD	NOUN	A1	breakfast	ˈbrekfəst	BREK-fıst	kahvaltı	завтрак	[Breakfast] is ready!	Kahvaltı hazır!	Завтрак готов!		
+orange-juice	food	WORD	NOUN	A1	orange juice	ˈɔːrɪndʒ dʒuːs	OO-rinc cuus	portakal suyu	апельсиновый сок	Would you like some [orange juice]?	Portakal suyu ister misin?	Хочешь апельсинового сока?		
+strawberry	food	WORD	NOUN	A2	strawberry	ˈstrɔːberi	STROO-be-ri	çilek	клубника	[Strawberries] are my favourite fruit.	Çilek en sevdiğim meyvedir.	Клубника – мой любимый фрукт.		
+coffee	food	WORD	NOUN	A1	coffee	ˈkɔːfi	KOO-fi	kahve	кофе	I need a cup of [coffee].	Bir fincan kahveye ihtiyacım var.	Мне нужна чашка кофе.		
+cut	food	WORD	VERB	A2	cut	kʌt	KAT	kesmek; doğramak	резать; нарезать	[Cut] the carrots into small pieces.	Havuçları küçük parçalar hâlinde doğra.	Нарежь морковь маленькими кусочками.		
+delicious	food	WORD	ADJECTIVE	B1	delicious	dɪˈlɪʃəs	di-Lİ-şıs	çok lezzetli; nefis	очень вкусный	This cake is [delicious].	Bu pasta çok lezzetli.	Этот торт очень вкусный.		
+house	home	WORD	NOUN	A1	house	haʊs	HAUS	ev	дом	They live in a small [house].	Küçük bir evde yaşıyorlar.	Они живут в маленьком доме.		
+sofa	home	WORD	NOUN	A1	sofa	ˈsoʊfə	SOU-fı	kanepe	диван	The cat is on the [sofa].	Kedi kanepede.	Кошка на диване.		
+bookshelf	home	WORD	NOUN	A2	bookshelf	ˈbʊkʃelf	BUK-şelf	kitaplık; kitap rafı	книжная полка	Put the book back on the [bookshelf].	Kitabı kitaplığa geri koy.	Поставь книгу обратно на книжную полку.		
+stairs	home	WORD	NOUN	A2	stairs	sterz	STERZ	merdiven	лестница	Go up the [stairs] and turn right.	Merdivenden çık ve sağa dön.	Поднимись по лестнице и поверни направо.	Genellikle çoğul kullanılır.	Обычно употребляется во множественном числе.
+garden	home	WORD	NOUN	A1	garden	ˈɡɑːrdən	GAAR-dın	bahçe	сад	We have tea in the [garden].	Bahçede çay içiyoruz.	Мы пьём чай в саду.		
+fireplace	home	WORD	NOUN	B1	fireplace	ˈfaɪərpleɪs	FAY-ır-pleys	şömine	камин	We sat by the [fireplace].	Şöminenin yanında oturduk.	Мы сидели у камина.		
+parents	family	WORD	NOUN	A1	parents	ˈperənts	PE-rınts	anne baba; ebeveyn	родители	My [parents] live in London.	Annemle babam Londra'da yaşıyor.	Мои родители живут в Лондоне.	Yalnızca anne ve baba demektir. Akrabalar: relatives.	Только мама и папа. Родственники – relatives.
+daughter	family	WORD	NOUN	A1	daughter	ˈdɔːtər	DOO-tır	kız evlat; kız	дочь; дочка	Their [daughter] is five years old.	Kızları beş yaşında.	Их дочери пять лет.		
+wedding	family	WORD	NOUN	A2	wedding	ˈwedɪŋ	WE-ding	düğün	свадьба	Their [wedding] is in June.	Düğünleri haziranda.	Их свадьба в июне.		
+pet	family	WORD	NOUN	A1	pet	pet	PET	evcil hayvan	домашнее животное; питомец	Do you have a [pet]?	Evcil hayvanın var mı?	У тебя есть домашнее животное?		
+family-tree	family	WORD	NOUN	B1	family tree	ˌfæməli ˈtriː	fe-mı-li TRİİ	soy ağacı	семейное древо; родословная	We made a [family tree] at school.	Okulda soy ağacı yaptık.	В школе мы сделали семейное древо.		
+play	family	WORD	VERB	A1	play	pleɪ	PLEY	oynamak	играть	The children [play] in the garden.	Çocuklar bahçede oynuyor.	Дети играют в саду.		
+friend	people	WORD	NOUN	A1	friend	frend	FREND	arkadaş; dost	друг; подруга	She is my best [friend].	O benim en iyi arkadaşım.	Она моя лучшая подруга.		
+police-officer	people	WORD	NOUN	A2	police officer	pəˈliːs ˌɔːfɪsər	pı-LİİS oo-fi-sır	polis; polis memuru	полицейский	Ask the [police officer] for help.	Polis memurundan yardım iste.	Попроси помощи у полицейского.		
+astronaut	people	WORD	NOUN	B1	astronaut	ˈæstrənɔːt	ES-trı-noot	astronot	космонавт; астронавт	The [astronaut] is floating in space.	Astronot uzayda süzülüyor.	Космонавт парит в космосе.		
+tall	people	WORD	ADJECTIVE	A1	tall	tɔːl	TOOL	uzun boylu	высокий	My brother is very [tall].	Erkek kardeşim çok uzun boylu.	Мой брат очень высокий.		
+dance	people	WORD	VERB	A1	dance	dæns	DENS	dans etmek	танцевать	They love to [dance].	Dans etmeyi çok seviyorlar.	Они любят танцевать.		
+team	people	WORD	NOUN	A2	team	tiːm	TİİM	takım; ekip	команда	Our [team] won the match.	Takımımız maçı kazandı.	Наша команда выиграла матч.		
+book	education	WORD	NOUN	A1	book	bʊk	BUK	kitap	книга	This [book] is about space.	Bu kitap uzay hakkında.	Эта книга о космосе.		
+backpack	education	WORD	NOUN	A1	backpack	ˈbækpæk	BEK-pek	sırt çantası	рюкзак	My [backpack] is full of books.	Sırt çantam kitap dolu.	Мой рюкзак полон книг.		
+globe	education	WORD	NOUN	B1	globe	ɡloʊb	GLOUB	dünya küresi; küre	глобус	Find Turkey on the [globe].	Dünya küresinde Türkiye'yi bul.	Найди Турцию на глобусе.		
+teacher	education	WORD	NOUN	A1	teacher	ˈtiːtʃər	Tİİ-çır	öğretmen	учитель; учительница	The [teacher] is explaining the rule.	Öğretmen kuralı açıklıyor.	Учитель объясняет правило.		
+draw	education	WORD	VERB	A1	draw	drɔː	DROO	çizmek; resim yapmak	рисовать	Can you [draw] a cat?	Kedi çizebilir misin?	Ты можешь нарисовать кошку?		
+calculator	education	WORD	NOUN	A2	calculator	ˈkælkjəleɪtər	KEL-kyı-ley-tır	hesap makinesi	калькулятор	You may use a [calculator].	Hesap makinesi kullanabilirsin.	Можно пользоваться калькулятором.		
+student	university	WORD	NOUN	A1	student	ˈstuːdənt	STUU-dınt	öğrenci	студент; студентка	Every [student] has an ID card.	Her öğrencinin kimlik kartı var.	У каждого студента есть студенческий билет.		
+campus	university	WORD	NOUN	A2	campus	ˈkæmpəs	KEM-pıs	kampüs; yerleşke	кампус	The [campus] has a swimming pool.	Kampüste yüzme havuzu var.	На кампусе есть бассейн.		
+presentation	university	WORD	NOUN	A2	presentation	ˌprezənˈteɪʃən	pre-zın-TEY-şın	sunum	презентация	My [presentation] is tomorrow.	Sunumum yarın.	Моя презентация завтра.		
+chemistry	university	WORD	NOUN	B1	chemistry	ˈkemɪstri	KE-mis-tri	kimya	химия	[Chemistry] is my favourite subject.	Kimya en sevdiğim derstir.	Химия – мой любимый предмет.		
+research	university	WORD	NOUN	B1	research	ˈriːsɜːrtʃ	Rİİ-sörç	araştırma	исследование	Her [research] is about bees.	Araştırması arılar hakkında.	Её исследование посвящено пчёлам.	Sayılamayan bir isimdir: some research.	Неисчисляемое: some research.
+study	university	WORD	VERB	A1	study	ˈstʌdi	STA-di	ders çalışmak; okumak	учиться; заниматься	I [study] at night.	Geceleri ders çalışırım.	Я занимаюсь по ночам.		
+laptop	technology	WORD	NOUN	A1	laptop	ˈlæptɑːp	LEP-taap	dizüstü bilgisayar; laptop	ноутбук	My [laptop] is very light.	Dizüstü bilgisayarım çok hafif.	Мой ноутбук очень лёгкий.		
+smartphone	technology	WORD	NOUN	A2	smartphone	ˈsmɑːrtfoʊn	SMAART-foun	akıllı telefon	смартфон	Almost everyone has a [smartphone].	Neredeyse herkesin akıllı telefonu var.	Почти у всех есть смартфон.		
+video-game	technology	WORD	NOUN	A2	video game	ˈvɪdioʊ ɡeɪm	Vİ-di-ou geym	video oyunu	видеоигра	This [video game] is really fun.	Bu video oyunu gerçekten eğlenceli.	Эта видеоигра очень увлекательная.		
+smartwatch	technology	WORD	NOUN	B1	smartwatch	ˈsmɑːrtwɑːtʃ	SMAART-waaç	akıllı saat	умные часы; смарт-часы	My [smartwatch] counts my steps.	Akıllı saatim adımlarımı sayıyor.	Мои умные часы считают шаги.		
+drone	technology	WORD	NOUN	B1	drone	droʊn	DROUN	drone; insansız hava aracı	дрон	He films the city with a [drone].	Şehri drone ile çekiyor.	Он снимает город с помощью дрона.		
+solar-panel	technology	WORD	NOUN	B1	solar panel	ˌsoʊlər ˈpænəl	sou-lır PE-nıl	güneş paneli	солнечная панель	There are [solar panels] on the roof.	Çatıda güneş panelleri var.	На крыше стоят солнечные панели.		
+tree	nature	WORD	NOUN	A1	tree	triː	TRİİ	ağaç	дерево	Birds live in this old [tree].	Bu yaşlı ağaçta kuşlar yaşıyor.	На этом старом дереве живут птицы.		
+waterfall	nature	WORD	NOUN	B1	waterfall	ˈwɔːtərfɔːl	WOO-tır-fool	şelale	водопад	The [waterfall] is twenty metres high.	Şelale yirmi metre yüksekliğinde.	Высота водопада двадцать метров.		
+island	nature	WORD	NOUN	A2	island	ˈaɪlənd	AY-lınd	ada	остров	They sailed to a small [island].	Küçük bir adaya yelken açtılar.	Они приплыли на маленький остров.		
+desert	nature	WORD	NOUN	A2	desert	ˈdezərt	DE-zırt	çöl	пустыня	It is very hot in the [desert].	Çölde hava çok sıcaktır.	В пустыне очень жарко.		
+sunflower	nature	WORD	NOUN	B1	sunflower	ˈsʌnflaʊər	SAN-flau-ır	ayçiçeği	подсолнух	The [sunflower] turns towards the sun.	Ayçiçeği güneşe doğru döner.	Подсолнух поворачивается к солнцу.		
+volcano	nature	WORD	NOUN	B1	volcano	vɑːlˈkeɪnoʊ	vaal-KEY-nou	yanardağ; volkan	вулкан	The [volcano] is still active.	Yanardağ hâlâ faal.	Вулкан всё ещё действует.		
+beach	nature	WORD	NOUN	A1	beach	biːtʃ	BİİÇ	plaj; sahil	пляж	We spent the day on the [beach].	Günü plajda geçirdik.	Мы провели день на пляже.		
+rabbit	animals	WORD	NOUN	A2	rabbit	ˈræbɪt	RE-bit	tavşan	кролик	The [rabbit] is eating a carrot.	Tavşan havuç yiyor.	Кролик ест морковку.		
+elephant	animals	WORD	NOUN	A1	elephant	ˈelɪfənt	E-li-fınt	fil	слон	An [elephant] never forgets.	Filler asla unutmaz.	Слоны никогда не забывают.		
+penguin	animals	WORD	NOUN	A2	penguin	ˈpeŋɡwɪn	PENG-win	penguen	пингвин	[Penguins] cannot fly.	Penguenler uçamaz.	Пингвины не умеют летать.		
+duck	animals	WORD	NOUN	A1	duck	dʌk	DAK	ördek	утка	The [duck] is swimming on the pond.	Ördek gölette yüzüyor.	Утка плавает в пруду.		
+frog	animals	WORD	NOUN	A2	frog	frɔːɡ	FROOG	kurbağa	лягушка	The [frog] jumped into the water.	Kurbağa suya atladı.	Лягушка прыгнула в воду.		
+squirrel	animals	WORD	NOUN	B1	squirrel	ˈskwɜːrəl	SKWÖR-ıl	sincap	белка	A [squirrel] ran up the tree.	Bir sincap ağaca tırmandı.	Белка взбежала на дерево.		
+giraffe	animals	WORD	NOUN	A2	giraffe	dʒəˈræf	cı-REF	zürafa	жираф	The [giraffe] has a very long neck.	Zürafanın boynu çok uzundur.	У жирафа очень длинная шея.		
+airport	travel	WORD	NOUN	A1	airport	ˈerpɔːrt	ER-poort	havalimanı; havaalanı	аэропорт	We arrived at the [airport] early.	Havalimanına erken geldik.	Мы приехали в аэропорт рано.		
+compass	travel	WORD	NOUN	B1	compass	ˈkʌmpəs	KAM-pıs	pusula	компас	A [compass] always points north.	Pusula her zaman kuzeyi gösterir.	Компас всегда показывает на север.		
+hike	travel	WORD	VERB	A2	hike	haɪk	HAYK	doğa yürüyüşü yapmak	ходить в поход	We like to [hike] in the mountains.	Dağlarda doğa yürüyüşü yapmayı severiz.	Мы любим ходить в походы в горы.		
+souvenir	travel	WORD	NOUN	A2	souvenir	ˌsuːvəˈnɪr	suu-vı-NİR	hediyelik eşya; hatıra	сувенир	I bought a [souvenir] for my mum.	Anneme bir hediyelik eşya aldım.	Я купил сувенир для мамы.		
+lighthouse	travel	WORD	NOUN	B1	lighthouse	ˈlaɪthaʊs	LAYT-haus	deniz feneri	маяк	The [lighthouse] guides the ships.	Deniz feneri gemilere yol gösterir.	Маяк указывает путь кораблям.		
+tourist	travel	WORD	NOUN	A2	tourist	ˈtʊrɪst	TU-rist	turist	турист; туристка	The [tourist] is taking a photo of the tower.	Turist kulenin fotoğrafını çekiyor.	Турист фотографирует башню.		
+car	transport	WORD	NOUN	A1	car	kɑːr	KAAR	araba; otomobil	машина; автомобиль	She drives a red [car].	Kırmızı bir araba kullanıyor.	Она водит красную машину.		
+bus	transport	WORD	NOUN	A1	bus	bʌs	BAS	otobüs	автобус	The [bus] is late again.	Otobüs yine gecikti.	Автобус опять опаздывает.	Londra'nın iki katlı otobüsleri ünlüdür: double-decker.	Знаменитые двухэтажные автобусы Лондона: double-decker.
+bicycle	transport	WORD	NOUN	A1	bicycle	ˈbaɪsɪkəl	BAY-si-kıl	bisiklet	велосипед	He repaired his old [bicycle].	Eski bisikletini tamir etti.	Он починил свой старый велосипед.		
+motorcycle	transport	WORD	NOUN	A2	motorcycle	ˈmoʊtərsaɪkəl	MOU-tır-say-kıl	motosiklet	мотоцикл	He rides his [motorcycle] to work.	İşe motosikletiyle gidiyor.	Он ездит на работу на мотоцикле.		
+helicopter	transport	WORD	NOUN	A2	helicopter	ˈhelɪkɑːptər	HE-li-kaap-tır	helikopter	вертолёт	The [helicopter] landed on the roof.	Helikopter çatıya indi.	Вертолёт приземлился на крышу.		
+sailing-boat	transport	WORD	NOUN	B1	sailing boat	ˈseɪlɪŋ boʊt	SEY-ling bout	yelkenli; yelkenli tekne	парусник; парусная лодка	A white [sailing boat] crossed the bay.	Beyaz bir yelkenli körfezi geçti.	Белый парусник пересёк залив.		
+fast	transport	WORD	ADVERB	A1	fast	fæst	FEST	hızlı; hızla	быстро	Cheetahs run very [fast].	Çitalar çok hızlı koşar.	Гепарды бегают очень быстро.		
+farmer	work	WORD	NOUN	A2	farmer	ˈfɑːrmər	FAAR-mır	çiftçi	фермер	The [farmer] grows vegetables.	Çiftçi sebze yetiştiriyor.	Фермер выращивает овощи.		
+hairdresser	work	WORD	NOUN	A2	hairdresser	ˈherdresər	HER-dre-sır	kuaför	парикмахер	My [hairdresser] is very good.	Kuaförüm çok iyi.	Мой парикмахер очень хороший.		
+mechanic	work	WORD	NOUN	B1	mechanic	məˈkænɪk	mı-KE-nik	tamirci; araba tamircisi	механик	The [mechanic] fixed our car.	Tamirci arabamızı tamir etti.	Механик починил нашу машину.		
+desk	work	WORD	NOUN	A2	desk	desk	DESK	çalışma masası	письменный стол	My [desk] is always tidy.	Çalışma masam her zaman düzenlidir.	Мой письменный стол всегда в порядке.		
+photographer	work	WORD	NOUN	A2	photographer	fəˈtɑːɡrəfər	fı-TAA-grı-fır	fotoğrafçı	фотограф	The [photographer] asked us to smile.	Fotoğrafçı gülümsememizi istedi.	Фотограф попросил нас улыбнуться.		
+work-from-home	work	WORD	VERB	B1	work from home	wɜːrk frəm ˈhoʊm	wörk frım HOUM	evden çalışmak	работать из дома	I [work from home] on Fridays.	Cuma günleri evden çalışıyorum.	По пятницам я работаю из дома.		
+nurse	health	WORD	NOUN	A2	nurse	nɜːrs	NÖRS	hemşire	медсестра; медбрат	The [nurse] gave me some medicine.	Hemşire bana ilaç verdi.	Медсестра дала мне лекарство.		
+bandage	health	WORD	NOUN	B1	bandage	ˈbændɪdʒ	BEN-dic	bandaj; sargı bezi	бинт; повязка	Put a [bandage] on your knee.	Dizine bandaj sar.	Наложи повязку на колено.		
+exercise	health	WORD	VERB	A2	exercise	ˈeksərsaɪz	EK-sır-sayz	egzersiz yapmak; spor yapmak	заниматься спортом; делать упражнения	I [exercise] three times a week.	Haftada üç kez spor yaparım.	Я занимаюсь спортом три раза в неделю.		
+healthy	health	WORD	ADJECTIVE	A2	healthy	ˈhelθi	HEL-ti	sağlıklı	здоровый; полезный	Vegetables are [healthy].	Sebzeler sağlıklıdır.	Овощи полезны.		
+catch-a-cold	health	WORD	VERB	B1	catch a cold	ˌkætʃ ə ˈkoʊld	keç ı KOULD	üşütmek; nezle olmak	простудиться	Wear a scarf or you will [catch a cold].	Atkı tak, yoksa üşütürsün.	Надень шарф, а то простудишься.		
+relax	health	WORD	VERB	A2	relax	rɪˈlæks	ri-LEKS	rahatlamak; gevşemek	расслабляться; расслабиться	Sit down and [relax].	Otur ve rahatla.	Сядь и расслабься.		
+happy	emotions	WORD	ADJECTIVE	A1	happy	ˈhæpi	HE-pi	mutlu	счастливый	I am [happy] to see you.	Seni gördüğüme mutluyum.	Я счастлив тебя видеть.		
+excited	emotions	WORD	ADJECTIVE	A2	excited	ɪkˈsaɪtɪd	ik-SAY-tid	heyecanlı	взволнованный; в предвкушении	The kids are [excited] about the trip.	Çocuklar gezi için heyecanlı.	Дети с нетерпением ждут поездки.		
+surprised	emotions	WORD	ADJECTIVE	A2	surprised	sərˈpraɪzd	sır-PRAYZD	şaşırmış; şaşkın	удивлённый	She was [surprised] by the news.	Habere şaşırmıştı.	Она была удивлена новостью.		
+proud	emotions	WORD	ADJECTIVE	B1	proud	praʊd	PRAUD	gururlu	гордый	I am [proud] of you.	Seninle gurur duyuyorum.	Я горжусь тобой.	of ile kullanılır: proud of you.	Употребляется с of: proud of you.
+worried	emotions	WORD	ADJECTIVE	B1	worried	ˈwɜːrid	WÖR-id	endişeli; kaygılı	обеспокоенный; встревоженный	You look [worried].	Endişeli görünüyorsun.	Ты выглядишь обеспокоенным.		
+calm	emotions	WORD	ADJECTIVE	B1	calm	kɑːm	KAAM	sakin	спокойный	Stay [calm] and breathe slowly.	Sakin ol ve yavaşça nefes al.	Сохраняй спокойствие и дыши медленно.		
+sunny	weather	WORD	ADJECTIVE	A1	sunny	ˈsʌni	SA-ni	güneşli	солнечный	It is a warm, [sunny] day.	Sıcak, güneşli bir gün.	Сегодня тёплый солнечный день.		
+windy	weather	WORD	ADJECTIVE	A2	windy	ˈwɪndi	WİN-di	rüzgârlı	ветреный	It is too [windy] for a picnic.	Piknik için hava fazla rüzgârlı.	Для пикника слишком ветрено.		
+cloudy	weather	WORD	ADJECTIVE	A1	cloudy	ˈklaʊdi	KLAU-di	bulutlu	облачный; пасмурный	Tomorrow will be [cloudy].	Yarın hava bulutlu olacak.	Завтра будет облачно.		
+snowflake	weather	WORD	NOUN	B1	snowflake	ˈsnoʊfleɪk	SNOU-fleyk	kar tanesi	снежинка	Every [snowflake] is different.	Her kar tanesi farklıdır.	Каждая снежинка не похожа на другую.		
+tornado	weather	WORD	NOUN	B1	tornado	tɔːrˈneɪdoʊ	toor-NEY-dou	hortum	торнадо; смерч	The [tornado] destroyed the barn.	Hortum ahırı yıktı.	Торнадо разрушил амбар.		
+puddle	weather	WORD	NOUN	B1	puddle	ˈpʌdəl	PA-dıl	su birikintisi	лужа	The boy jumped into the [puddle].	Çocuk su birikintisine atladı.	Мальчик прыгнул в лужу.		
+t-shirt	clothing	WORD	NOUN	A1	T-shirt	ˈtiː ʃɜːrt	Tİİ şört	tişört	футболка	I like your blue [T-shirt].	Mavi tişörtünü beğendim.	Мне нравится твоя синяя футболка.		
+jeans	clothing	WORD	NOUN	A1	jeans	dʒiːnz	CİİNZ	kot pantolon	джинсы	These [jeans] are too tight.	Bu kot pantolon çok dar.	Эти джинсы слишком узкие.	Her zaman çoğuldur. Tek bir pantolon: a pair of jeans.	Всегда множественное число. Одни джинсы: a pair of jeans.
+sunglasses	clothing	WORD	NOUN	A2	sunglasses	ˈsʌnɡlæsɪz	SAN-gle-siz	güneş gözlüğü	солнцезащитные очки; солнечные очки	Where are my [sunglasses]?	Güneş gözlüğüm nerede?	Где мои солнцезащитные очки?	Her zaman çoğuldur.	Всегда множественное число.
+jacket	clothing	WORD	NOUN	A1	jacket	ˈdʒækɪt	CE-kit	ceket	куртка; пиджак	Take your [jacket], it is cold.	Ceketini al, hava soğuk.	Возьми куртку, на улице холодно.		
+hat	clothing	WORD	NOUN	A1	hat	hæt	HET	şapka	шляпа; шапка	What a lovely [hat]!	Ne güzel bir şapka!	Какая красивая шляпа!		
+ring	clothing	WORD	NOUN	A2	ring	rɪŋ	RİNG	yüzük	кольцо	He gave her a gold [ring].	Ona altın bir yüzük verdi.	Он подарил ей золотое кольцо.		
+supermarket	shopping	WORD	NOUN	A1	supermarket	ˈsuːpərmɑːrkɪt	SUU-pır-maar-kit	süpermarket	супермаркет	The [supermarket] is open until ten.	Süpermarket ona kadar açık.	Супермаркет открыт до десяти.		
+pay	shopping	WORD	VERB	A1	pay	peɪ	PEY	ödemek; ödeme yapmak	платить; заплатить	Can I [pay] by card?	Kartla ödeyebilir miyim?	Можно заплатить картой?		
+coin	shopping	WORD	NOUN	B1	coin	kɔɪn	KOYN	madenî para; bozuk para	монета	I found an old [coin].	Eski bir madenî para buldum.	Я нашёл старую монету.		
+queue	shopping	WORD	NOUN	B1	queue	kjuː	KYUU	kuyruk; sıra	очередь	There is a long [queue] at the ticket office.	Gişede uzun bir kuyruk var.	У кассы длинная очередь.	İngiliz İngilizcesi. Amerika'da: line.	Британский вариант. В США говорят line.
+try-on	shopping	WORD	VERB	A2	try on	traɪ ˈɑːn	tray AAN	üzerinde denemek; denemek	примерять; примерить	Can I [try on] this dress?	Bu elbiseyi deneyebilir miyim?	Можно примерить это платье?	Yalnızca giysi için kullanılır.	Только об одежде.
+bakery	shopping	WORD	NOUN	A2	bakery	ˈbeɪkəri	BEY-kır-i	fırın; pastane	пекарня; булочная	The [bakery] sells fresh bread.	Fırında taze ekmek satılıyor.	В пекарне продают свежий хлеб.		
+good-luck	communication	PHRASE		A1	Good luck!	ɡʊd ˈlʌk	gud LAK	Bol şans!; Başarılar!	Удачи!	– I have an exam today. – Good luck!	– Bugün sınavım var. – Bol şans!	– У меня сегодня экзамен. – Удачи!		
+congratulations	communication	PHRASE		A2	Congratulations!	kənˌɡrætʃəˈleɪʃənz	kın-gre-çı-LEY-şınz	Tebrikler!; Tebrik ederim!	Поздравляю!; Поздравляем!	You passed the exam! Congratulations!	Sınavı geçtin! Tebrikler!	Ты сдал экзамен! Поздравляю!		
+good-night	communication	PHRASE		A1	Good night!	ɡʊd ˈnaɪt	gud NAYT	İyi geceler!	Спокойной ночи!	Good night! Sleep well.	İyi geceler! İyi uykular.	Спокойной ночи! Сладких снов.		
+how-can-i-help	communication	PHRASE		A2	How can I help you?	haʊ kən aɪ ˈhelp juː	hau kın ay HELP yuu	Size nasıl yardımcı olabilirim?	Чем могу помочь?	Good morning! How can I help you?	Günaydın! Size nasıl yardımcı olabilirim?	Доброе утро! Чем могу помочь?		
+listen	communication	WORD	VERB	A1	listen	ˈlɪsən	Lİ-sın	dinlemek	слушать	[Listen] to this song!	Bu şarkıyı dinle!	Послушай эту песню!		
+newspaper	communication	WORD	NOUN	A2	newspaper	ˈnuːzpeɪpər	NUUZ-pey-pır	gazete	газета	My grandfather reads the [newspaper] every day.	Dedem her gün gazete okur.	Мой дедушка читает газету каждый день.		
+whisper	communication	WORD	VERB	B1	whisper	ˈwɪspər	WİS-pır	fısıldamak	шептать; шептаться	Please [whisper] in the library.	Lütfen kütüphanede fısıldayın.	Пожалуйста, говорите в библиотеке шёпотом.		
+clock	time	WORD	NOUN	A1	clock	klɑːk	KLAAK	saat	часы	The [clock] on the wall is slow.	Duvardaki saat geri kalıyor.	Часы на стене отстают.		
+birthday	time	WORD	NOUN	A1	birthday	ˈbɜːrθdeɪ	BÖRT-dey	doğum günü	день рождения	My [birthday] is in March.	Doğum günüm martta.	Мой день рождения в марте.		
+spring	time	WORD	NOUN	A1	spring	sprɪŋ	SPRİNG	ilkbahar; bahar	весна	Flowers bloom in [spring].	Çiçekler ilkbaharda açar.	Цветы распускаются весной.	Diğer anlamı: yay.	Другое значение: пружина.
+summer	time	WORD	NOUN	A1	summer	ˈsʌmər	SA-mır	yaz	лето	We go camping in [summer].	Yazın kampa gideriz.	Летом мы ходим в поход с палатками.		
+sunset	time	WORD	NOUN	B1	sunset	ˈsʌnset	SAN-set	gün batımı	закат	We watched the [sunset] from the hill.	Gün batımını tepeden izledik.	Мы смотрели на закат с холма.		
+two	time	WORD	NUMERAL	A1	two	tuː	TUU	iki	два; две	I have [two] sisters.	İki kız kardeşim var.	У меня две сестры.		
+first	time	WORD	NUMERAL	A2	first	fɜːrst	FÖRST	birinci; ilk	первый	She came [first] in the race.	Yarışta birinci oldu.	Она пришла первой в забеге.	Kısa yazılışı: 1st.	Краткая запись: 1st.

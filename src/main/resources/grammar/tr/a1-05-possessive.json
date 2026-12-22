@@ -1,0 +1,70 @@
+{
+  "id": "tr.a1.possessive",
+  "level": "A1",
+  "title": {"en": "Possessive suffixes: evim, evin, evi", "ru": "Притяжательные аффиксы: evim, evin, evi"},
+  "goal": {"en": "Say whose something is: benim evim, onun kedisi, bizim okulumuz.", "ru": "Говорить, чьё что-то: benim evim, onun kedisi, bizim okulumuz."},
+  "explanation": {
+    "en": [
+      "Turkish shows the owner with a suffix on the thing owned. The suffixes follow the four-way harmony: -(I)m (my), -(I)n (your), -(s)I (his, her, its), -(I)mIz (our), -(I)nIz (your, plural or polite), -lArI (their).",
+      "The vowel in brackets is used after a consonant, the s of the third person only after a vowel: ev → evim, evin, evi; araba → arabam, araban, arabası.",
+      "The owner may also be named with a pronoun in the genitive: benim, senin, onun, bizim, sizin, onların. It is optional and adds emphasis: Benim adım Ali = Adım Ali (My name is Ali).",
+      "Many words ending in p, ç, t, k soften before a vowel: kitap → kitabım, ağaç → ağacı, renk → rengi, çocuk → çocuğu. One-syllable words usually keep the consonant: top → topum, saç → saçım."
+    ],
+    "ru": [
+      "Принадлежность в турецком выражается аффиксом на самом предмете. Аффиксы подчиняются четырёхвариантной гармонии: -(I)m (мой), -(I)n (твой), -(s)I (его, её), -(I)mIz (наш), -(I)nIz (ваш), -lArI (их).",
+      "Гласная в скобках нужна после согласной, s в третьем лице — только после гласной: ev → evim, evin, evi; araba → arabam, araban, arabası.",
+      "Владельца можно назвать местоимением в родительном падеже: benim, senin, onun, bizim, sizin, onların. Оно необязательно и добавляет акцент: Benim adım Ali = Adım Ali (Меня зовут Али).",
+      "Многие слова на p, ç, t, k перед гласной озвончают согласную: kitap → kitabım, ağaç → ağacı, renk → rengi, çocuk → çocuğu. Односложные слова обычно не меняются: top → topum, saç → saçım."
+    ]
+  },
+  "pattern": {"en": "(benim) noun + -(I)m · (senin) -(I)n · (onun) -(s)I · (bizim) -(I)mIz · (sizin) -(I)nIz · (onların) -lArI", "ru": "(benim) сущ. + -(I)m · (senin) -(I)n · (onun) -(s)I · (bizim) -(I)mIz · (sizin) -(I)nIz · (onların) -lArI"},
+  "table": {
+    "columns": {"en": ["Owner", "ev (house)", "araba (car)", "kitap (book)"], "ru": ["Владелец", "ev (дом)", "araba (машина)", "kitap (книга)"]},
+    "rows": [
+      ["benim", "evim", "arabam", "kitabım"],
+      ["senin", "evin", "araban", "kitabın"],
+      ["onun", "evi", "arabası", "kitabı"],
+      ["bizim", "evimiz", "arabamız", "kitabımız"],
+      ["sizin", "eviniz", "arabanız", "kitabınız"],
+      ["onların", "evleri", "arabaları", "kitapları"]
+    ]
+  },
+  "examples": [
+    {"text": "Benim adım Ali.", "en": "My name is Ali.", "ru": "Меня зовут Али."},
+    {"text": "Senin araban yeni.", "en": "Your car is new.", "ru": "Твоя машина новая."},
+    {"text": "Onun kedisi çok küçük.", "en": "His / her cat is very small.", "ru": "Его / её кошка очень маленькая."},
+    {"text": "Bizim evimiz büyük.", "en": "Our house is big.", "ru": "Наш дом большой."},
+    {"text": "Sizin öğretmeniniz kim?", "en": "Who is your teacher?", "ru": "Кто ваш учитель?"}
+  ],
+  "steps": {
+    "en": ["Choose the owner: biz (we) → the suffix -(I)mIz.", "Look at the end of the word: okul ends in a consonant, so the vowel is needed; its last vowel u gives u.", "okul + umuz = okulumuz (our school); add bizim for emphasis."],
+    "ru": ["Выберите владельца: biz (мы) → аффикс -(I)mIz.", "Посмотрите на конец слова: okul оканчивается на согласную, значит гласная нужна; последняя гласная u даёт u.", "okul + umuz = okulumuz (наша школа); для акцента добавьте bizim."]
+  },
+  "mistakes": [
+    {"wrong": "Benim kitapım yeni.", "right": "Benim kitabım yeni.", "en": "kitap softens p → b before a vowel.", "ru": "В kitap перед гласной p переходит в b."},
+    {"wrong": "Onun arabaı", "right": "Onun arabası", "en": "After a vowel the third person suffix is -sI.", "ru": "После гласной аффикс третьего лица — -sI."},
+    {"wrong": "Benim ev büyük.", "right": "Benim evim büyük.", "en": "The pronoun alone is not enough: the noun needs the suffix too.", "ru": "Одного местоимения мало: существительное тоже получает аффикс."}
+  ],
+  "summary": {"en": "Owner = suffix on the noun: -(I)m, -(I)n, -(s)I, -(I)mIz, -(I)nIz, -lArI. benim, senin… are optional. p, ç, t, k often soften before a vowel.", "ru": "Владелец = аффикс на существительном: -(I)m, -(I)n, -(s)I, -(I)mIz, -(I)nIz, -lArI. benim, senin… необязательны. p, ç, t, k часто озвончаются перед гласной."},
+  "requires": ["tr.a1.plural"],
+  "exercises": [
+    {"type": "choice", "text": "Benim araba___ kırmızı.", "options": ["m", "ım", "sı"], "answers": ["m"],
+     "hint": {"en": "araba ends in a vowel.", "ru": "araba оканчивается на гласную."},
+     "why": {"en": "After a vowel “my” is just -m: arabam. -sı means “his / her”.", "ru": "После гласной «мой» — просто -m: arabam. -sı означает «его / её»."}},
+    {"type": "choice", "text": "Onun kedi___ beyaz.", "options": ["si", "i", "sı"], "answers": ["si"],
+     "hint": {"en": "kedi ends in the vowel i.", "ru": "kedi оканчивается на гласную i."},
+     "why": {"en": "Third person after a vowel is -sI; after i the vowel is i: kedisi.", "ru": "Третье лицо после гласной — -sI; после i гласная i: kedisi."}},
+    {"type": "fill", "text": "Bizim okul___ büyük.", "cue": {"en": "(our school)", "ru": "(наша школа)"}, "answers": ["umuz"],
+     "hint": {"en": "okul ends in a consonant, its last vowel is u.", "ru": "okul оканчивается на согласную, последняя гласная u."},
+     "why": {"en": "bizim → -(I)mIz; after u: okulumuz.", "ru": "bizim → -(I)mIz; после u: okulumuz."}},
+    {"type": "build", "answers": ["Senin evin çok güzel."],
+     "hint": {"en": "Owner, thing, then the description.", "ru": "Владелец, предмет, затем описание."},
+     "why": {"en": "Senin (your) + evin (your house) + çok güzel (very beautiful).", "ru": "Senin (твой) + evin (твой дом) + çok güzel (очень красивый)."}},
+    {"type": "correct", "text": "Benim kitapım yeni.", "answers": ["Benim kitabım yeni.", "Kitabım yeni."],
+     "hint": {"en": "What happens to p before a vowel?", "ru": "Что происходит с p перед гласной?"},
+     "why": {"en": "kitap + ım → kitabım: the p softens to b.", "ru": "kitap + ım → kitabım: p озвончается в b."}},
+    {"type": "translate", "source": {"en": "My name is Ayşe.", "ru": "Меня зовут Айше."}, "answers": ["Benim adım Ayşe.", "Adım Ayşe."],
+     "hint": {"en": "ad = name; “my” is a suffix.", "ru": "ad = имя; «мой» — это аффикс."},
+     "why": {"en": "ad + ım = adım (my name). benim may be added for emphasis.", "ru": "ad + ım = adım (моё имя). benim можно добавить для акцента."}}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "tr.b1.converbs",
+  "level": "B1",
+  "title": {"en": "Linking actions: -ıp, -arak, -ken", "ru": "Связь действий: -ıp, -arak, -ken"},
+  "goal": {"en": "Join actions in one sentence: Eve gelip yemek yedim. Koşarak geldi. Ben uyurken telefon çaldı.", "ru": "Соединять действия в одном предложении: Eve gelip yemek yedim. Koşarak geldi. Ben uyurken telefon çaldı."},
+  "explanation": {
+    "en": [
+      "-(y)Ip (four-way: -ıp, -ip, -up, -üp) means “and (then)”. It joins two actions of the same subject, and the tense and person are only on the last verb: Eve gelip yemek yedim (I came home and ate).",
+      "-(y)ArAk (two-way: -arak, -erek) tells how an action is done: Koşarak geldi (He came running). Şarkı söyleyerek yürüyor (She walks singing). The subject is the same as in the main verb.",
+      "-(y)ken means “while / when” and is added to the aorist or to a noun: Ben uyurken telefon çaldı (While I was sleeping, the phone rang). Çocukken çok oynardım (When I was a child …). Here the subjects may be different."
+    ],
+    "ru": [
+      "-(y)Ip (четыре варианта: -ıp, -ip, -up, -üp) значит «и (затем)». Он связывает два действия одного подлежащего, а время и лицо выражены только в последнем глаголе: Eve gelip yemek yedim (Я пришёл домой и поел).",
+      "-(y)ArAk (два варианта: -arak, -erek) показывает, как выполняется действие: Koşarak geldi (Он прибежал). Şarkı söyleyerek yürüyor (Она идёт и поёт). Подлежащее то же, что у главного глагола.",
+      "-(y)ken значит «пока / когда» и присоединяется к широкому времени или к существительному: Ben uyurken telefon çaldı (Пока я спал, зазвонил телефон). Çocukken çok oynardım (Когда я был ребёнком …). Здесь подлежащие могут быть разными."
+    ]
+  },
+  "pattern": {"en": "stem + -(y)Ip … main verb · stem + -(y)ArAk … main verb · aorist / noun + -(y)ken, main clause", "ru": "основа + -(y)Ip … главный глагол · основа + -(y)ArAk … главный глагол · широкое / сущ. + -(y)ken, главное предложение"},
+  "table": {
+    "columns": {"en": ["Suffix", "Meaning", "Example"], "ru": ["Аффикс", "Значение", "Пример"]},
+    "rows": [
+      ["-(y)Ip", {"en": "and then", "ru": "и затем"}, "Kapıyı açıp içeri girdi."],
+      ["-(y)ArAk", {"en": "by / while doing (manner)", "ru": "каким образом"}, "Gülerek cevap verdi."],
+      ["-(y)ken", {"en": "while, when", "ru": "пока, когда"}, "Yemek yaparken müzik dinlerim."]
+    ]
+  },
+  "examples": [
+    {"text": "Her sabah kahvaltı yapıp işe gidiyorum.", "en": "Every morning I have breakfast and go to work.", "ru": "Каждое утро я завтракаю и иду на работу."},
+    {"text": "Kapıyı açıp içeri girdi.", "en": "He opened the door and went in.", "ru": "Он открыл дверь и вошёл."},
+    {"text": "Çocuk ağlayarak odaya girdi.", "en": "The child came into the room crying.", "ru": "Ребёнок вошёл в комнату плача."},
+    {"text": "Ben uyurken telefon çaldı.", "en": "While I was sleeping, the phone rang.", "ru": "Пока я спал, зазвонил телефон."},
+    {"text": "Çocukken çok kitap okurdum.", "en": "When I was a child, I used to read a lot.", "ru": "В детстве я много читал."}
+  ],
+  "steps": {
+    "en": ["Two actions, same subject, one after another: Eve geldim. Yemek yedim.", "Take the tense away from the first verb and add -(y)Ip: gel + ip.", "Keep the tense on the last verb: Eve gelip yemek yedim."],
+    "ru": ["Два действия одного подлежащего подряд: Eve geldim. Yemek yedim.", "Уберите время у первого глагола и добавьте -(y)Ip: gel + ip.", "Время оставьте в последнем глаголе: Eve gelip yemek yedim."]
+  },
+  "mistakes": [
+    {"wrong": "Okula koşerek gittim.", "right": "Okula koşarak gittim.", "en": "koş has the back vowel o: -arak.", "ru": "В koş гласная заднего ряда o: -arak."},
+    {"wrong": "Ben uyuyup telefon çaldı.", "right": "Ben uyurken telefon çaldı.", "en": "-(y)Ip needs the same subject; for “while” with different subjects use -(y)ken.", "ru": "-(y)Ip требует одного подлежащего; для «пока» с разными подлежащими нужно -(y)ken."},
+    {"wrong": "Eve geldip yemek yedim.", "right": "Eve gelip yemek yedim.", "en": "-(y)Ip replaces the tense; it is not added after -DI.", "ru": "-(y)Ip заменяет время, а не добавляется после -DI."}
+  ],
+  "summary": {"en": "-(y)Ip = and then (same subject, tense on the last verb). -(y)ArAk = how. -(y)ken = while / when, after the aorist or a noun.", "ru": "-(y)Ip = и затем (одно подлежащее, время в последнем глаголе). -(y)ArAk = как, каким образом. -(y)ken = пока / когда, после широкого времени или существительного."},
+  "requires": ["tr.a2.aorist"],
+  "exercises": [
+    {"type": "choice", "text": "Kapıyı aç___ içeri girdi.", "options": ["ıp", "ip", "up"], "answers": ["ıp"],
+     "hint": {"en": "The vowel of aç- is a.", "ru": "Гласная aç- — a."},
+     "why": {"en": "Four-way harmony after a → ı: açıp.", "ru": "Четырёхвариантная гармония после a → ı: açıp."}},
+    {"type": "choice", "text": "Ben uyu___ telefon çaldı.", "options": ["rken", "yup", "yarak"], "answers": ["rken"],
+     "hint": {"en": "Two different subjects: I and the phone.", "ru": "Два разных подлежащих: я и телефон."},
+     "why": {"en": "Different subjects → -(y)ken: uyur + ken. -Ip and -ArAk need the same subject.", "ru": "Разные подлежащие → -(y)ken: uyur + ken. -Ip и -ArAk требуют одного подлежащего."}},
+    {"type": "fill", "text": "Çocuk ağla___ odaya girdi.", "cue": {"en": "(crying — how he came in)", "ru": "(плача — как вошёл)"}, "answers": ["yarak"],
+     "hint": {"en": "Manner; ağla- ends in a vowel.", "ru": "Образ действия; ağla- на гласную."},
+     "why": {"en": "ağla + y + arak = ağlayarak.", "ru": "ağla + y + arak = ağlayarak."}},
+    {"type": "build", "answers": ["Her sabah kahvaltı yapıp işe gidiyorum."],
+     "hint": {"en": "Time, first action with -ıp, second action with the tense.", "ru": "Время, первое действие с -ıp, второе — со временем."},
+     "why": {"en": "Her sabah + kahvaltı yapıp (have breakfast and) + işe gidiyorum.", "ru": "Her sabah + kahvaltı yapıp (позавтракав) + işe gidiyorum."}},
+    {"type": "correct", "text": "Okula koşerek gittim.", "answers": ["Okula koşarak gittim."],
+     "hint": {"en": "Check the harmony of the suffix.", "ru": "Проверьте гармонию аффикса."},
+     "why": {"en": "koş → back vowel → -arak: koşarak.", "ru": "koş → задний ряд → -arak: koşarak."}},
+    {"type": "translate", "source": {"en": "While I was sleeping, the phone rang.", "ru": "Пока я спал, зазвонил телефон."}, "answers": ["Ben uyurken telefon çaldı.", "Uyurken telefon çaldı."],
+     "hint": {"en": "uyumak = to sleep; aorist uyur + ken.", "ru": "uyumak = спать; широкое uyur + ken."},
+     "why": {"en": "uyur + ken = while sleeping; telefon çaldı = the phone rang.", "ru": "uyur + ken = пока спал; telefon çaldı = зазвонил телефон."}}
+  ]
+}

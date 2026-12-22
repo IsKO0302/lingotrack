@@ -1,0 +1,67 @@
+{
+  "id": "tr.a1.plural",
+  "level": "A1",
+  "title": {"en": "The plural: -lar / -ler", "ru": "Множественное число: -lar / -ler"},
+  "goal": {"en": "Make the plural of nouns and know when Turkish keeps the singular.", "ru": "Образовывать множественное число и знать, когда турецкий оставляет единственное."},
+  "explanation": {
+    "en": [
+      "The plural suffix has two forms, chosen by the two-way vowel harmony: -lar after a back vowel (a, ı, o, u) and -ler after a front vowel (e, i, ö, ü). The last vowel of the word decides: kitap → kitaplar, ev → evler, okul → okullar, göz → gözler.",
+      "The suffix never changes the word before it: no letter disappears or softens. kitap stays kitap in kitaplar.",
+      "After a number, and after words of quantity like kaç (how many) and birkaç (a few), the noun stays singular, because the number already says “more than one”: iki kitap (two books), kaç öğrenci? (how many students?).",
+      "In a sentence the plural subject often takes a plural predicate, but with things it is usual to leave the predicate singular: Kitaplar yeni. (The books are new.)"
+    ],
+    "ru": [
+      "У суффикса множественного числа две формы, выбор по двухвариантной гармонии: -lar после гласной заднего ряда (a, ı, o, u) и -ler после гласной переднего ряда (e, i, ö, ü). Решает последняя гласная слова: kitap → kitaplar, ev → evler, okul → okullar, göz → gözler.",
+      "Суффикс не меняет основу: ни одна буква не выпадает и не озвончается. kitap остаётся kitap в слове kitaplar.",
+      "После числительных и слов количества kaç (сколько) и birkaç (несколько) существительное остаётся в единственном числе — число уже говорит «больше одного»: iki kitap (две книги), kaç öğrenci? (сколько студентов?).",
+      "В предложении подлежащее во множественном числе часто получает сказуемое во множественном, но о предметах обычно говорят без -lar в сказуемом: Kitaplar yeni. (Книги новые.)"
+    ]
+  },
+  "pattern": {"en": "a, ı, o, u + -lar · e, i, ö, ü + -ler · number + singular noun", "ru": "a, ı, o, u + -lar · e, i, ö, ü + -ler · число + существительное в ед. ч."},
+  "table": {
+    "columns": {"en": ["Last vowel", "Suffix", "Examples"], "ru": ["Последняя гласная", "Суффикс", "Примеры"]},
+    "rows": [
+      ["a, ı, o, u", "-lar", "masalar, kızlar, okullar, kuşlar"],
+      ["e, i, ö, ü", "-ler", "evler, kediler, gözler, ütüler"],
+      [{"en": "after a number", "ru": "после числа"}, "—", "iki masa, beş kedi"]
+    ]
+  },
+  "examples": [
+    {"text": "Kitaplar yeni.", "en": "The books are new.", "ru": "Книги новые."},
+    {"text": "Evler çok büyük.", "en": "The houses are very big.", "ru": "Дома очень большие."},
+    {"text": "Çocuklar mutlu.", "en": "The children are happy.", "ru": "Дети счастливы."},
+    {"text": "Bu iki kitap yeni.", "en": "These two books are new.", "ru": "Эти две книги новые."},
+    {"text": "Beş öğrenci yorgun.", "en": "Five students are tired.", "ru": "Пять студентов устали."}
+  ],
+  "steps": {
+    "en": ["Find the last vowel of the noun: in “kalem” it is e.", "e is a front vowel, so the suffix is -ler.", "Join them without changes: kalem + ler = kalemler (pens)."],
+    "ru": ["Найдите последнюю гласную существительного: в «kalem» это e.", "e — гласная переднего ряда, значит суффикс -ler.", "Соедините без изменений: kalem + ler = kalemler (ручки)."]
+  },
+  "mistakes": [
+    {"wrong": "Üç kitaplar yeni.", "right": "Üç kitap yeni.", "en": "After a number the noun stays singular.", "ru": "После числительного существительное стоит в единственном числе."},
+    {"wrong": "okuller", "right": "okullar", "en": "The last vowel of okul is u, a back vowel, so the suffix is -lar.", "ru": "Последняя гласная в okul — u, заднего ряда, поэтому -lar."},
+    {"wrong": "kitablar", "right": "kitaplar", "en": "-lAr starts with a consonant, so the p of kitap does not change.", "ru": "-lAr начинается с согласной, поэтому p в kitap не меняется."}
+  ],
+  "summary": {"en": "Plural = -lar after a, ı, o, u and -ler after e, i, ö, ü. The word does not change. After numbers and kaç, birkaç the noun stays singular.", "ru": "Множественное число: -lar после a, ı, o, u и -ler после e, i, ö, ü. Основа не меняется. После чисел и kaç, birkaç существительное остаётся в единственном числе."},
+  "requires": ["tr.a1.alphabet"],
+  "exercises": [
+    {"type": "choice", "text": "Okul___ büyük.", "options": ["lar", "ler"], "answers": ["lar"],
+     "hint": {"en": "The last vowel of okul is u.", "ru": "Последняя гласная в okul — u."},
+     "why": {"en": "u is a back vowel, so -lar: okullar. -ler would need e, i, ö or ü.", "ru": "u — заднего ряда, значит -lar: okullar. -ler нужен после e, i, ö, ü."}},
+    {"type": "choice", "text": "Göl___ çok güzel.", "options": ["lar", "ler"], "answers": ["ler"],
+     "hint": {"en": "ö is a front vowel.", "ru": "ö — гласная переднего ряда."},
+     "why": {"en": "göl has the front vowel ö, so the plural is göller (lakes).", "ru": "В göl гласная переднего ряда ö, поэтому göller (озёра)."}},
+    {"type": "fill", "text": "Kalem___ yeni.", "cue": {"en": "(the pens)", "ru": "(ручки)"}, "answers": ["ler"],
+     "hint": {"en": "Look at the vowel e in “lem”.", "ru": "Посмотрите на гласную e в «lem»."},
+     "why": {"en": "The last vowel e is front: kalem + ler = kalemler.", "ru": "Последняя гласная e — переднего ряда: kalem + ler = kalemler."}},
+    {"type": "build", "answers": ["Çocuklar çok mutlu."],
+     "hint": {"en": "Subject first, the adjective at the end.", "ru": "Сначала подлежащее, прилагательное в конце."},
+     "why": {"en": "Çocuklar (the children) + çok (very) + mutlu (happy).", "ru": "Çocuklar (дети) + çok (очень) + mutlu (счастливы)."}},
+    {"type": "correct", "text": "Üç kitaplar yeni.", "answers": ["Üç kitap yeni."],
+     "hint": {"en": "Look at the word after the number.", "ru": "Посмотрите на слово после числа."},
+     "why": {"en": "üç (three) already shows the number, so kitap stays singular.", "ru": "üç (три) уже показывает количество, поэтому kitap остаётся в единственном числе."}},
+    {"type": "translate", "source": {"en": "The houses are big.", "ru": "Дома большие."}, "answers": ["Evler büyük.", "Evler büyükler."],
+     "hint": {"en": "ev (house) has the front vowel e.", "ru": "В ev (дом) гласная переднего ряда e."},
+     "why": {"en": "ev + ler = evler; büyük (big) stands at the end.", "ru": "ev + ler = evler; büyük (большой) стоит в конце."}}
+  ]
+}

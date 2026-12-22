@@ -1,0 +1,235 @@
+{
+  "id": "ru.b2.formal-style",
+  "level": "B2",
+  "title": {
+    "tr": "Resmî ve bilimsel üslup",
+    "en": "Formal and academic style"
+  },
+  "goal": {
+    "tr": "Resmî metinleri anlayın ve yazın: В городе ведётся строительство. Проводится проверка документов.",
+    "en": "Read and write formal texts: В городе ведётся строительство. Проводится проверка документов."
+  },
+  "explanation": {
+    "tr": [
+      "Resmî üslupta fiil yerine sık sık fiilden türemiş isim kullanılır: строить → строительство, проверять → проверка, решить → решение. Bu isimler ведётся, проводится, осуществляется gibi fiillerle birleşir: Проводится проверка (kontrol yapılıyor).",
+      "Edilgen anlam için НСВ fiillere -ся eklenir: Здесь строится новый мост (Burada yeni bir köprü yapılıyor). Документы принимаются до пятницы. Yapan genelde söylenmez; söylenirse araç hâlinde: Проект разрабатывается специалистами.",
+      "Resmî bağlaç ve edatlar: в связи с (… nedeniyle), в течение (… boyunca), в результате, согласно (+ yönelme), благодаря (+ yönelme): В связи с ремонтом магазин закрыт. Согласно правилам…"
+    ],
+    "en": [
+      "Formal style often uses a verbal noun instead of a verb: строить → строительство, проверять → проверка, решить → решение. They combine with verbs like ведётся, проводится, осуществляется: Проводится проверка (An inspection is being carried out).",
+      "For a passive meaning -ся is added to imperfective verbs: Здесь строится новый мост (A new bridge is being built here). Документы принимаются до пятницы. The doer is usually left out; if named, it is instrumental: Проект разрабатывается специалистами.",
+      "Formal prepositions: в связи с (in connection with), в течение (during), в результате (as a result of), согласно (+ dative: according to), благодаря (+ dative: thanks to): В связи с ремонтом магазин закрыт. Согласно правилам…"
+    ]
+  },
+  "pattern": {
+    "tr": "fiilden isim + проводится / ведётся · НСВ + -ся = edilgen · в связи с, в течение, согласно + yönelme",
+    "en": "verbal noun + проводится / ведётся · impf. + -ся = passive · в связи с, в течение, согласно + dative"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Günlük",
+        "Resmî"
+      ],
+      "en": [
+        "Everyday",
+        "Formal"
+      ]
+    },
+    "rows": [
+      [
+        "Здесь строят мост.",
+        "Здесь строится мост."
+      ],
+      [
+        "Документы проверяют.",
+        "Проводится проверка документов."
+      ],
+      [
+        "Магазин закрыт, потому что ремонт.",
+        "В связи с ремонтом магазин закрыт."
+      ],
+      [
+        "Как говорят правила…",
+        "Согласно правилам…"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "В центре города строится новый мост.",
+      "tr": "Şehir merkezinde yeni bir köprü yapılıyor.",
+      "en": "A new bridge is being built in the city centre."
+    },
+    {
+      "text": "Документы принимаются до пятницы.",
+      "tr": "Belgeler cumaya kadar kabul ediliyor.",
+      "en": "Documents are accepted until Friday."
+    },
+    {
+      "text": "В связи с ремонтом магазин закрыт.",
+      "tr": "Tadilat nedeniyle mağaza kapalı.",
+      "en": "The shop is closed due to renovation."
+    },
+    {
+      "text": "Проводится проверка документов.",
+      "tr": "Belge kontrolü yapılıyor.",
+      "en": "Documents are being checked."
+    },
+    {
+      "text": "Согласно правилам, курение запрещено.",
+      "tr": "Kurallara göre sigara içmek yasaktır.",
+      "en": "According to the rules, smoking is prohibited."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Günlük: Здесь продают билеты.",
+      "Edilgen НСВ + -ся: продаются.",
+      "Здесь продаются билеты."
+    ],
+    "en": [
+      "Everyday: Здесь продают билеты.",
+      "Passive impf. + -ся: продаются.",
+      "Здесь продаются билеты."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Согласно правил…",
+      "right": "Согласно правилам…",
+      "tr": "согласно + yönelme hâli.",
+      "en": "согласно + dative."
+    },
+    {
+      "wrong": "В связи ремонтом…",
+      "right": "В связи с ремонтом…",
+      "tr": "в связи с + araç hâli.",
+      "en": "в связи с + instrumental."
+    },
+    {
+      "wrong": "Мост строится рабочих.",
+      "right": "Мост строится рабочими.",
+      "tr": "Yapan araç hâlinde.",
+      "en": "The doer is instrumental."
+    }
+  ],
+  "summary": {
+    "tr": "Fiilden isim + проводится; НСВ + -ся edilgen; yapan araç hâlinde; согласно + yönelme, в связи с + araç.",
+    "en": "Verbal noun + проводится; impf. + -ся passive; doer instrumental; согласно + dative, в связи с + instrumental."
+  },
+  "requires": [
+    "ru.b2.passive-participles",
+    "ru.b2.government"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "В центре города ___ новый мост.",
+      "options": [
+        "строится",
+        "строит",
+        "построен строится"
+      ],
+      "answers": [
+        "строится"
+      ],
+      "hint": {
+        "tr": "Süreç, edilgen.",
+        "en": "A process, passive."
+      },
+      "why": {
+        "tr": "НСВ + -ся: строится.",
+        "en": "Impf. + -ся: строится."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ правилам, курение запрещено.",
+      "options": [
+        "Согласно",
+        "В связи",
+        "В течение"
+      ],
+      "answers": [
+        "Согласно"
+      ],
+      "hint": {
+        "tr": "“Kurallara göre”.",
+        "en": "“According to the rules”."
+      },
+      "why": {
+        "tr": "согласно + yönelme.",
+        "en": "согласно + dative."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "В связи с ___ магазин закрыт.",
+      "cue": {
+        "tr": "ремонт",
+        "en": "ремонт"
+      },
+      "answers": [
+        "ремонтом"
+      ],
+      "hint": {
+        "tr": "в связи с + ?",
+        "en": "в связи с + ?"
+      },
+      "why": {
+        "tr": "Araç: ремонтом.",
+        "en": "Instrumental: ремонтом."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Документы принимаются до пятницы."
+      ],
+      "hint": {
+        "tr": "Özne, edilgen -ся fiil, до + ilgi.",
+        "en": "Subject, passive -ся verb, до + genitive."
+      },
+      "why": {
+        "tr": "Документы + принимаются + до пятницы.",
+        "en": "Документы + принимаются + до пятницы."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Согласно правил, курение запрещено.",
+      "answers": [
+        "Согласно правилам, курение запрещено."
+      ],
+      "hint": {
+        "tr": "согласно hangi hâli ister?",
+        "en": "Which case does согласно take?"
+      },
+      "why": {
+        "tr": "Yönelme: правилам.",
+        "en": "Dative: правилам."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Belge kontrolü yapılıyor.",
+        "en": "Documents are being checked."
+      },
+      "answers": [
+        "Проводится проверка документов.",
+        "Идёт проверка документов.",
+        "Документы проверяются."
+      ],
+      "hint": {
+        "tr": "проверка + проводится.",
+        "en": "проверка + проводится."
+      },
+      "why": {
+        "tr": "Resmî üslup.",
+        "en": "Formal style."
+      }
+    }
+  ]
+}

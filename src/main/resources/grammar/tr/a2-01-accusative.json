@@ -1,0 +1,70 @@
+{
+  "id": "tr.a2.accusative",
+  "level": "A2",
+  "title": {"en": "The definite object: -(y)ı", "ru": "Определённый объект: -(y)ı"},
+  "goal": {"en": "Mark a known, specific object: Kitabı okuyorum ↔ Kitap okuyorum.", "ru": "Отмечать известный, конкретный объект: Kitabı okuyorum ↔ Kitap okuyorum."},
+  "explanation": {
+    "en": [
+      "When the object of a verb is specific — the one we already know or can point to — it takes the accusative suffix -(y)I with four-way harmony: kitabı, evi, okulu, gözlüğü. After a vowel y is added: arabayı, kapıyı.",
+      "Without the suffix the object is general or indefinite: Kitap okuyorum = I am reading (a book, books). Kitabı okuyorum = I am reading the book. bir + noun is indefinite and usually has no suffix: Bir elma yiyorum.",
+      "Proper names and personal pronouns always take the accusative when they are objects: Ali’yi görüyorum, Seni seviyorum. The pronoun forms are beni, seni, onu, bizi, sizi, onları.",
+      "Before the vowel many words soften p, ç, t, k: kitap → kitabı, ağaç → ağacı. Not every verb takes the accusative: beklemek and sevmek do, but gitmek takes the dative and korkmak the ablative."
+    ],
+    "ru": [
+      "Если объект действия конкретный — уже известный или тот, на который можно указать, — он получает аффикс винительного падежа -(y)I с четырёхвариантной гармонией: kitabı, evi, okulu, gözlüğü. После гласной добавляется y: arabayı, kapıyı.",
+      "Без аффикса объект общий или неопределённый: Kitap okuyorum = я читаю (книгу, книги). Kitabı okuyorum = я читаю эту книгу. bir + существительное — неопределённый объект, обычно без аффикса: Bir elma yiyorum.",
+      "Имена собственные и личные местоимения в роли объекта всегда стоят в винительном падеже: Ali’yi görüyorum, Seni seviyorum. Формы местоимений: beni, seni, onu, bizi, sizi, onları.",
+      "Перед гласной многие слова озвончают p, ç, t, k: kitap → kitabı, ağaç → ağacı. Не каждый глагол требует винительного падежа: beklemek и sevmek — да, а gitmek требует дательного, korkmak — исходного."
+    ]
+  },
+  "pattern": {"en": "specific object: noun + -(y)I + verb · general object: noun + verb", "ru": "конкретный объект: сущ. + -(y)I + глагол · общий объект: сущ. + глагол"},
+  "table": {
+    "columns": {"en": ["Word", "Accusative", "Pronoun", "Accusative"], "ru": ["Слово", "Вин. падеж", "Местоимение", "Вин. падеж"]},
+    "rows": [
+      ["ev", "evi", "ben", "beni"],
+      ["okul", "okulu", "sen", "seni"],
+      ["araba", "arabayı", "o", "onu"],
+      ["kitap", "kitabı", "biz", "bizi"],
+      ["Ali", "Ali’yi", "siz", "sizi"],
+      ["gözlük", "gözlüğü", "onlar", "onları"]
+    ]
+  },
+  "examples": [
+    {"text": "Kitabı okuyorum.", "en": "I am reading the book.", "ru": "Я читаю (эту) книгу."},
+    {"text": "Kitap okuyorum.", "en": "I am reading (a book).", "ru": "Я читаю (книгу, вообще)."},
+    {"text": "Ali’yi tanıyor musun?", "en": "Do you know Ali?", "ru": "Ты знаешь Али?"},
+    {"text": "Seni çok seviyorum.", "en": "I love you very much.", "ru": "Я тебя очень люблю."},
+    {"text": "Kapıyı kapatıyorum.", "en": "I am closing the door.", "ru": "Я закрываю дверь."}
+  ],
+  "steps": {
+    "en": ["Decide whether the object is specific: “the bus” we are waiting for → yes.", "Add -(y)I with the right vowel: otobüs has ü → ü: otobüsü.", "Put the verb at the end: Otobüsü bekliyorum."],
+    "ru": ["Решите, конкретный ли объект: «тот автобус», который мы ждём → да.", "Добавьте -(y)I с нужной гласной: в otobüs гласная ü → ü: otobüsü.", "Поставьте глагол в конец: Otobüsü bekliyorum."]
+  },
+  "mistakes": [
+    {"wrong": "Ben kitapı okuyorum.", "right": "Ben kitabı okuyorum.", "en": "kitap softens p → b before a vowel.", "ru": "В kitap перед гласной p переходит в b."},
+    {"wrong": "Ali görüyorum.", "right": "Ali’yi görüyorum.", "en": "A name as an object always takes the accusative.", "ru": "Имя в роли объекта всегда стоит в винительном падеже."},
+    {"wrong": "Bir kitabı okuyorum.", "right": "Bir kitap okuyorum.", "en": "bir makes the object indefinite, so the suffix is usually left out.", "ru": "bir делает объект неопределённым, поэтому аффикс обычно не ставится."}
+  ],
+  "summary": {"en": "Specific object = -(y)ı / -(y)i / -(y)u / -(y)ü. General or bir + noun = no suffix. Names and pronouns as objects always take it.", "ru": "Конкретный объект = -(y)ı / -(y)i / -(y)u / -(y)ü. Общий объект или bir + сущ. — без аффикса. Имена и местоимения-объекты получают его всегда."},
+  "requires": ["tr.a1.direction"],
+  "exercises": [
+    {"type": "choice", "text": "Bu film___ çok seviyorum.", "options": ["i", "ı", "e"], "answers": ["i"],
+     "hint": {"en": "sevmek takes a specific object; the last vowel of film is i.", "ru": "sevmek требует конкретного объекта; последняя гласная в film — i."},
+     "why": {"en": "Accusative with i: filmi. -e would be the dative, which sevmek does not take.", "ru": "Винительный с i: filmi. -e — дательный падеж, sevmek его не требует."}},
+    {"type": "choice", "text": "Ali’___ tanıyor musun?", "options": ["yi", "i", "ye"], "answers": ["yi"],
+     "hint": {"en": "Ali ends in a vowel.", "ru": "Ali оканчивается на гласную."},
+     "why": {"en": "After a vowel the buffer y comes in: Ali’yi. -ye is the dative.", "ru": "После гласной нужна связка y: Ali’yi. -ye — дательный падеж."}},
+    {"type": "fill", "text": "Kapı___ kapatıyorum.", "cue": {"en": "(the door)", "ru": "(дверь)"}, "answers": ["yı"],
+     "hint": {"en": "kapı ends in ı.", "ru": "kapı оканчивается на ı."},
+     "why": {"en": "kapı + y + ı = kapıyı: a vowel end needs y, and ı gives ı.", "ru": "kapı + y + ı = kapıyı: после гласной нужна y, ı даёт ı."}},
+    {"type": "build", "answers": ["Annem beni çok seviyor."],
+     "hint": {"en": "Subject, object, “very”, verb.", "ru": "Подлежащее, объект, «очень», глагол."},
+     "why": {"en": "Annem (my mother) + beni (me) + çok (very much) + seviyor (loves).", "ru": "Annem (моя мама) + beni (меня) + çok (очень) + seviyor (любит)."}},
+    {"type": "correct", "text": "Ben kitapı okuyorum.", "answers": ["Ben kitabı okuyorum.", "Kitabı okuyorum."],
+     "hint": {"en": "The consonant at the end of kitap changes.", "ru": "Согласная на конце kitap меняется."},
+     "why": {"en": "kitap + ı → kitabı (p → b before a vowel).", "ru": "kitap + ı → kitabı (p → b перед гласной)."}},
+    {"type": "translate", "source": {"en": "I am waiting for the bus.", "ru": "Я жду автобус."}, "answers": ["Otobüsü bekliyorum.", "Ben otobüsü bekliyorum."], "anyOrder": true,
+     "hint": {"en": "beklemek takes the accusative.", "ru": "beklemek требует винительного падежа."},
+     "why": {"en": "otobüs + ü = otobüsü; bekle → bekliyorum.", "ru": "otobüs + ü = otobüsü; bekle → bekliyorum."}}
+  ]
+}

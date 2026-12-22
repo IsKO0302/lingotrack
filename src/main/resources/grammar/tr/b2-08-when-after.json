@@ -1,0 +1,66 @@
+{
+  "id": "tr.b2.when-after",
+  "level": "B2",
+  "title": {"en": "When and after: -ınca, -dığında, -dıktan sonra", "ru": "Когда и после: -ınca, -dığında, -dıktan sonra"},
+  "goal": {"en": "Order events in time: Eve gelince seni ararım. Yemek yedikten sonra yürüyüşe çıktık.", "ru": "Выстраивать события во времени: Eve gelince seni ararım. Yemek yedikten sonra yürüyüşe çıktık."},
+  "explanation": {
+    "en": [
+      "-(y)IncA means “when / as soon as” and has no personal ending: Eve gelince seni ararım (When I get home, I’ll call you). Haberi duyunca çok sevindi. Four-way harmony: gelince, alınca, okuyunca, görünce.",
+      "-DIğIndA (-DIk + possessive + locative) also means “when” and shows who does the action: Ben geldiğimde sen uyuyordun (When I came, you were sleeping). It is useful when the two clauses have different subjects. -DIğI zaman is a synonym: Geldiğin zaman konuşuruz.",
+      "-DIktAn sonra means “after doing”: Yemek yedikten sonra yürüyüşe çıktık (After eating we went for a walk). Its opposite is -mAdAn önce (before), which you know from the time clauses lesson."
+    ],
+    "ru": [
+      "-(y)IncA значит «когда / как только» и не принимает личного окончания: Eve gelince seni ararım (Когда приду домой, позвоню тебе). Haberi duyunca çok sevindi. Четыре варианта: gelince, alınca, okuyunca, görünce.",
+      "-DIğIndA (-DIk + притяжательный + местный падеж) тоже значит «когда» и показывает, кто действует: Ben geldiğimde sen uyuyordun (Когда я пришёл, ты спал). Удобно, когда у частей разные подлежащие. Синоним — -DIğI zaman: Geldiğin zaman konuşuruz.",
+      "-DIktAn sonra значит «после того как»: Yemek yedikten sonra yürüyüşe çıktık (Поев, мы пошли гулять). Противоположность — -mAdAn önce (перед тем как) из урока о придаточных времени."
+    ]
+  },
+  "pattern": {"en": "stem + -(y)IncA · stem + -DIğ + possessive + -DA / zaman · stem + -DIktAn sonra", "ru": "основа + -(y)IncA · основа + -DIğ + притяж. + -DA / zaman · основа + -DIktAn sonra"},
+  "table": {
+    "columns": {"en": ["Form", "Meaning", "Example"], "ru": ["Форма", "Значение", "Пример"]},
+    "rows": [
+      ["-(y)IncA", {"en": "when, as soon as", "ru": "когда, как только"}, "Eve gelince ararım."],
+      ["-DIğIndA", {"en": "when (with a person)", "ru": "когда (с указанием лица)"}, "Ben geldiğimde uyuyordun."],
+      ["-DIğI zaman", {"en": "when", "ru": "когда"}, "Geldiğin zaman konuşuruz."],
+      ["-DIktAn sonra", {"en": "after", "ru": "после того как"}, "Yedikten sonra çıktık."]
+    ]
+  },
+  "examples": [
+    {"text": "Eve gelince seni ararım.", "en": "When I get home, I’ll call you.", "ru": "Когда приду домой, позвоню тебе."},
+    {"text": "Haberi duyunca çok sevindi.", "en": "When she heard the news, she was very happy.", "ru": "Услышав новость, она очень обрадовалась."},
+    {"text": "Ben geldiğimde sen uyuyordun.", "en": "When I came, you were sleeping.", "ru": "Когда я пришёл, ты спал."},
+    {"text": "Yemek yedikten sonra yürüyüşe çıktık.", "en": "After eating, we went for a walk.", "ru": "Поев, мы пошли гулять."},
+    {"text": "Üniversiteyi bitirdikten sonra İzmir’e taşındı.", "en": "After finishing university, he moved to Izmir.", "ru": "Окончив университет, он переехал в Измир."}
+  ],
+  "steps": {
+    "en": ["Two events: first “finish work”, then “go home”.", "Mark the first one with -DIktAn sonra: bitir + dikten sonra.", "Add the second: İşi bitirdikten sonra eve gittim."],
+    "ru": ["Два события: сначала «закончить работу», потом «пойти домой».", "Отметьте первое с -DIktAn sonra: bitir + dikten sonra.", "Добавьте второе: İşi bitirdikten sonra eve gittim."]
+  },
+  "mistakes": [
+    {"wrong": "Eve gelincem seni ararım.", "right": "Eve gelince seni ararım.", "en": "-(y)IncA takes no personal ending.", "ru": "-(y)IncA не принимает личного окончания."},
+    {"wrong": "Ben geldiğinde sen uyuyordun.", "right": "Ben geldiğimde sen uyuyordun.", "en": "The possessive must match ben: -im.", "ru": "Притяжательный аффикс должен соответствовать ben: -im."},
+    {"wrong": "Yemek yedikden sonra çıktık.", "right": "Yemek yedikten sonra çıktık.", "en": "After k the ablative is -tAn: yedikten.", "ru": "После k исходный падеж -tAn: yedikten."}
+  ],
+  "summary": {"en": "When: -(y)ınca (no person) or -dığımda / -dığın zaman (with a person). After: -dıktan sonra. Before: -madan önce.", "ru": "Когда: -(y)ınca (без лица) или -dığımda / -dığın zaman (с лицом). После: -dıktan sonra. Перед: -madan önce."},
+  "requires": ["tr.b2.time-clauses"],
+  "exercises": [
+    {"type": "choice", "text": "Haberi duy___ çok sevindi.", "options": ["unca", "uncası", "duktan"], "answers": ["unca"],
+     "hint": {"en": "“When / as soon as”, no personal ending.", "ru": "«Когда / как только», без личного окончания."},
+     "why": {"en": "duy + unca (four-way harmony after u).", "ru": "duy + unca (после u — u)."}},
+    {"type": "choice", "text": "Ben gel___ sen uyuyordun.", "options": ["diğimde", "diğinde", "ince"], "answers": ["diğimde"],
+     "hint": {"en": "The subject of the clause is ben.", "ru": "Подлежащее придаточного — ben."},
+     "why": {"en": "gel + diğ + im + de = when I came.", "ru": "gel + diğ + im + de = когда я пришёл."}},
+    {"type": "fill", "text": "Yemek ye___ sonra yürüyüşe çıktık.", "cue": {"en": "(after eating)", "ru": "(после того как поели)"}, "answers": ["dikten"],
+     "hint": {"en": "-DIk + ablative + sonra.", "ru": "-DIk + исходный падеж + sonra."},
+     "why": {"en": "ye + dik + ten sonra.", "ru": "ye + dik + ten sonra."}},
+    {"type": "build", "answers": ["Üniversiteyi bitirdikten sonra İzmir’e taşındı."],
+     "hint": {"en": "First event with -dıktan sonra, then the second.", "ru": "Сначала событие с -dıktan sonra, затем второе."},
+     "why": {"en": "Üniversiteyi bitirdikten sonra + İzmir’e taşındı.", "ru": "Üniversiteyi bitirdikten sonra + İzmir’e taşındı."}},
+    {"type": "correct", "text": "Eve gelincem seni ararım.", "answers": ["Eve gelince seni ararım."],
+     "hint": {"en": "Does -(y)IncA take a person ending?", "ru": "Принимает ли -(y)IncA личное окончание?"},
+     "why": {"en": "No: gelince.", "ru": "Нет: gelince."}},
+    {"type": "translate", "source": {"en": "When I get home, I’ll call you.", "ru": "Когда приду домой, позвоню тебе."}, "answers": ["Eve gelince seni ararım.", "Eve gelince seni arayacağım.", "Eve geldiğimde seni ararım.", "Eve geldiğimde seni arayacağım."],
+     "hint": {"en": "eve gelmek = to come home; aramak = to call.", "ru": "eve gelmek = прийти домой; aramak = звонить."},
+     "why": {"en": "gelince / geldiğimde + seni ararım.", "ru": "gelince / geldiğimde + seni ararım."}}
+  ]
+}

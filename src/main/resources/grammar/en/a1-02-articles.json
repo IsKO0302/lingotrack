@@ -1,0 +1,251 @@
+{
+  "id": "en.a1.articles",
+  "level": "A1",
+  "title": {
+    "tr": "Tanımlıklar: a, an, the",
+    "ru": "Артикли: a, an, the"
+  },
+  "goal": {
+    "tr": "a / an ve the kullanmayı öğrenin: I have a cat. The cat is black.",
+    "ru": "Научиться употреблять a / an и the: I have a cat. The cat is black."
+  },
+  "explanation": {
+    "tr": [
+      "a / an “bir” anlamına gelir ve tekil, sayılabilen bir şeyden ilk kez söz ederken kullanılır: I have a car. Ünlü sesle başlayan kelimeden önce an gelir: an apple, an hour (h okunmaz). Ünsüz sesle başlayan kelimeden önce a gelir: a book, a university (u “yu” diye okunur).",
+      "the, dinleyicinin hangi şeyin kastedildiğini bildiği durumda kullanılır: daha önce söz edilmiş (I have a cat. The cat is black.), tek olan (the sun, the moon) veya durumdan belli olan (Close the door, please.).",
+      "Meslekten önce a / an gerekir: She is a nurse. Genel anlamda çoğul ve sayılamayan isimlerden önce tanımlık kullanılmaz: I like cats. Water is important."
+    ],
+    "ru": [
+      "a / an значит «один, какой-то» и ставится перед исчисляемым существительным в единственном числе, когда о предмете говорят впервые: I have a car. Перед словом, которое начинается с гласного звука, — an: an apple, an hour (h не читается). Перед согласным звуком — a: a book, a university (u читается «ю»).",
+      "the ставится, когда слушатель знает, о каком предмете речь: о нём уже говорили (I have a cat. The cat is black.), он единственный (the sun, the moon) или он понятен из ситуации (Close the door, please.).",
+      "Перед профессией нужен a / an: She is a nurse. Перед существительными во множественном числе и неисчисляемыми в общем значении артикль не ставится: I like cats. Water is important."
+    ]
+  },
+  "pattern": {
+    "tr": "a + ünsüz ses · an + ünlü ses · the + bilinen şey · genel çoğul: tanımlık yok",
+    "ru": "a + согласный звук · an + гласный звук · the + известный предмет · общее множественное: без артикля"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Durum",
+        "Tanımlık",
+        "Örnek"
+      ],
+      "ru": [
+        "Случай",
+        "Артикль",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "ilk kez, ünsüz ses",
+          "ru": "впервые, согласный звук"
+        },
+        "a",
+        "a dog, a university"
+      ],
+      [
+        {
+          "tr": "ilk kez, ünlü ses",
+          "ru": "впервые, гласный звук"
+        },
+        "an",
+        "an egg, an hour"
+      ],
+      [
+        {
+          "tr": "bilinen veya tek",
+          "ru": "известный или единственный"
+        },
+        "the",
+        "the sun, the dog"
+      ],
+      [
+        {
+          "tr": "genel, çoğul",
+          "ru": "в общем, множественное"
+        },
+        "—",
+        "Dogs are friendly."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I have a brother and a sister.",
+      "tr": "Bir erkek kardeşim ve bir kız kardeşim var.",
+      "ru": "У меня есть брат и сестра."
+    },
+    {
+      "text": "She eats an apple every day.",
+      "tr": "O her gün bir elma yer.",
+      "ru": "Она каждый день съедает яблоко."
+    },
+    {
+      "text": "I bought a book. The book is very interesting.",
+      "tr": "Bir kitap aldım. Kitap çok ilginç.",
+      "ru": "Я купил книгу. Книга очень интересная."
+    },
+    {
+      "text": "The sun is hot.",
+      "tr": "Güneş sıcaktır.",
+      "ru": "Солнце горячее."
+    },
+    {
+      "text": "My father is an engineer.",
+      "tr": "Babam mühendis.",
+      "ru": "Мой отец — инженер."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İsmin tekil ve sayılabilir olup olmadığına bakın: apple → evet.",
+      "İlk kez mi söz ediliyor? Evet → a / an.",
+      "İlk ses ünlü: an apple."
+    ],
+    "ru": [
+      "Проверьте, исчисляемое ли это существительное в единственном числе: apple → да.",
+      "Говорим о нём впервые? Да → a / an.",
+      "Первый звук гласный: an apple."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "She is doctor.",
+      "right": "She is a doctor.",
+      "tr": "Meslekten önce a / an gerekir.",
+      "ru": "Перед профессией нужен a / an."
+    },
+    {
+      "wrong": "I have a umbrella.",
+      "right": "I have an umbrella.",
+      "tr": "umbrella ünlü sesle başlar: an.",
+      "ru": "umbrella начинается с гласного звука: an."
+    },
+    {
+      "wrong": "The dogs are friendly animals in general.",
+      "right": "Dogs are friendly animals.",
+      "tr": "Genel anlamda çoğul isimden önce the kullanılmaz.",
+      "ru": "В общем значении перед множественным числом the не ставится."
+    }
+  ],
+  "summary": {
+    "tr": "a / an = herhangi bir, ilk kez (an ünlü sesten önce). the = bilinen, tek. Genel çoğul: tanımlıksız.",
+    "ru": "a / an = какой-то, впервые (an перед гласным звуком). the = известный, единственный. Общее множественное: без артикля."
+  },
+  "requires": [
+    "en.a1.to-be"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "She eats ___ apple every day.",
+      "options": [
+        "an",
+        "a",
+        "the"
+      ],
+      "answers": [
+        "an"
+      ],
+      "hint": {
+        "tr": "apple ünlü sesle başlar.",
+        "ru": "apple начинается с гласного звука."
+      },
+      "why": {
+        "tr": "Ünlü ses → an.",
+        "ru": "Гласный звук → an."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Look at ___ moon!",
+      "options": [
+        "the",
+        "a",
+        "an"
+      ],
+      "answers": [
+        "the"
+      ],
+      "hint": {
+        "tr": "Ay bir tanedir.",
+        "ru": "Луна одна."
+      },
+      "why": {
+        "tr": "Tek olan şeyler → the.",
+        "ru": "Единственные предметы → the."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "My father is ___ engineer.",
+      "cue": {
+        "tr": "meslek, ünlü ses",
+        "ru": "профессия, гласный звук"
+      },
+      "answers": [
+        "an"
+      ],
+      "hint": {
+        "tr": "Meslekten önce tanımlık gerekir.",
+        "ru": "Перед профессией нужен артикль."
+      },
+      "why": {
+        "tr": "engineer ünlü sesle başlar: an engineer.",
+        "ru": "engineer начинается с гласного: an engineer."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "I have a brother and a sister."
+      ],
+      "hint": {
+        "tr": "Özne, fiil, iki kez a.",
+        "ru": "Подлежащее, глагол, два раза a."
+      },
+      "why": {
+        "tr": "I have + a brother + and + a sister.",
+        "ru": "I have + a brother + and + a sister."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "She is doctor.",
+      "answers": [
+        "She is a doctor.",
+        "She's a doctor."
+      ],
+      "hint": {
+        "tr": "Meslekten önce ne eksik?",
+        "ru": "Чего не хватает перед профессией?"
+      },
+      "why": {
+        "tr": "a doctor.",
+        "ru": "a doctor."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bir kitap aldım. Kitap çok ilginç.",
+        "ru": "Я купил книгу. Книга очень интересная."
+      },
+      "answers": [
+        "I bought a book. The book is very interesting."
+      ],
+      "hint": {
+        "tr": "İlk kez a, sonra the.",
+        "ru": "Сначала a, потом the."
+      },
+      "why": {
+        "tr": "İkinci kez söz edilince the kullanılır.",
+        "ru": "При повторном упоминании нужен the."
+      }
+    }
+  ]
+}

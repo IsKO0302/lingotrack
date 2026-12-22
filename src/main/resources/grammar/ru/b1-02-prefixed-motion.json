@@ -1,0 +1,274 @@
+{
+  "id": "ru.b1.prefixed-motion",
+  "level": "B1",
+  "title": {
+    "tr": "Ön ekli hareket fiilleri: прийти, уйти, войти…",
+    "en": "Prefixed verbs of motion: прийти, уйти, войти…"
+  },
+  "goal": {
+    "tr": "Hareketin yönünü ön ekle gösterin: Он пришёл домой. Она ушла на работу. Мы вошли в комнату.",
+    "en": "Show direction with prefixes: Он пришёл домой. Она ушла на работу. Мы вошли в комнату."
+  },
+  "explanation": {
+    "tr": [
+      "Hareket fiillerine ön ek eklenince yeni yön anlamı çıkar ve görünüş çifti oluşur: при- (gelmek, varmak), у- (ayrılmak), в- (içeri girmek), вы- (dışarı çıkmak), пере- (karşıya geçmek), под- (yaklaşmak), от- (uzaklaşmak), про- (yanından / içinden geçmek).",
+      "идти ile СВ olur: прийти, уйти, войти, выйти (geçmiş: пришёл, ушёл, вошёл, вышел); ходить ile НСВ: приходить, уходить, входить, выходить. Araçla: приехать / приезжать, уехать / уезжать.",
+      "Edatlar yöne uyar: в- + в (войти в комнату), вы- + из (выйти из дома), под- + к (подойти к окну), от- + от (отойти от двери), пере- + через (перейти через улицу) veya doğrudan (перейти улицу)."
+    ],
+    "en": [
+      "Adding a prefix to a verb of motion gives a new direction and makes an aspect pair: при- (arrive), у- (leave), в- (enter), вы- (exit), пере- (cross), под- (approach), от- (move away), про- (pass by / through).",
+      "With идти they are perfective: прийти, уйти, войти, выйти (past: пришёл, ушёл, вошёл, вышел); with ходить imperfective: приходить, уходить, входить, выходить. By transport: приехать / приезжать, уехать / уезжать.",
+      "Prepositions match the direction: в- + в (войти в комнату), вы- + из (выйти из дома), под- + к (подойти к окну), от- + от (отойти от двери), пере- + через (перейти через улицу) or direct object (перейти улицу)."
+    ]
+  },
+  "pattern": {
+    "tr": "ön ek + идти (СВ) / ходить (НСВ) · при- gelmek, у- ayrılmak, в- girmek, вы- çıkmak, пере- geçmek",
+    "en": "prefix + идти (pf.) / ходить (impf.) · при- arrive, у- leave, в- enter, вы- exit, пере- cross"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Ön ek",
+        "Anlam",
+        "СВ",
+        "НСВ"
+      ],
+      "en": [
+        "Prefix",
+        "Meaning",
+        "Perfective",
+        "Imperfective"
+      ]
+    },
+    "rows": [
+      [
+        "при-",
+        {
+          "tr": "gelmek",
+          "en": "arrive"
+        },
+        "прийти",
+        "приходить"
+      ],
+      [
+        "у-",
+        {
+          "tr": "ayrılmak",
+          "en": "leave"
+        },
+        "уйти",
+        "уходить"
+      ],
+      [
+        "в-",
+        {
+          "tr": "girmek",
+          "en": "enter"
+        },
+        "войти",
+        "входить"
+      ],
+      [
+        "вы-",
+        {
+          "tr": "çıkmak",
+          "en": "exit"
+        },
+        "выйти",
+        "выходить"
+      ],
+      [
+        "пере-",
+        {
+          "tr": "karşıya geçmek",
+          "en": "cross"
+        },
+        "перейти",
+        "переходить"
+      ],
+      [
+        "под-",
+        {
+          "tr": "yaklaşmak",
+          "en": "approach"
+        },
+        "подойти",
+        "подходить"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Папа пришёл домой поздно.",
+      "tr": "Babam eve geç geldi.",
+      "en": "Dad came home late."
+    },
+    {
+      "text": "Она уже ушла на работу.",
+      "tr": "O çoktan işe gitti.",
+      "en": "She has already left for work."
+    },
+    {
+      "text": "Мы вошли в комнату и сели.",
+      "tr": "Odaya girip oturduk.",
+      "en": "We came into the room and sat down."
+    },
+    {
+      "text": "Выйдите из автобуса на следующей остановке.",
+      "tr": "Bir sonraki durakta otobüsten inin.",
+      "en": "Get off the bus at the next stop."
+    },
+    {
+      "text": "Осторожно переходите улицу!",
+      "tr": "Caddeyi dikkatle geçin!",
+      "en": "Cross the street carefully!"
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Yön: içeriden dışarı → вы-.",
+      "Tek seferlik, geçmiş → СВ: выйти → вышел.",
+      "Он вышел из дома."
+    ],
+    "en": [
+      "Direction: from inside out → вы-.",
+      "Once, past → perfective: выйти → вышел.",
+      "Он вышел из дома."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Он вошёл из комнаты.",
+      "right": "Он вышел из комнаты.",
+      "tr": "Dışarı çıkmak → вы- + из.",
+      "en": "Going out → вы- + из."
+    },
+    {
+      "wrong": "Она приехала пешком.",
+      "right": "Она пришла пешком.",
+      "tr": "Yürüyerek → прийти.",
+      "en": "On foot → прийти."
+    },
+    {
+      "wrong": "Мы подошли окну.",
+      "right": "Мы подошли к окну.",
+      "tr": "под- + к + yönelme hâli.",
+      "en": "под- + к + dative."
+    }
+  ],
+  "summary": {
+    "tr": "при- gelmek, у- ayrılmak, в- (в) girmek, вы- (из) çıkmak, пере- geçmek, под- (к) yaklaşmak. -йти СВ, -ходить НСВ.",
+    "en": "при- arrive, у- leave, в- (в) enter, вы- (из) exit, пере- cross, под- (к) approach. -йти pf., -ходить impf."
+  },
+  "requires": [
+    "ru.a2.motion"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Папа ___ домой поздно.",
+      "options": [
+        "пришёл",
+        "ушёл",
+        "вышел"
+      ],
+      "answers": [
+        "пришёл"
+      ],
+      "hint": {
+        "tr": "Eve geldi.",
+        "en": "He arrived home."
+      },
+      "why": {
+        "tr": "при-: пришёл.",
+        "en": "при-: пришёл."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Он ___ из комнаты.",
+      "options": [
+        "вышел",
+        "вошёл",
+        "пришёл"
+      ],
+      "answers": [
+        "вышел"
+      ],
+      "hint": {
+        "tr": "из = -den, dışarı.",
+        "en": "из = out of."
+      },
+      "why": {
+        "tr": "вы- + из.",
+        "en": "вы- + из."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Мы ___ к окну.",
+      "cue": {
+        "tr": "yaklaştık, yürüyerek",
+        "en": "approached on foot"
+      },
+      "answers": [
+        "подошли"
+      ],
+      "hint": {
+        "tr": "под- + к.",
+        "en": "под- + к."
+      },
+      "why": {
+        "tr": "подойти → подошли.",
+        "en": "подойти → подошли."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Она уже ушла на работу."
+      ],
+      "hint": {
+        "tr": "Özne, уже, fiil, на + yer.",
+        "en": "Subject, уже, verb, на + place."
+      },
+      "why": {
+        "tr": "Она + уже + ушла + на работу.",
+        "en": "Она + уже + ушла + на работу."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Он вошёл из комнаты.",
+      "answers": [
+        "Он вышел из комнаты."
+      ],
+      "hint": {
+        "tr": "из ile hangi ön ek?",
+        "en": "Which prefix goes with из?"
+      },
+      "why": {
+        "tr": "вышел.",
+        "en": "вышел."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Odaya girdik.",
+        "en": "We entered the room."
+      },
+      "answers": [
+        "Мы вошли в комнату."
+      ],
+      "hint": {
+        "tr": "в- + в + belirtme hâli.",
+        "en": "в- + в + accusative."
+      },
+      "why": {
+        "tr": "войти → вошли.",
+        "en": "войти → вошли."
+      }
+    }
+  ]
+}

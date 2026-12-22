@@ -1,0 +1,246 @@
+{
+  "id": "ru.a2.motion",
+  "level": "A2",
+  "title": {
+    "tr": "Hareket fiilleri: идти / ходить, ехать / ездить",
+    "en": "Verbs of motion: идти / ходить, ехать / ездить"
+  },
+  "goal": {
+    "tr": "Yürüyerek ve araçla gitmeyi doğru anlatın: Я иду в школу. Я хожу в бассейн. Мы едем в Москву.",
+    "en": "Talk correctly about going on foot and by transport: Я иду в школу. Я хожу в бассейн. Мы едем в Москву."
+  },
+  "explanation": {
+    "tr": [
+      "Rusçada “gitmek” için birkaç fiil vardır. Yürüyerek: идти / ходить; araçla: ехать / ездить. Hareketin yönü в / на + belirtme hâli ile verilir: в школу, на работу.",
+      "Tek yönlü fiiller (идти, ехать) belli bir yöne, şu anda veya bir kez yapılan hareketi bildirir: Сейчас я иду в магазин. Çok yönlü fiiller (ходить, ездить) düzenli, tekrarlanan veya gidip-gelme hareketini bildirir: Я каждый день хожу на работу. Вчера я ходил в кино (gittim ve döndüm).",
+      "Çekimler: идти → иду, идёшь, идут; ехать → еду, едешь, едут; ходить → хожу, ходишь, ходят; ездить → езжу, ездишь, ездят."
+    ],
+    "en": [
+      "Russian has several verbs for “go”. On foot: идти / ходить; by transport: ехать / ездить. The destination is в / на + accusative: в школу, на работу.",
+      "Unidirectional verbs (идти, ехать) describe movement in one direction, now or on one occasion: Сейчас я иду в магазин. Multidirectional verbs (ходить, ездить) describe regular, repeated or round trips: Я каждый день хожу на работу. Вчера я ходил в кино (went and came back).",
+      "Conjugations: идти → иду, идёшь, идут; ехать → еду, едешь, едут; ходить → хожу, ходишь, ходят; ездить → езжу, ездишь, ездят."
+    ]
+  },
+  "pattern": {
+    "tr": "yürüyerek: идти (şimdi, tek yön) / ходить (düzenli) · araçla: ехать / ездить · + в / на + belirtme hâli",
+    "en": "on foot: идти (now, one way) / ходить (regularly) · by transport: ехать / ездить · + в / на + accusative"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Nasıl",
+        "Tek yön / şimdi",
+        "Düzenli / gidip gelme"
+      ],
+      "en": [
+        "How",
+        "One way / now",
+        "Regular / round trip"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "yürüyerek",
+          "en": "on foot"
+        },
+        "идти: иду, идёшь",
+        "ходить: хожу, ходишь"
+      ],
+      [
+        {
+          "tr": "araçla",
+          "en": "by transport"
+        },
+        "ехать: еду, едешь",
+        "ездить: езжу, ездишь"
+      ],
+      [
+        {
+          "tr": "örnek",
+          "en": "example"
+        },
+        "Сейчас я иду домой.",
+        "Я часто хожу в кино."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Сейчас я иду в магазин.",
+      "tr": "Şu anda markete gidiyorum.",
+      "en": "I am walking to the shop now."
+    },
+    {
+      "text": "Я каждый день хожу на работу.",
+      "tr": "Her gün işe (yürüyerek) giderim.",
+      "en": "I walk to work every day."
+    },
+    {
+      "text": "Завтра мы едем в Казань.",
+      "tr": "Yarın Kazan’a gidiyoruz.",
+      "en": "Tomorrow we are going to Kazan."
+    },
+    {
+      "text": "Летом мы часто ездим на море.",
+      "tr": "Yazın sık sık denize gideriz.",
+      "en": "In summer we often go to the seaside."
+    },
+    {
+      "text": "Вчера я ходил в кино.",
+      "tr": "Dün sinemaya gittim (ve döndüm).",
+      "en": "Yesterday I went to the cinema."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Nasıl? Araçla → ехать / ездить.",
+      "Ne zaman? Şimdi, tek yön → ехать.",
+      "Мы едем в Москву."
+    ],
+    "en": [
+      "How? By transport → ехать / ездить.",
+      "When? Now, one way → ехать.",
+      "Мы едем в Москву."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Я каждый день иду на работу.",
+      "right": "Я каждый день хожу на работу.",
+      "tr": "Düzenli hareket → ходить.",
+      "en": "Regular movement → ходить."
+    },
+    {
+      "wrong": "Сейчас я хожу в магазин.",
+      "right": "Сейчас я иду в магазин.",
+      "tr": "Şimdi, tek yön → идти.",
+      "en": "Now, one way → идти."
+    },
+    {
+      "wrong": "Мы идём в Москву на поезде.",
+      "right": "Мы едем в Москву на поезде.",
+      "tr": "Araçla → ехать.",
+      "en": "By transport → ехать."
+    }
+  ],
+  "summary": {
+    "tr": "Yürüyerek: идти (şimdi) / ходить (düzenli, gidip gelme). Araçla: ехать / ездить. Yön: в / на + belirtme hâli.",
+    "en": "On foot: идти (now) / ходить (regular, round trip). By transport: ехать / ездить. Direction: в / на + accusative."
+  },
+  "requires": [
+    "ru.a1.accusative",
+    "ru.a2.past"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Сейчас я ___ в магазин.",
+      "options": [
+        "иду",
+        "хожу",
+        "езжу"
+      ],
+      "answers": [
+        "иду"
+      ],
+      "hint": {
+        "tr": "Şimdi, yürüyerek, tek yön.",
+        "en": "Now, on foot, one way."
+      },
+      "why": {
+        "tr": "идти: иду.",
+        "en": "идти: иду."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Летом мы часто ___ на море.",
+      "options": [
+        "ездим",
+        "едем",
+        "идём"
+      ],
+      "answers": [
+        "ездим"
+      ],
+      "hint": {
+        "tr": "часто → düzenli; deniz uzak.",
+        "en": "часто → regular; the sea is far."
+      },
+      "why": {
+        "tr": "Düzenli + araç → ездить.",
+        "en": "Regular + transport → ездить."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Я каждый день ___ на работу пешком.",
+      "cue": {
+        "tr": "ходить",
+        "en": "ходить"
+      },
+      "answers": [
+        "хожу"
+      ],
+      "hint": {
+        "tr": "Düzenli, yürüyerek.",
+        "en": "Regular, on foot."
+      },
+      "why": {
+        "tr": "ходить → хожу.",
+        "en": "ходить → хожу."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Завтра мы едем в Казань."
+      ],
+      "hint": {
+        "tr": "Zaman, özne, fiil, в + şehir.",
+        "en": "Time, subject, verb, в + city."
+      },
+      "why": {
+        "tr": "Завтра + мы едем + в Казань.",
+        "en": "Завтра + мы едем + в Казань."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Мы идём в Москву на поезде.",
+      "answers": [
+        "Мы едем в Москву на поезде."
+      ],
+      "hint": {
+        "tr": "Trenle yürünür mü?",
+        "en": "Do you walk by train?"
+      },
+      "why": {
+        "tr": "Araçla → едем.",
+        "en": "By transport → едем."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Dün sinemaya gittim (ve döndüm).",
+        "en": "Yesterday I went to the cinema (and came back)."
+      },
+      "answers": [
+        "Вчера я ходил в кино.",
+        "Вчера я ходила в кино.",
+        "Я вчера ходил в кино.",
+        "Я вчера ходила в кино."
+      ],
+      "hint": {
+        "tr": "Gidip gelme → ходить.",
+        "en": "Round trip → ходить."
+      },
+      "why": {
+        "tr": "ходил / ходила.",
+        "en": "ходил / ходила."
+      }
+    }
+  ]
+}

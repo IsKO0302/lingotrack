@@ -1,0 +1,70 @@
+{
+  "id": "tr.a1.to-be",
+  "level": "A1",
+  "title": {"en": "Personal pronouns and “to be”", "ru": "Личные местоимения и связка «быть»"},
+  "goal": {"en": "Say who and what someone is: Ben öğrenciyim, Biz yorgunuz.", "ru": "Говорить, кто и какой кто-то: Ben öğrenciyim, Biz yorgunuz."},
+  "explanation": {
+    "en": [
+      "The personal pronouns are ben (I), sen (you, one person), o (he, she, it), biz (we), siz (you, several people or polite) and onlar (they). Turkish has no word for “am, is, are”: a short personal ending is added to the noun or adjective instead.",
+      "The endings are -(y)Im for ben, -sIn for sen, -(y)Iz for biz, -sInIz for siz. For o there is no ending, and for onlar -lAr is possible but usually left out: O doktor. Onlar doktor.",
+      "The capital I in an ending means one of four vowels, chosen by the last vowel of the word: after a or ı → ı, after e or i → i, after o or u → u, after ö or ü → ü. This is the four-way vowel harmony.",
+      "The y in brackets appears only after a vowel, so that two vowels do not meet: hasta → hastayım, öğrenci → öğrenciyiz. The pronoun itself is often dropped, because the ending already shows the person: Öğrenciyim = I am a student."
+    ],
+    "ru": [
+      "Личные местоимения: ben (я), sen (ты), o (он, она, оно), biz (мы), siz (вы, несколько человек или вежливо) и onlar (они). Слова «есть, являюсь» в турецком нет: к существительному или прилагательному добавляется короткое личное окончание.",
+      "Окончания: -(y)Im для ben, -sIn для sen, -(y)Iz для biz, -sInIz для siz. Для o окончания нет, для onlar возможно -lAr, но его обычно опускают: O doktor. Onlar doktor.",
+      "Заглавная I в окончании означает одну из четырёх гласных — по последней гласной слова: после a или ı → ı, после e или i → i, после o или u → u, после ö или ü → ü. Это четырёхвариантная гармония гласных.",
+      "Буква y в скобках появляется только после гласной, чтобы две гласные не встретились: hasta → hastayım, öğrenci → öğrenciyiz. Само местоимение часто опускают — окончание уже показывает лицо: Öğrenciyim = я студент."
+    ]
+  },
+  "pattern": {"en": "noun / adjective + -(y)Im · -sIn · — · -(y)Iz · -sInIz · (-lAr)", "ru": "существительное / прилагательное + -(y)Im · -sIn · — · -(y)Iz · -sInIz · (-lAr)"},
+  "table": {
+    "columns": {"en": ["Person", "Ending", "yorgun (tired)", "hasta (ill)"], "ru": ["Лицо", "Окончание", "yorgun (усталый)", "hasta (больной)"]},
+    "rows": [
+      ["ben", "-(y)Im", "yorgunum", "hastayım"],
+      ["sen", "-sIn", "yorgunsun", "hastasın"],
+      ["o", "—", "yorgun", "hasta"],
+      ["biz", "-(y)Iz", "yorgunuz", "hastayız"],
+      ["siz", "-sInIz", "yorgunsunuz", "hastasınız"],
+      ["onlar", "(-lAr)", "yorgun(lar)", "hasta(lar)"]
+    ]
+  },
+  "examples": [
+    {"text": "Ben öğrenciyim.", "en": "I am a student.", "ru": "Я студент."},
+    {"text": "Sen çok iyisin.", "en": "You are very kind.", "ru": "Ты очень хороший."},
+    {"text": "O doktor.", "en": "He / she is a doctor.", "ru": "Он / она врач."},
+    {"text": "Biz yorgunuz.", "en": "We are tired.", "ru": "Мы устали."},
+    {"text": "Siz öğretmensiniz.", "en": "You are teachers. / You are a teacher (polite).", "ru": "Вы учителя. / Вы учитель (вежливо)."}
+  ],
+  "steps": {
+    "en": ["Take the word that describes the person: mutlu (happy).", "Find its last vowel: u → the ending will have u.", "Add the ending of the person: biz + -(y)Iz → mutlu + y + uz = mutluyuz (we are happy)."],
+    "ru": ["Возьмите слово, которое описывает человека: mutlu (счастливый).", "Найдите последнюю гласную: u → в окончании будет u.", "Добавьте окончание лица: biz + -(y)Iz → mutlu + y + uz = mutluyuz (мы счастливы)."]
+  },
+  "mistakes": [
+    {"wrong": "Ben hastaım.", "right": "Ben hastayım.", "en": "hasta ends in a vowel, so the buffer y is needed between the two vowels.", "ru": "hasta оканчивается на гласную, поэтому между гласными нужна связка y."},
+    {"wrong": "Biz yorgunız.", "right": "Biz yorgunuz.", "en": "The last vowel of yorgun is u, so the ending takes u, not ı.", "ru": "Последняя гласная в yorgun — u, поэтому в окончании тоже u, а не ı."},
+    {"wrong": "Ben am öğretmen.", "right": "Ben öğretmenim.", "en": "There is no separate word for “am”: the ending -im does its job.", "ru": "Отдельного слова для «являюсь» нет: эту роль выполняет окончание -im."}
+  ],
+  "summary": {"en": "“To be” is an ending: -(y)Im, -sIn, —, -(y)Iz, -sInIz, (-lAr). Its vowel follows the four-way harmony, y appears after a vowel, and the pronoun can be left out.", "ru": "«Быть» — это окончание: -(y)Im, -sIn, —, -(y)Iz, -sInIz, (-lAr). Гласная в нём подчиняется четырёхвариантной гармонии, y появляется после гласной, местоимение можно опустить."},
+  "requires": ["tr.a1.alphabet"],
+  "exercises": [
+    {"type": "choice", "text": "Ben öğrenci___.", "options": ["yim", "im", "sin"], "answers": ["yim"],
+     "hint": {"en": "öğrenci ends in a vowel.", "ru": "öğrenci оканчивается на гласную."},
+     "why": {"en": "ben → -(y)Im. After the vowel i we need y, and i gives i: öğrenciyim. -sin belongs to sen.", "ru": "ben → -(y)Im. После гласной i нужна y, гласная i даёт i: öğrenciyim. -sin — окончание для sen."}},
+    {"type": "choice", "text": "Biz çok yorgun___.", "options": ["uz", "ız", "sunuz"], "answers": ["uz"],
+     "hint": {"en": "The last vowel of yorgun is u.", "ru": "Последняя гласная в yorgun — u."},
+     "why": {"en": "biz → -(y)Iz; after u the vowel is u: yorgunuz. -sunuz is the ending of siz.", "ru": "biz → -(y)Iz; после u гласная u: yorgunuz. -sunuz — окончание для siz."}},
+    {"type": "fill", "text": "Siz doktor___.", "cue": {"en": "(you are doctors)", "ru": "(вы врачи)"}, "answers": ["sunuz"],
+     "hint": {"en": "siz takes -sInIz; look at the last vowel o.", "ru": "siz получает -sInIz; посмотрите на последнюю гласную o."},
+     "why": {"en": "After o the four-way vowel is u: doktor + sunuz = doktorsunuz.", "ru": "После o четырёхвариантная гласная — u: doktor + sunuz = doktorsunuz."}},
+    {"type": "build", "answers": ["Sen çok iyisin."],
+     "hint": {"en": "Pronoun, then “very”, then the adjective with its ending.", "ru": "Местоимение, затем «очень», затем прилагательное с окончанием."},
+     "why": {"en": "Sen + çok (very) + iyi + sin. The word with the ending of “to be” stands at the end.", "ru": "Sen + çok (очень) + iyi + sin. Слово с окончанием «быть» стоит в конце."}},
+    {"type": "correct", "text": "Ben hastaım.", "answers": ["Ben hastayım.", "Hastayım."],
+     "hint": {"en": "Two vowels meet in the last word.", "ru": "В последнем слове встречаются две гласные."},
+     "why": {"en": "hasta ends in a, so the buffer y comes before -ım: hastayım.", "ru": "hasta оканчивается на a, поэтому перед -ım нужна y: hastayım."}},
+    {"type": "translate", "source": {"en": "We are students.", "ru": "Мы студенты."}, "answers": ["Biz öğrenciyiz.", "Öğrenciyiz."],
+     "hint": {"en": "öğrenci + y + the ending of biz.", "ru": "öğrenci + y + окончание для biz."},
+     "why": {"en": "öğrenci ends in i: öğrenci + y + iz = öğrenciyiz. The pronoun biz may be left out.", "ru": "öğrenci оканчивается на i: öğrenci + y + iz = öğrenciyiz. Местоимение biz можно опустить."}}
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "id": "en.b1.perfect-continuous",
+  "level": "B1",
+  "title": {
+    "tr": "Present Perfect Continuous",
+    "ru": "Present Perfect Continuous"
+  },
+  "goal": {
+    "tr": "Şimdiye kadar süren etkinlikleri anlatın: I have been waiting for an hour. It has been raining all day.",
+    "ru": "Рассказывать о длительных действиях до настоящего: I have been waiting for an hour. It has been raining all day."
+  },
+  "explanation": {
+    "tr": [
+      "Present Perfect Continuous = have / has been + fiil-ing. Geçmişte başlayıp şimdiye kadar süren (veya az önce biten) bir etkinliğin süresini vurgular: I have been waiting for an hour. How long have you been learning English?",
+      "Sonucu görünen yakın etkinlikler için de kullanılır: You’re out of breath. Have you been running? (Nefes nefesesin. Koşuyor muydun?)",
+      "Present Perfect Simple sonucu ve miktarı (kaç tane), Continuous ise süreci ve süreyi vurgular: I have written three emails. I have been writing emails all morning. Durum fiilleri (know, like, have = sahip olmak) Continuous ile kullanılmaz: I have known him for years."
+    ],
+    "ru": [
+      "Present Perfect Continuous = have / has been + глагол-ing. Подчёркивает длительность действия, которое началось в прошлом и продолжается до сих пор (или только что закончилось): I have been waiting for an hour. How long have you been learning English?",
+      "Также используется для недавней деятельности с видимыми последствиями: You’re out of breath. Have you been running? (Ты запыхался. Ты бегал?)",
+      "Present Perfect Simple подчёркивает результат и количество, Continuous — процесс и длительность: I have written three emails. I have been writing emails all morning. Глаголы состояния (know, like, have — «иметь») в Continuous не употребляются: I have known him for years."
+    ]
+  },
+  "pattern": {
+    "tr": "have / has been + fiil-ing (+ for / since / How long …?)",
+    "ru": "have / has been + глагол-ing (+ for / since / How long …?)"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Simple: sonuç",
+        "Continuous: süreç"
+      ],
+      "ru": [
+        "Simple: результат",
+        "Continuous: процесс"
+      ]
+    },
+    "rows": [
+      [
+        "I have read two books.",
+        "I have been reading all day."
+      ],
+      [
+        "She has painted the room.",
+        "She has been painting the room."
+      ],
+      [
+        "I have known him for years.",
+        {
+          "tr": "— (know durum fiili)",
+          "ru": "— (know — глагол состояния)"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I have been waiting for an hour.",
+      "tr": "Bir saattir bekliyorum.",
+      "ru": "Я жду уже час."
+    },
+    {
+      "text": "It has been raining all day.",
+      "tr": "Bütün gün yağmur yağıyor.",
+      "ru": "Весь день идёт дождь."
+    },
+    {
+      "text": "How long have you been learning English?",
+      "tr": "Ne zamandır İngilizce öğreniyorsun?",
+      "ru": "Как долго ты учишь английский?"
+    },
+    {
+      "text": "Your eyes are red. Have you been crying?",
+      "tr": "Gözlerin kırmızı. Ağlıyor muydun?",
+      "ru": "У тебя красные глаза. Ты плакал?"
+    },
+    {
+      "text": "She has been working here since March.",
+      "tr": "Martan beri burada çalışıyor.",
+      "ru": "Она работает здесь с марта."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Süreç mi sonuç mu? Süreç → Continuous.",
+      "have / has been: she → has been.",
+      "-ing ekleyin: She has been working since March."
+    ],
+    "ru": [
+      "Процесс или результат? Процесс → Continuous.",
+      "have / has been: she → has been.",
+      "Добавьте -ing: She has been working since March."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I am waiting for an hour.",
+      "right": "I have been waiting for an hour.",
+      "tr": "Şimdiye kadar süren süre → have been + -ing.",
+      "ru": "Длительность до сих пор → have been + -ing."
+    },
+    {
+      "wrong": "She has been knowing him for years.",
+      "right": "She has known him for years.",
+      "tr": "know durum fiilidir.",
+      "ru": "know — глагол состояния."
+    },
+    {
+      "wrong": "I have been written three letters.",
+      "right": "I have written three letters.",
+      "tr": "Miktar ve sonuç → Present Perfect Simple.",
+      "ru": "Количество и результат → Present Perfect Simple."
+    }
+  ],
+  "summary": {
+    "tr": "have / has been + -ing: süre ve süreç (How long, for, since). Sonuç ve miktar: Present Perfect Simple. Durum fiilleri: Simple.",
+    "ru": "have / has been + -ing: длительность и процесс (How long, for, since). Результат и количество: Present Perfect Simple. Глаголы состояния: Simple."
+  },
+  "requires": [
+    "en.b1.perfect-vs-past"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "I ___ for an hour.",
+      "options": [
+        "have been waiting",
+        "am waiting",
+        "waited"
+      ],
+      "answers": [
+        "have been waiting"
+      ],
+      "hint": {
+        "tr": "Bir saattir sürüyor.",
+        "ru": "Длится уже час."
+      },
+      "why": {
+        "tr": "Şimdiye kadar süren süreç.",
+        "ru": "Процесс до сих пор."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "She ___ him for years.",
+      "options": [
+        "has known",
+        "has been knowing",
+        "knows"
+      ],
+      "answers": [
+        "has known"
+      ],
+      "hint": {
+        "tr": "know durum fiilidir.",
+        "ru": "know — глагол состояния."
+      },
+      "why": {
+        "tr": "Durum → Present Perfect Simple.",
+        "ru": "Состояние → Present Perfect Simple."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "How long have you ___ learning English?",
+      "cue": {
+        "tr": "süreç",
+        "ru": "процесс"
+      },
+      "answers": [
+        "been"
+      ],
+      "hint": {
+        "tr": "have + ? + -ing.",
+        "ru": "have + ? + -ing."
+      },
+      "why": {
+        "tr": "have been learning.",
+        "ru": "have been learning."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "It has been raining all day."
+      ],
+      "hint": {
+        "tr": "Özne, has been, -ing, süre.",
+        "ru": "Подлежащее, has been, -ing, время."
+      },
+      "why": {
+        "tr": "It + has been raining + all day.",
+        "ru": "It + has been raining + all day."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I am waiting for an hour.",
+      "answers": [
+        "I have been waiting for an hour.",
+        "I've been waiting for an hour."
+      ],
+      "hint": {
+        "tr": "Süre şimdiye kadar sürüyor.",
+        "ru": "Длительность до сих пор."
+      },
+      "why": {
+        "tr": "have been waiting.",
+        "ru": "have been waiting."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Martan beri burada çalışıyor.",
+        "ru": "Она работает здесь с марта."
+      },
+      "answers": [
+        "She has been working here since March.",
+        "She's been working here since March.",
+        "She has worked here since March."
+      ],
+      "hint": {
+        "tr": "has been + working + since.",
+        "ru": "has been + working + since."
+      },
+      "why": {
+        "tr": "Başlangıç noktası → since.",
+        "ru": "Точка отсчёта → since."
+      }
+    }
+  ]
+}

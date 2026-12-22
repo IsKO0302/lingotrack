@@ -1,0 +1,70 @@
+{
+  "id": "tr.a1.present",
+  "level": "A1",
+  "title": {"en": "The present continuous: -iyor", "ru": "Настоящее время: -iyor"},
+  "goal": {"en": "Say what someone is doing now or these days: Türkçe öğreniyorum.", "ru": "Говорить, что кто-то делает сейчас или в последнее время: Türkçe öğreniyorum."},
+  "explanation": {
+    "en": [
+      "The dictionary form of a verb ends in -mak or -mek: gelmek (to come), yapmak (to do). Take this ending away to get the stem: gel-, yap-.",
+      "The present continuous is stem + -(I)yor + personal ending. The I follows the four-way harmony of the stem: gel-iyor, yap-ıyor, otur-uyor, gör-üyor. If the stem ends in a vowel, only -yor is added: oku-yor.",
+      "A stem ending in a or e changes this vowel to ı, i, u or ü: bekle → bekliyor, anla → anlıyor, ara → arıyor. Some verbs change t to d: git → gidiyor, et → ediyor.",
+      "The personal endings are -um, -sun, —, -uz, -sunuz, -lar: always with u, because yor has o. The negative is -mIyor: gelmiyorum, yapmıyorsun. This tense is used for actions happening now and for current situations: Ankara’da yaşıyorum."
+    ],
+    "ru": [
+      "Словарная форма глагола оканчивается на -mak или -mek: gelmek (приходить), yapmak (делать). Если убрать это окончание, получится основа: gel-, yap-.",
+      "Настоящее время: основа + -(I)yor + личное окончание. I подчиняется четырёхвариантной гармонии основы: gel-iyor, yap-ıyor, otur-uyor, gör-üyor. Если основа на гласную, добавляется только -yor: oku-yor.",
+      "Если основа оканчивается на a или e, эта гласная превращается в ı, i, u или ü: bekle → bekliyor, anla → anlıyor, ara → arıyor. Некоторые глаголы меняют t на d: git → gidiyor, et → ediyor.",
+      "Личные окончания: -um, -sun, —, -uz, -sunuz, -lar — всегда с u, потому что в yor есть o. Отрицание — -mIyor: gelmiyorum, yapmıyorsun. Время используется для действий в момент речи и для текущих ситуаций: Ankara’da yaşıyorum."
+    ]
+  },
+  "pattern": {"en": "stem + -(I)yor + -um / -sun / — / -uz / -sunuz / -lar · negative: stem + -mIyor + ending", "ru": "основа + -(I)yor + -um / -sun / — / -uz / -sunuz / -lar · отрицание: основа + -mIyor + окончание"},
+  "table": {
+    "columns": {"en": ["Person", "gelmek (come)", "yapmak (do)", "negative"], "ru": ["Лицо", "gelmek (приходить)", "yapmak (делать)", "отрицание"]},
+    "rows": [
+      ["ben", "geliyorum", "yapıyorum", "gelmiyorum"],
+      ["sen", "geliyorsun", "yapıyorsun", "gelmiyorsun"],
+      ["o", "geliyor", "yapıyor", "gelmiyor"],
+      ["biz", "geliyoruz", "yapıyoruz", "gelmiyoruz"],
+      ["siz", "geliyorsunuz", "yapıyorsunuz", "gelmiyorsunuz"],
+      ["onlar", "geliyorlar", "yapıyorlar", "gelmiyorlar"]
+    ]
+  },
+  "examples": [
+    {"text": "Ben Türkçe öğreniyorum.", "en": "I am learning Turkish.", "ru": "Я учу турецкий."},
+    {"text": "Sen ne yapıyorsun?", "en": "What are you doing?", "ru": "Что ты делаешь?"},
+    {"text": "Ali kitap okuyor.", "en": "Ali is reading a book.", "ru": "Али читает книгу."},
+    {"text": "Biz seni bekliyoruz.", "en": "We are waiting for you.", "ru": "Мы тебя ждём."},
+    {"text": "Onlar bugün gelmiyor.", "en": "They are not coming today.", "ru": "Они сегодня не придут."}
+  ],
+  "steps": {
+    "en": ["Take the infinitive and drop -mak / -mek: çalışmak → çalış.", "Add -(I)yor with the right vowel: ş after ı → çalışıyor.", "Add the personal ending: biz → -uz: çalışıyoruz (we are working)."],
+    "ru": ["Возьмите инфинитив и уберите -mak / -mek: çalışmak → çalış.", "Добавьте -(I)yor с нужной гласной: после ı → çalışıyor.", "Добавьте личное окончание: biz → -uz: çalışıyoruz (мы работаем)."]
+  },
+  "mistakes": [
+    {"wrong": "Ben Türkçe öğrenyorum.", "right": "Ben Türkçe öğreniyorum.", "en": "After a consonant the connecting vowel is needed: öğren + iyor.", "ru": "После согласной нужна соединительная гласная: öğren + iyor."},
+    {"wrong": "Ben bekleyorum.", "right": "Ben bekliyorum.", "en": "The final e of the stem becomes i before -yor.", "ru": "Конечная e основы перед -yor переходит в i."},
+    {"wrong": "Ali gitiyor.", "right": "Ali gidiyor.", "en": "git- changes t to d before a vowel.", "ru": "У git- перед гласной t переходит в d."}
+  ],
+  "summary": {"en": "stem + -(I)yor + -um, -sun, —, -uz, -sunuz, -lar. a/e at the end of the stem become ı/i/u/ü. Negative: -mIyor.", "ru": "основа + -(I)yor + -um, -sun, —, -uz, -sunuz, -lar. Конечные a/e основы переходят в ı/i/u/ü. Отрицание: -mIyor."},
+  "requires": ["tr.a1.to-be"],
+  "exercises": [
+    {"type": "choice", "text": "Ben şimdi kitap oku___.", "options": ["yorum", "uyorum", "yorsun"], "answers": ["yorum"],
+     "hint": {"en": "oku- already ends in a vowel.", "ru": "oku- уже оканчивается на гласную."},
+     "why": {"en": "After a vowel only -yor is added, then -um for ben: okuyorum.", "ru": "После гласной добавляется только -yor, затем -um для ben: okuyorum."}},
+    {"type": "choice", "text": "Sen ne yap___?", "options": ["ıyorsun", "iyorsun", "yorsun"], "answers": ["ıyorsun"],
+     "hint": {"en": "The vowel of yap- is a.", "ru": "Гласная в yap- — a."},
+     "why": {"en": "After a the vowel is ı: yap + ıyor + sun = yapıyorsun.", "ru": "После a гласная ı: yap + ıyor + sun = yapıyorsun."}},
+    {"type": "fill", "text": "Biz burada bekl___.", "cue": {"en": "(we are waiting)", "ru": "(мы ждём)"}, "answers": ["iyoruz"],
+     "hint": {"en": "The e at the end of bekle- changes.", "ru": "Конечная e основы bekle- меняется."},
+     "why": {"en": "bekle + yor → bekliyor; + uz for biz: bekliyoruz.", "ru": "bekle + yor → bekliyor; + uz для biz: bekliyoruz."}},
+    {"type": "build", "answers": ["Ali şimdi televizyon izliyor."],
+     "hint": {"en": "The verb stands at the end of a Turkish sentence.", "ru": "Глагол в турецком стоит в конце предложения."},
+     "why": {"en": "Ali + şimdi (now) + televizyon (TV) + izliyor (is watching).", "ru": "Ali + şimdi (сейчас) + televizyon (телевизор) + izliyor (смотрит)."}},
+    {"type": "correct", "text": "Ben Türkçe öğrenyorum.", "answers": ["Ben Türkçe öğreniyorum.", "Türkçe öğreniyorum."],
+     "hint": {"en": "The stem öğren- ends in a consonant.", "ru": "Основа öğren- оканчивается на согласную."},
+     "why": {"en": "After a consonant -(I)yor keeps its vowel: öğren + iyor + um.", "ru": "После согласной у -(I)yor есть гласная: öğren + iyor + um."}},
+    {"type": "translate", "source": {"en": "We are not working today.", "ru": "Сегодня мы не работаем."}, "answers": ["Biz bugün çalışmıyoruz.", "Bugün çalışmıyoruz."], "anyOrder": true,
+     "hint": {"en": "çalışmak = to work; the negative is -mIyor.", "ru": "çalışmak = работать; отрицание -mIyor."},
+     "why": {"en": "çalış + mıyor + uz = çalışmıyoruz; bugün = today.", "ru": "çalış + mıyor + uz = çalışmıyoruz; bugün = сегодня."}}
+  ]
+}

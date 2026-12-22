@@ -1,0 +1,259 @@
+{
+  "id": "ru.b2.government",
+  "level": "B2",
+  "title": {
+    "tr": "Fiillerin hâl yönetimi",
+    "en": "Verb government: which case a verb takes"
+  },
+  "goal": {
+    "tr": "Fiillerden sonra doğru hâli kullanın: бояться темноты, помогать другу, интересоваться музыкой, ждать автобус / автобуса.",
+    "en": "Use the right case after verbs: бояться темноты, помогать другу, интересоваться музыкой, ждать автобус / автобуса."
+  },
+  "explanation": {
+    "tr": [
+      "Her fiil nesnesinin hâlini belirler ve bu Türkçeden veya İngilizceden farklı olabilir. İlgi hâli: бояться (korkmak), избегать, достигать: Я боюсь темноты. Yönelme hâli: помогать (yardım etmek), звонить, советовать, мешать: Я помогаю другу.",
+      "Araç hâli: интересоваться (ilgilenmek), заниматься, гордиться, пользоваться, руководить: Она интересуется музыкой. Он гордится сыном. Belirtme hâli: любить, видеть, ждать (belirli bir şey için): Я жду автобус / Я жду маму.",
+      "Edatlı yönetim: думать о + bulunma, верить в + belirtme, готовиться к + yönelme, отличаться от + ilgi, жениться на + bulunma: Я думаю о тебе. Он верит в успех. Мы готовимся к экзамену."
+    ],
+    "en": [
+      "Each verb decides its object’s case, often differently from English. Genitive: бояться (be afraid of), избегать, достигать: Я боюсь темноты. Dative: помогать (help), звонить, советовать, мешать: Я помогаю другу (not “help my friend” in the accusative).",
+      "Instrumental: интересоваться (be interested in), заниматься, гордиться, пользоваться, руководить: Она интересуется музыкой. Он гордится сыном. Accusative: любить, видеть, ждать (something specific): Я жду автобус / Я жду маму.",
+      "Government with prepositions: думать о + prepositional, верить в + accusative, готовиться к + dative, отличаться от + genitive, жениться на + prepositional: Я думаю о тебе. Он верит в успех. Мы готовимся к экзамену."
+    ]
+  },
+  "pattern": {
+    "tr": "ilgi: бояться · yönelme: помогать, звонить · araç: интересоваться, заниматься · edatlı: думать о, верить в, готовиться к",
+    "en": "genitive: бояться · dative: помогать, звонить · instrumental: интересоваться, заниматься · with prepositions: думать о, верить в, готовиться к"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Hâl",
+        "Fiiller",
+        "Örnek"
+      ],
+      "en": [
+        "Case",
+        "Verbs",
+        "Example"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "ilgi",
+          "en": "genitive"
+        },
+        "бояться, избегать",
+        "боюсь темноты"
+      ],
+      [
+        {
+          "tr": "yönelme",
+          "en": "dative"
+        },
+        "помогать, звонить, мешать",
+        "помогаю другу"
+      ],
+      [
+        {
+          "tr": "araç",
+          "en": "instrumental"
+        },
+        "интересоваться, заниматься, гордиться",
+        "интересуюсь музыкой"
+      ],
+      [
+        {
+          "tr": "belirtme",
+          "en": "accusative"
+        },
+        "любить, ждать, видеть",
+        "жду автобус"
+      ],
+      [
+        {
+          "tr": "edatlı",
+          "en": "with prepositions"
+        },
+        "думать о, верить в, готовиться к",
+        "готовлюсь к экзамену"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Ребёнок боится темноты.",
+      "tr": "Çocuk karanlıktan korkuyor.",
+      "en": "The child is afraid of the dark."
+    },
+    {
+      "text": "Я помогаю брату с математикой.",
+      "tr": "Kardeşime matematikte yardım ediyorum.",
+      "en": "I help my brother with maths."
+    },
+    {
+      "text": "Она интересуется историей.",
+      "tr": "O tarihle ilgileniyor.",
+      "en": "She is interested in history."
+    },
+    {
+      "text": "Мы готовимся к экзамену.",
+      "tr": "Sınava hazırlanıyoruz.",
+      "en": "We are preparing for the exam."
+    },
+    {
+      "text": "Родители гордятся дочерью.",
+      "tr": "Anne babası kızlarıyla gurur duyuyor.",
+      "en": "The parents are proud of their daughter."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Fiil: заниматься.",
+      "заниматься + araç hâli.",
+      "Я занимаюсь музыкой."
+    ],
+    "en": [
+      "Verb: заниматься.",
+      "заниматься + instrumental.",
+      "Я занимаюсь музыкой."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Я помогаю брата.",
+      "right": "Я помогаю брату.",
+      "tr": "помогать + yönelme hâli.",
+      "en": "помогать + dative."
+    },
+    {
+      "wrong": "Она интересуется историю.",
+      "right": "Она интересуется историей.",
+      "tr": "интересоваться + araç hâli.",
+      "en": "интересоваться + instrumental."
+    },
+    {
+      "wrong": "Я боюсь собаку.",
+      "right": "Я боюсь собак.",
+      "tr": "бояться + ilgi hâli (genel olarak: собак).",
+      "en": "бояться + genitive (in general: собак)."
+    }
+  ],
+  "summary": {
+    "tr": "Fiille birlikte hâlini öğrenin: бояться + ilgi, помогать + yönelme, интересоваться + araç, думать о + bulunma, готовиться к + yönelme.",
+    "en": "Learn each verb with its case: бояться + gen., помогать + dat., интересоваться + instr., думать о + prep., готовиться к + dat."
+  },
+  "requires": [
+    "ru.a2.instrumental"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Ребёнок боится ___.",
+      "options": [
+        "темноты",
+        "темноту",
+        "темнотой"
+      ],
+      "answers": [
+        "темноты"
+      ],
+      "hint": {
+        "tr": "бояться hangi hâli ister?",
+        "en": "Which case does бояться take?"
+      },
+      "why": {
+        "tr": "İlgi: темноты.",
+        "en": "Genitive: темноты."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Она интересуется ___.",
+      "options": [
+        "историей",
+        "историю",
+        "истории"
+      ],
+      "answers": [
+        "историей"
+      ],
+      "hint": {
+        "tr": "интересоваться + ?",
+        "en": "интересоваться + ?"
+      },
+      "why": {
+        "tr": "Araç: историей.",
+        "en": "Instrumental: историей."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Я помогаю ___ с математикой.",
+      "cue": {
+        "tr": "брат",
+        "en": "брат"
+      },
+      "answers": [
+        "брату"
+      ],
+      "hint": {
+        "tr": "помогать кому?",
+        "en": "помогать кому?"
+      },
+      "why": {
+        "tr": "Yönelme: брату.",
+        "en": "Dative: брату."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Мы готовимся к экзамену."
+      ],
+      "hint": {
+        "tr": "Özne, fiil, к + yönelme.",
+        "en": "Subject, verb, к + dative."
+      },
+      "why": {
+        "tr": "Мы + готовимся + к экзамену.",
+        "en": "Мы + готовимся + к экзамену."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Я помогаю брата.",
+      "answers": [
+        "Я помогаю брату."
+      ],
+      "hint": {
+        "tr": "помогать + hangi hâl?",
+        "en": "помогать + which case?"
+      },
+      "why": {
+        "tr": "брату.",
+        "en": "брату."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Seni düşünüyorum.",
+        "en": "I am thinking about you."
+      },
+      "answers": [
+        "Я думаю о тебе.",
+        "Думаю о тебе."
+      ],
+      "hint": {
+        "tr": "думать о + bulunma.",
+        "en": "думать о + prepositional."
+      },
+      "why": {
+        "tr": "о тебе.",
+        "en": "о тебе."
+      }
+    }
+  ]
+}

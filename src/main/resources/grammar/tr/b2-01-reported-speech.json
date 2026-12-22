@@ -1,0 +1,66 @@
+{
+  "id": "tr.b2.reported-speech",
+  "level": "B2",
+  "title": {"en": "Reported speech: -dığını söyledi", "ru": "Косвенная речь: -dığını söyledi"},
+  "goal": {"en": "Retell what someone said or asked: Yorgun olduğunu söyledi. Erken gelmemi söyledi.", "ru": "Пересказывать сказанное и просьбы: Yorgun olduğunu söyledi. Erken gelmemi söyledi."},
+  "explanation": {
+    "en": [
+      "Direct speech is quoted and followed by dedi (said) or diye + another verb: Ali “Yorgunum” dedi. Ali “Yorgunum” diye cevap verdi.",
+      "In reported speech the reported sentence becomes a noun clause with -DIk (past / present) or -(y)AcAk (future) + possessive + accusative, followed by söyledi: Ali yorgun olduğunu söyledi (Ali said that he was tired). Ali yarın geleceğini söyledi. With nouns and adjectives olmak is used: hasta olduğunu.",
+      "The possessive agrees with the subject of the reported clause: Yorgun olduğumu söyledim (I said I was tired). A reported request uses -mA + possessive + accusative: Annem bana erken gelmemi söyledi (My mother told me to come early)."
+    ],
+    "ru": [
+      "Прямая речь цитируется, после неё стоит dedi (сказал) или diye + другой глагол: Ali “Yorgunum” dedi. Ali “Yorgunum” diye cevap verdi.",
+      "В косвенной речи пересказанное предложение становится именным оборотом: -DIk (прошлое / настоящее) или -(y)AcAk (будущее) + притяжательный аффикс + винительный падеж, затем söyledi: Ali yorgun olduğunu söyledi (Али сказал, что устал). Ali yarın geleceğini söyledi. С существительными и прилагательными используется olmak: hasta olduğunu.",
+      "Притяжательный аффикс согласуется с подлежащим пересказанного предложения: Yorgun olduğumu söyledim (Я сказал, что устал). Пересказанная просьба — -mA + притяжательный аффикс + винительный падеж: Annem bana erken gelmemi söyledi (Мама сказала мне прийти пораньше)."
+    ]
+  },
+  "pattern": {"en": "statement: stem + -DIğI / -(y)AcAğI + possessive + -nI + söyledi · request: stem + -mA + possessive + -nI + söyledi", "ru": "утверждение: основа + -DIğI / -(y)AcAğI + притяж. + -nI + söyledi · просьба: основа + -mA + притяж. + -nI + söyledi"},
+  "table": {
+    "columns": {"en": ["Direct", "Reported"], "ru": ["Прямая речь", "Косвенная речь"]},
+    "rows": [
+      ["Ali: “Yorgunum.”", "Ali yorgun olduğunu söyledi."],
+      ["Ali: “Dün geldim.”", "Ali dün geldiğini söyledi."],
+      ["Ali: “Yarın geleceğim.”", "Ali yarın geleceğini söyledi."],
+      ["Annem: “Erken gel!”", "Annem bana erken gelmemi söyledi."]
+    ]
+  },
+  "examples": [
+    {"text": "Ali yorgun olduğunu söyledi.", "en": "Ali said that he was tired.", "ru": "Али сказал, что устал."},
+    {"text": "Ayşe yarın geleceğini söyledi.", "en": "Ayşe said that she would come tomorrow.", "ru": "Айше сказала, что придёт завтра."},
+    {"text": "Öğretmen sınavın zor olacağını söyledi.", "en": "The teacher said that the exam would be difficult.", "ru": "Учитель сказал, что экзамен будет трудным."},
+    {"text": "Annem bana erken gelmemi söyledi.", "en": "My mother told me to come early.", "ru": "Мама сказала мне прийти пораньше."},
+    {"text": "Ali “Yorgunum” diye cevap verdi.", "en": "Ali answered, “I’m tired.”", "ru": "Али ответил: «Я устал»."}
+  ],
+  "steps": {
+    "en": ["Start from the direct words: Ayşe: “Hastayım.”", "Turn the predicate into a noun clause: hasta ol + duğ + u + nu = hasta olduğunu.", "Add the reporting verb: Ayşe hasta olduğunu söyledi."],
+    "ru": ["Начните с прямых слов: Ayşe: “Hastayım.”", "Превратите сказуемое в именной оборот: hasta ol + duğ + u + nu = hasta olduğunu.", "Добавьте глагол речи: Ayşe hasta olduğunu söyledi."]
+  },
+  "mistakes": [
+    {"wrong": "Ben yorgun olduğunu söyledim.", "right": "Ben yorgun olduğumu söyledim.", "en": "The subject is ben, so the possessive is -um.", "ru": "Подлежащее — ben, поэтому притяжательный аффикс -um."},
+    {"wrong": "Ali yarın geldiğini söyledi.", "right": "Ali yarın geleceğini söyledi.", "en": "For a future action the clause takes -(y)AcAk.", "ru": "Для будущего действия оборот получает -(y)AcAk."},
+    {"wrong": "Ali hasta söyledi.", "right": "Ali hasta olduğunu söyledi.", "en": "With an adjective the clause needs olmak: olduğunu.", "ru": "С прилагательным нужен глагол olmak: olduğunu."}
+  ],
+  "summary": {"en": "He said that … = -DIğInI / -(y)AcAğInI söyledi (possessive = subject). He told me to … = -mAmI söyledi. Direct quote + dedi / diye.", "ru": "Он сказал, что … = -DIğInI / -(y)AcAğInI söyledi (притяжательный = подлежащее). Сказал мне сделать … = -mAmI söyledi. Прямая цитата + dedi / diye."},
+  "requires": ["tr.b1.verbal-nouns"],
+  "exercises": [
+    {"type": "choice", "text": "Ali yarın gel___ söyledi.", "options": ["eceğini", "eceğimi", "diğimi"], "answers": ["eceğini"],
+     "hint": {"en": "Future, and the subject is Ali.", "ru": "Будущее, подлежащее — Али."},
+     "why": {"en": "Future clause of a third person: gel + eceğ + i + ni.", "ru": "Будущий оборот третьего лица: gel + eceğ + i + ni."}},
+    {"type": "choice", "text": "Ali, “Yorgunum” ___.", "options": ["dedi", "olduğunu", "diye"], "answers": ["dedi"],
+     "hint": {"en": "A direct quote needs a verb of saying after it.", "ru": "После прямой цитаты нужен глагол речи."},
+     "why": {"en": "Direct speech + dedi. diye needs another verb after it; olduğunu is for reported speech.", "ru": "Прямая речь + dedi. После diye нужен ещё глагол; olduğunu — для косвенной речи."}},
+    {"type": "fill", "text": "Ayşe hasta ol___ söyledi.", "cue": {"en": "(that she was ill)", "ru": "(что она больна)"}, "answers": ["duğunu"],
+     "hint": {"en": "-DIk + third person possessive + accusative.", "ru": "-DIk + притяжательный 3-го лица + винительный."},
+     "why": {"en": "ol + duk + u + nu → olduğunu (k → ğ).", "ru": "ol + duk + u + nu → olduğunu (k → ğ)."}},
+    {"type": "build", "answers": ["Öğretmen sınavın zor olacağını söyledi."],
+     "hint": {"en": "Speaker, the subject of the clause in the genitive, the clause, söyledi.", "ru": "Говорящий, подлежащее оборота в родительном, оборот, söyledi."},
+     "why": {"en": "sınavın (of the exam) + zor olacağını (that it will be hard) + söyledi.", "ru": "sınavın (экзамена) + zor olacağını (что будет трудным) + söyledi."}},
+    {"type": "correct", "text": "Ben yorgun olduğunu söyledim.", "answers": ["Ben yorgun olduğumu söyledim.", "Yorgun olduğumu söyledim."],
+     "hint": {"en": "Who was tired?", "ru": "Кто устал?"},
+     "why": {"en": "I was tired → olduğumu.", "ru": "Устал я → olduğumu."}},
+    {"type": "translate", "source": {"en": "He said that he would come tomorrow.", "ru": "Он сказал, что придёт завтра."}, "answers": ["Yarın geleceğini söyledi.", "O yarın geleceğini söyledi."],
+     "hint": {"en": "-(y)AcAk + possessive + accusative + söyledi.", "ru": "-(y)AcAk + притяжательный + винительный + söyledi."},
+     "why": {"en": "gel + eceğ + i + ni söyledi.", "ru": "gel + eceğ + i + ni söyledi."}}
+  ]
+}

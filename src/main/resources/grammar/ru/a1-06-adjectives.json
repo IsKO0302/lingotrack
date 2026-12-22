@@ -1,0 +1,262 @@
+{
+  "id": "ru.a1.adjectives",
+  "level": "A1",
+  "title": {
+    "tr": "Sıfatların uyumu",
+    "en": "Adjective agreement"
+  },
+  "goal": {
+    "tr": "Sıfatı isme uydurun: новый дом, новая машина, новое окно, новые книги.",
+    "en": "Make adjectives agree: новый дом, новая машина, новое окно, новые книги."
+  },
+  "explanation": {
+    "tr": [
+      "Rusça sıfatlar isimden önce gelir ve onun cinsiyetine ve sayısına uyar: новый дом (eril), новая машина (dişil), новое окно (nötr), новые книги (çoğul).",
+      "Eril sonlar -ый, -ий veya vurgulu -ой: новый, синий, большой. Dişil -ая / -яя, nötr -ое / -ее, çoğul -ые / -ие. г, к, х, ж, ш, ч, щ’dan sonra ы yerine и yazılır: русский, хорошие.",
+      "Soru sözcüğü de aynı şekilde uyar: какой дом?, какая машина?, какое окно?, какие книги? Sıfat yüklem de olabilir: Дом большой (Ev büyük)."
+    ],
+    "en": [
+      "Russian adjectives come before the noun and agree with its gender and number: новый дом (masc.), новая машина (fem.), новое окно (neut.), новые книги (plural).",
+      "Masculine endings are -ый, -ий or stressed -ой: новый, синий, большой. Feminine -ая / -яя, neuter -ое / -ее, plural -ые / -ие. After г, к, х, ж, ш, ч, щ write и instead of ы: русский, хорошие.",
+      "The question word agrees too: какой дом?, какая машина?, какое окно?, какие книги? An adjective can also be the predicate: Дом большой (The house is big)."
+    ]
+  },
+  "pattern": {
+    "tr": "он: -ый / -ий / -ой · она: -ая / -яя · оно: -ое / -ее · мн.: -ые / -ие",
+    "en": "он: -ый / -ий / -ой · она: -ая / -яя · оно: -ое / -ее · plural: -ые / -ие"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Anlam",
+        "он",
+        "она",
+        "оно",
+        "мн. ч."
+      ],
+      "en": [
+        "Meaning",
+        "он",
+        "она",
+        "оно",
+        "plural"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "yeni",
+          "en": "new"
+        },
+        "новый",
+        "новая",
+        "новое",
+        "новые"
+      ],
+      [
+        {
+          "tr": "büyük",
+          "en": "big"
+        },
+        "большой",
+        "большая",
+        "большое",
+        "большие"
+      ],
+      [
+        {
+          "tr": "iyi",
+          "en": "good"
+        },
+        "хороший",
+        "хорошая",
+        "хорошее",
+        "хорошие"
+      ],
+      [
+        {
+          "tr": "mavi",
+          "en": "blue"
+        },
+        "синий",
+        "синяя",
+        "синее",
+        "синие"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "У меня новая машина.",
+      "tr": "Yeni bir arabam var.",
+      "en": "I have a new car."
+    },
+    {
+      "text": "Это большой город.",
+      "tr": "Bu büyük bir şehir.",
+      "en": "This is a big city."
+    },
+    {
+      "text": "Какое красивое море!",
+      "tr": "Ne güzel bir deniz!",
+      "en": "What a beautiful sea!"
+    },
+    {
+      "text": "Это хорошие книги.",
+      "tr": "Bunlar iyi kitaplar.",
+      "en": "These are good books."
+    },
+    {
+      "text": "Мой брат высокий.",
+      "tr": "Erkek kardeşim uzun boylu.",
+      "en": "My brother is tall."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "İsmin cinsiyeti: машина → dişil.",
+      "Sıfat sonu: -ая.",
+      "новая машина."
+    ],
+    "en": [
+      "Noun gender: машина → feminine.",
+      "Adjective ending: -ая.",
+      "новая машина."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "новый машина",
+      "right": "новая машина",
+      "tr": "машина dişil → -ая.",
+      "en": "машина is feminine → -ая."
+    },
+    {
+      "wrong": "хорошые книги",
+      "right": "хорошие книги",
+      "tr": "ш’den sonra и.",
+      "en": "After ш write и."
+    },
+    {
+      "wrong": "большой окно",
+      "right": "большое окно",
+      "tr": "окно nötr → -ое.",
+      "en": "окно is neuter → -ое."
+    }
+  ],
+  "summary": {
+    "tr": "Sıfat isme uyar: -ый / -ой / -ий, -ая, -ое, -ые; г, к, х, ж, ш, ч, щ sonrası и.",
+    "en": "Adjective agrees: -ый / -ой / -ий, -ая, -ое, -ые; и after г, к, х, ж, ш, ч, щ."
+  },
+  "requires": [
+    "ru.a1.gender"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "У меня ___ машина.",
+      "options": [
+        "новая",
+        "новый",
+        "новое"
+      ],
+      "answers": [
+        "новая"
+      ],
+      "hint": {
+        "tr": "машина dişil.",
+        "en": "машина is feminine."
+      },
+      "why": {
+        "tr": "-ая: новая.",
+        "en": "-ая: новая."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Это ___ книги.",
+      "options": [
+        "хорошие",
+        "хорошые",
+        "хорошая"
+      ],
+      "answers": [
+        "хорошие"
+      ],
+      "hint": {
+        "tr": "Çoğul ve ш.",
+        "en": "Plural and ш."
+      },
+      "why": {
+        "tr": "ш’dan sonra и: хорошие.",
+        "en": "и after ш: хорошие."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Какое ___ море!",
+      "cue": {
+        "tr": "güzel / beautiful",
+        "en": "красивый"
+      },
+      "answers": [
+        "красивое"
+      ],
+      "hint": {
+        "tr": "море nötr.",
+        "en": "море is neuter."
+      },
+      "why": {
+        "tr": "-ое: красивое.",
+        "en": "-ое: красивое."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Это большой город."
+      ],
+      "hint": {
+        "tr": "Это + sıfat + isim.",
+        "en": "Это + adjective + noun."
+      },
+      "why": {
+        "tr": "город eril → большой.",
+        "en": "город is masculine → большой."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Это большой окно.",
+      "answers": [
+        "Это большое окно."
+      ],
+      "hint": {
+        "tr": "окно’nun cinsiyeti?",
+        "en": "What gender is окно?"
+      },
+      "why": {
+        "tr": "Nötr → большое.",
+        "en": "Neuter → большое."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Bunlar yeni kitaplar.",
+        "en": "These are new books."
+      },
+      "answers": [
+        "Это новые книги."
+      ],
+      "hint": {
+        "tr": "Çoğul → -ые.",
+        "en": "Plural → -ые."
+      },
+      "why": {
+        "tr": "новые книги.",
+        "en": "новые книги."
+      }
+    }
+  ]
+}

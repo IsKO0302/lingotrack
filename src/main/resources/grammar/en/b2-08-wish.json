@@ -1,0 +1,253 @@
+{
+  "id": "en.b2.wish",
+  "level": "B2",
+  "title": {
+    "tr": "Dilek ve pişmanlık: wish, if only",
+    "ru": "Сожаление и желание: wish, if only"
+  },
+  "goal": {
+    "tr": "Şimdiki ve geçmişteki durumlar için dilek ve pişmanlık bildirin: I wish I had more time. I wish I hadn’t said that.",
+    "ru": "Выражать сожаление о настоящем и прошлом: I wish I had more time. I wish I hadn’t said that."
+  },
+  "explanation": {
+    "tr": [
+      "Şimdiki bir durumdan memnun değilsek wish + Past Simple kullanırız: I wish I had more time (zamanım yok). I wish I were taller. If only aynı anlamı daha güçlü verir: If only I knew the answer!",
+      "Geçmişle ilgili pişmanlık için wish + Past Perfect: I wish I hadn’t said that (söyledim ve pişmanım). If only I had listened to you!",
+      "Başka birinin davranışından şikâyet veya değişiklik isteği için wish + would: I wish you would stop talking (Keşke konuşmayı bıraksan). Kendi durumumuz için would kullanılmaz: I wish I had a car (not: I wish I would have a car)."
+    ],
+    "ru": [
+      "Сожаление о настоящем: wish + Past Simple: I wish I had more time (времени нет — «жаль, что у меня мало времени»). I wish I were taller. If only — то же, но сильнее: If only I knew the answer!",
+      "Сожаление о прошлом: wish + Past Perfect: I wish I hadn’t said that (я сказал — и жалею). If only I had listened to you!",
+      "Раздражение чужим поведением или желание, чтобы кто-то изменился: wish + would: I wish you would stop talking (Хоть бы ты перестал болтать). О себе would не используется: I wish I had a car (а не I wish I would have a car)."
+    ]
+  },
+  "pattern": {
+    "tr": "şimdi: wish + Past Simple · geçmiş: wish + had + 3. hâl · başkasının davranışı: wish + would + fiil",
+    "ru": "сейчас: wish + Past Simple · прошлое: wish + had + 3-я форма · чужое поведение: wish + would + глагол"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Zaman",
+        "Yapı",
+        "Örnek"
+      ],
+      "ru": [
+        "Время",
+        "Конструкция",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "şimdi",
+          "ru": "сейчас"
+        },
+        "wish + Past Simple",
+        "I wish I lived by the sea."
+      ],
+      [
+        {
+          "tr": "geçmiş",
+          "ru": "прошлое"
+        },
+        "wish + Past Perfect",
+        "I wish I had studied harder."
+      ],
+      [
+        {
+          "tr": "başkasının davranışı",
+          "ru": "чужое поведение"
+        },
+        "wish + would",
+        "I wish he would call me."
+      ],
+      [
+        {
+          "tr": "güçlü",
+          "ru": "сильнее"
+        },
+        "If only …",
+        "If only I had known!"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I wish I had more free time.",
+      "tr": "Keşke daha çok boş zamanım olsa.",
+      "ru": "Жаль, что у меня мало свободного времени."
+    },
+    {
+      "text": "I wish I lived by the sea.",
+      "tr": "Keşke deniz kenarında yaşasam.",
+      "ru": "Хотел бы я жить у моря."
+    },
+    {
+      "text": "I wish I hadn’t said that.",
+      "tr": "Keşke bunu söylemeseydim.",
+      "ru": "Жаль, что я это сказал."
+    },
+    {
+      "text": "If only I had listened to you!",
+      "tr": "Keşke seni dinleseydim!",
+      "ru": "Если бы только я тебя послушал!"
+    },
+    {
+      "text": "I wish you would stop interrupting me.",
+      "tr": "Keşke sözümü kesmeyi bıraksan.",
+      "ru": "Хоть бы ты перестал меня перебивать."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Gerçeği yazın: I didn’t study.",
+      "Geçmişe dair pişmanlık → wish + Past Perfect.",
+      "Tersini yazın: I wish I had studied."
+    ],
+    "ru": [
+      "Запишите факт: I didn’t study.",
+      "Сожаление о прошлом → wish + Past Perfect.",
+      "Переверните: I wish I had studied."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I wish I have more money.",
+      "right": "I wish I had more money.",
+      "tr": "Şimdiki durum için wish + Past Simple.",
+      "ru": "О настоящем: wish + Past Simple."
+    },
+    {
+      "wrong": "I wish I didn’t say that yesterday.",
+      "right": "I wish I hadn’t said that yesterday.",
+      "tr": "Geçmiş → Past Perfect.",
+      "ru": "Прошлое → Past Perfect."
+    },
+    {
+      "wrong": "I wish I would have a car.",
+      "right": "I wish I had a car.",
+      "tr": "Kendi durumumuz için would kullanılmaz.",
+      "ru": "О себе would не используется."
+    }
+  ],
+  "summary": {
+    "tr": "Keşke (şimdi): wish + Past Simple. Keşke (geçmiş): wish + had + 3. hâl. Başkası değişsin: wish + would. If only = daha güçlü.",
+    "ru": "Жаль (сейчас): wish + Past Simple. Жаль (в прошлом): wish + had + 3-я форма. Чтобы кто-то изменился: wish + would. If only — сильнее."
+  },
+  "requires": [
+    "en.b2.third-conditional"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "I wish I ___ more free time.",
+      "options": [
+        "had",
+        "have",
+        "would have"
+      ],
+      "answers": [
+        "had"
+      ],
+      "hint": {
+        "tr": "Şimdiki duruma dair.",
+        "ru": "О настоящем."
+      },
+      "why": {
+        "tr": "wish + Past Simple: had.",
+        "ru": "wish + Past Simple: had."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "I wish I ___ that yesterday.",
+      "options": [
+        "hadn’t said",
+        "didn’t say",
+        "wouldn’t say"
+      ],
+      "answers": [
+        "hadn’t said"
+      ],
+      "hint": {
+        "tr": "yesterday → geçmiş.",
+        "ru": "yesterday → прошлое."
+      },
+      "why": {
+        "tr": "wish + Past Perfect.",
+        "ru": "wish + Past Perfect."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "I wish you ___ stop interrupting me.",
+      "cue": {
+        "tr": "başkasının davranışı",
+        "ru": "чужое поведение"
+      },
+      "answers": [
+        "would"
+      ],
+      "hint": {
+        "tr": "Başkası değişsin.",
+        "ru": "Пусть другой изменится."
+      },
+      "why": {
+        "tr": "wish + would.",
+        "ru": "wish + would."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "If only I had listened to you!"
+      ],
+      "hint": {
+        "tr": "If only + Past Perfect.",
+        "ru": "If only + Past Perfect."
+      },
+      "why": {
+        "tr": "If only + I had listened + to you.",
+        "ru": "If only + I had listened + to you."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I wish I have more money.",
+      "answers": [
+        "I wish I had more money."
+      ],
+      "hint": {
+        "tr": "wish’ten sonra hangi zaman?",
+        "ru": "Какое время после wish?"
+      },
+      "why": {
+        "tr": "Past Simple: had.",
+        "ru": "Past Simple: had."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Keşke deniz kenarında yaşasam.",
+        "ru": "Хотел бы я жить у моря."
+      },
+      "answers": [
+        "I wish I lived by the sea.",
+        "I wish I lived near the sea.",
+        "If only I lived by the sea.",
+        "If only I lived near the sea."
+      ],
+      "hint": {
+        "tr": "wish + lived.",
+        "ru": "wish + lived."
+      },
+      "why": {
+        "tr": "Şimdiki dilek → Past Simple.",
+        "ru": "Желание о настоящем → Past Simple."
+      }
+    }
+  ]
+}

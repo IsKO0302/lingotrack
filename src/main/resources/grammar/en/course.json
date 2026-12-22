@@ -1,0 +1,64 @@
+{
+  "language": "en",
+  "version": 1,
+  "explainedIn": [
+    "tr",
+    "ru"
+  ],
+  "instructions": {
+    "choice": {
+      "tr": "Doğru seçeneği seçin.",
+      "ru": "Выберите правильный вариант."
+    },
+    "fill": {
+      "tr": "Eksik kısmı yazın.",
+      "ru": "Впишите пропущенную часть."
+    },
+    "build": {
+      "tr": "Kelimeleri doğru sıraya koyun.",
+      "ru": "Расставьте слова в правильном порядке."
+    },
+    "correct": {
+      "tr": "Cümlede bir hata var. Doğrusunu yazın.",
+      "ru": "В предложении есть ошибка. Напишите его правильно."
+    },
+    "translate": {
+      "tr": "İngilizceye çevirin.",
+      "ru": "Переведите на английский."
+    }
+  },
+  "lessons": [
+    "a1-01-to-be.json",
+    "a1-02-articles.json",
+    "a1-03-plurals.json",
+    "a1-04-possessives.json",
+    "a1-05-there-is.json",
+    "a1-06-present-simple.json",
+    "a1-07-present-continuous.json",
+    "a1-08-can.json",
+    "a2-01-past-simple.json",
+    "a2-02-past-continuous.json",
+    "a2-03-future.json",
+    "a2-04-countable.json",
+    "a2-05-comparison.json",
+    "a2-06-present-perfect-intro.json",
+    "a2-07-obligation.json",
+    "a2-08-prepositions-time.json",
+    "b1-01-perfect-vs-past.json",
+    "b1-02-perfect-continuous.json",
+    "b1-03-first-conditional.json",
+    "b1-04-second-conditional.json",
+    "b1-05-passive.json",
+    "b1-06-reported-speech.json",
+    "b1-07-relative-clauses.json",
+    "b1-08-gerund-infinitive.json",
+    "b2-01-third-conditional.json",
+    "b2-02-mixed-conditionals.json",
+    "b2-03-narrative-tenses.json",
+    "b2-04-deduction.json",
+    "b2-05-advanced-passive.json",
+    "b2-06-inversion.json",
+    "b2-07-participle-clauses.json",
+    "b2-08-wish.json"
+  ]
+}

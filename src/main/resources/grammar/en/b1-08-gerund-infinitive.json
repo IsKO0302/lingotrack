@@ -1,0 +1,248 @@
+{
+  "id": "en.b1.gerund-infinitive",
+  "level": "B1",
+  "title": {
+    "tr": "-ing mi, to mu? Gerund ve infinitive",
+    "ru": "-ing или to? Герундий и инфинитив"
+  },
+  "goal": {
+    "tr": "Fiilden sonra doğru biçimi seçin: I enjoy reading. I want to travel. She is good at swimming.",
+    "ru": "Выбирать форму после глагола: I enjoy reading. I want to travel. She is good at swimming."
+  },
+  "explanation": {
+    "tr": [
+      "Bazı fiillerden sonra -ing gelir: enjoy, finish, mind, avoid, suggest, keep, practise: I enjoy cooking. Have you finished eating? Edatlardan sonra da her zaman -ing gelir: She is good at drawing. I’m interested in learning Japanese. Thank you for helping.",
+      "Bazı fiillerden sonra to + fiil gelir: want, decide, hope, plan, promise, agree, refuse, would like, need: I want to travel. We decided to stay. Sıfatlardan sonra da genelde to: It’s easy to learn.",
+      "like, love, hate, start, begin her ikisini de alabilir, anlam çok az değişir: I like swimming / I like to swim. stop ve remember’da anlam değişir: I stopped smoking (sigarayı bıraktım), I stopped to smoke (sigara içmek için durdum)."
+    ],
+    "ru": [
+      "После некоторых глаголов идёт -ing: enjoy, finish, mind, avoid, suggest, keep, practise: I enjoy cooking. Have you finished eating? После предлогов всегда -ing: She is good at drawing. I’m interested in learning Japanese. Thank you for helping.",
+      "После других глаголов — to + глагол: want, decide, hope, plan, promise, agree, refuse, would like, need: I want to travel. We decided to stay. После прилагательных обычно тоже to: It’s easy to learn.",
+      "like, love, hate, start, begin допускают обе формы почти без разницы в смысле: I like swimming / I like to swim. У stop и remember смысл меняется: I stopped smoking (бросил курить), I stopped to smoke (остановился, чтобы покурить)."
+    ]
+  },
+  "pattern": {
+    "tr": "enjoy / finish / avoid / edat + -ing · want / decide / hope / plan + to + fiil",
+    "ru": "enjoy / finish / avoid / предлог + -ing · want / decide / hope / plan + to + глагол"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "+ -ing",
+        "+ to + fiil",
+        "ikisi de"
+      ],
+      "ru": [
+        "+ -ing",
+        "+ to + глагол",
+        "оба варианта"
+      ]
+    },
+    "rows": [
+      [
+        "enjoy",
+        "want",
+        "like"
+      ],
+      [
+        "finish",
+        "decide",
+        "love"
+      ],
+      [
+        "avoid",
+        "hope",
+        "start"
+      ],
+      [
+        "mind",
+        "promise",
+        "begin"
+      ],
+      [
+        {
+          "tr": "edatlar: at, in, for",
+          "ru": "предлоги: at, in, for"
+        },
+        "would like",
+        "hate"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I enjoy reading in the evening.",
+      "tr": "Akşamları okumaktan hoşlanırım.",
+      "ru": "Мне нравится читать по вечерам."
+    },
+    {
+      "text": "We decided to stay at home.",
+      "tr": "Evde kalmaya karar verdik.",
+      "ru": "Мы решили остаться дома."
+    },
+    {
+      "text": "She is good at swimming.",
+      "tr": "O yüzmede iyidir.",
+      "ru": "Она хорошо плавает."
+    },
+    {
+      "text": "Would you mind opening the window?",
+      "tr": "Pencereyi açar mısınız?",
+      "ru": "Не могли бы вы открыть окно?"
+    },
+    {
+      "text": "He stopped smoking two years ago.",
+      "tr": "İki yıl önce sigarayı bıraktı.",
+      "ru": "Он бросил курить два года назад."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Fiile bakın: avoid.",
+      "avoid → -ing alan fiiller listesinde.",
+      "Cümle: Try to avoid eating late."
+    ],
+    "ru": [
+      "Посмотрите на глагол: avoid.",
+      "avoid — из списка глаголов с -ing.",
+      "Предложение: Try to avoid eating late."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I enjoy to read.",
+      "right": "I enjoy reading.",
+      "tr": "enjoy -ing ister.",
+      "ru": "После enjoy — -ing."
+    },
+    {
+      "wrong": "I want going home.",
+      "right": "I want to go home.",
+      "tr": "want to + fiil ister.",
+      "ru": "После want — to + глагол."
+    },
+    {
+      "wrong": "She is interested in learn Spanish.",
+      "right": "She is interested in learning Spanish.",
+      "tr": "Edattan sonra -ing gelir.",
+      "ru": "После предлога — -ing."
+    }
+  ],
+  "summary": {
+    "tr": "-ing: enjoy, finish, mind, avoid, suggest ve edatlardan sonra. to: want, decide, hope, plan, promise. like / love / start: ikisi de. stop / remember: anlam değişir.",
+    "ru": "-ing: после enjoy, finish, mind, avoid, suggest и предлогов. to: want, decide, hope, plan, promise. like / love / start: оба. stop / remember: смысл меняется."
+  },
+  "requires": [
+    "en.a1.present-simple"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "I enjoy ___ in the evening.",
+      "options": [
+        "reading",
+        "to read",
+        "read"
+      ],
+      "answers": [
+        "reading"
+      ],
+      "hint": {
+        "tr": "enjoy hangi biçimi ister?",
+        "ru": "Какую форму требует enjoy?"
+      },
+      "why": {
+        "tr": "enjoy + -ing.",
+        "ru": "enjoy + -ing."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "We decided ___ at home.",
+      "options": [
+        "to stay",
+        "staying",
+        "stay"
+      ],
+      "answers": [
+        "to stay"
+      ],
+      "hint": {
+        "tr": "decide hangi biçimi ister?",
+        "ru": "Какую форму требует decide?"
+      },
+      "why": {
+        "tr": "decide + to + fiil.",
+        "ru": "decide + to + глагол."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "She is good at ___.",
+      "cue": {
+        "tr": "swim",
+        "ru": "swim"
+      },
+      "answers": [
+        "swimming"
+      ],
+      "hint": {
+        "tr": "at bir edattır.",
+        "ru": "at — предлог."
+      },
+      "why": {
+        "tr": "Edat + -ing: swimming.",
+        "ru": "Предлог + -ing: swimming."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Would you mind opening the window?"
+      ],
+      "hint": {
+        "tr": "Would you mind + -ing.",
+        "ru": "Would you mind + -ing."
+      },
+      "why": {
+        "tr": "Would you mind + opening + the window.",
+        "ru": "Would you mind + opening + the window."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I want going home.",
+      "answers": [
+        "I want to go home."
+      ],
+      "hint": {
+        "tr": "want’tan sonra hangi biçim?",
+        "ru": "Какая форма после want?"
+      },
+      "why": {
+        "tr": "want + to go.",
+        "ru": "want + to go."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "İki yıl önce sigarayı bıraktı.",
+        "ru": "Он бросил курить два года назад."
+      },
+      "answers": [
+        "He stopped smoking two years ago.",
+        "He quit smoking two years ago.",
+        "He gave up smoking two years ago."
+      ],
+      "hint": {
+        "tr": "stop + -ing = bırakmak.",
+        "ru": "stop + -ing = бросить."
+      },
+      "why": {
+        "tr": "stopped smoking.",
+        "ru": "stopped smoking."
+      }
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "tr.b1.object-participle",
+  "level": "B1",
+  "title": {"en": "“Which I do”: -dığım and -acağım", "ru": "«Который я делаю»: -dığım и -acağım"},
+  "goal": {"en": "Describe a thing by what someone does with it: okuduğum kitap, gideceğimiz şehir.", "ru": "Описывать предмет через то, что с ним кто-то делает: okuduğum kitap, gideceğimiz şehir."},
+  "explanation": {
+    "en": [
+      "When the noun is not the doer (it is the object, the place, the time …), Turkish uses -DIk for the present and past and -(y)AcAk for the future, plus a possessive ending that shows who does it: okuduğum kitap (the book I read / am reading), gideceğimiz şehir (the city we will go to).",
+      "-DIk has four-way harmony and t after voiceless consonants; k softens before a vowel: okuduğum, okuduğun, okuduğu, okuduğumuz, okuduğunuz, okudukları. The future works the same way: okuyacağım, okuyacağın, okuyacağı …",
+      "If the doer is named, it takes the genitive: Ali’nin aldığı araba (the car that Ali bought), annemin yaptığı yemek (the food my mother made). The negative is -mAdIk / -mAyAcAk: anlamadığım kelime (the word I don’t understand)."
+    ],
+    "ru": [
+      "Если существительное не выполняет действие (это объект, место, время …), турецкий использует -DIk для настоящего и прошлого и -(y)AcAk для будущего плюс притяжательное окончание, показывающее, кто действует: okuduğum kitap (книга, которую я читаю / прочитал), gideceğimiz şehir (город, в который мы поедем).",
+      "У -DIk четырёхвариантная гармония и t после глухих; k перед гласной переходит в ğ: okuduğum, okuduğun, okuduğu, okuduğumuz, okuduğunuz, okudukları. Будущее строится так же: okuyacağım, okuyacağın, okuyacağı …",
+      "Если исполнитель назван, он стоит в родительном падеже: Ali’nin aldığı araba (машина, которую купил Али), annemin yaptığı yemek (еда, которую приготовила мама). Отрицание — -mAdIk / -mAyAcAk: anlamadığım kelime (слово, которое я не понимаю)."
+    ]
+  },
+  "pattern": {"en": "(doer-(n)In) + stem + -DIk / -(y)AcAk + possessive + noun", "ru": "(исполнитель-(n)In) + основа + -DIk / -(y)AcAk + притяжательный аффикс + сущ."},
+  "table": {
+    "columns": {"en": ["Who", "past / present", "future"], "ru": ["Кто", "прошлое / настоящее", "будущее"]},
+    "rows": [
+      ["ben", "okuduğum kitap", "okuyacağım kitap"],
+      ["sen", "okuduğun kitap", "okuyacağın kitap"],
+      ["o / Ali’nin", "okuduğu kitap", "okuyacağı kitap"],
+      ["biz", "okuduğumuz kitap", "okuyacağımız kitap"],
+      ["siz", "okuduğunuz kitap", "okuyacağınız kitap"],
+      ["onlar", "okudukları kitap", "okuyacakları kitap"]
+    ]
+  },
+  "examples": [
+    {"text": "Dün okuduğum kitap çok güzeldi.", "en": "The book I read yesterday was very good.", "ru": "Книга, которую я прочитал вчера, была очень хорошей."},
+    {"text": "Ali’nin aldığı araba kırmızı.", "en": "The car Ali bought is red.", "ru": "Машина, которую купил Али, красная."},
+    {"text": "Bu benim en sevdiğim film.", "en": "This is my favourite film.", "ru": "Это мой самый любимый фильм."},
+    {"text": "Gelecek yıl ziyaret edeceğimiz şehir İzmir.", "en": "The city we will visit next year is Izmir.", "ru": "Город, который мы посетим в следующем году, — Измир."},
+    {"text": "Anlamadığın kelimeleri sor.", "en": "Ask about the words you don’t understand.", "ru": "Спрашивай слова, которые не понимаешь."}
+  ],
+  "steps": {
+    "en": ["Start from a sentence: Sen kitabı aldın (You bought the book).", "Turn the verb into -DIk + the possessive of sen: al + dık + ın → aldığın.", "Put it before the noun: aldığın kitap (the book you bought)."],
+    "ru": ["Начните с предложения: Sen kitabı aldın (Ты купил книгу).", "Превратите глагол в -DIk + притяжательный аффикс sen: al + dık + ın → aldığın.", "Поставьте перед существительным: aldığın kitap (книга, которую ты купил)."]
+  },
+  "mistakes": [
+    {"wrong": "Benim okuduğu kitap çok ilginç.", "right": "Benim okuduğum kitap çok ilginç.", "en": "The possessive must match the doer: benim → -um.", "ru": "Притяжательный аффикс должен совпадать с исполнителем: benim → -um."},
+    {"wrong": "Ali aldığı araba", "right": "Ali’nin aldığı araba", "en": "A named doer takes the genitive.", "ru": "Названный исполнитель стоит в родительном падеже."},
+    {"wrong": "okudukum kitap", "right": "okuduğum kitap", "en": "k softens to ğ before the vowel of the ending.", "ru": "Перед гласной окончания k переходит в ğ."}
+  ],
+  "summary": {"en": "Not the doer: stem + -DIk (now / past) or -(y)AcAk (future) + possessive + noun. Named doer in the genitive. k → ğ before a vowel.", "ru": "Не исполнитель: основа + -DIk (настоящее / прошлое) или -(y)AcAk (будущее) + притяжательный аффикс + сущ. Названный исполнитель — в родительном падеже. k → ğ перед гласной."},
+  "requires": ["tr.b1.subject-participle"],
+  "exercises": [
+    {"type": "choice", "text": "Dün oku___ kitap çok güzeldi.", "options": ["duğum", "dum", "yan"], "answers": ["duğum"],
+     "hint": {"en": "The book did not read; I read it.", "ru": "Книга не читала — её читал я."},
+     "why": {"en": "Object participle: oku + duk + um → okuduğum. okuyan would mean the book was reading.", "ru": "Объектное причастие: oku + duk + um → okuduğum. okuyan означало бы, что читает книга."}},
+    {"type": "choice", "text": "Ali’nin al___ araba kırmızı.", "options": ["dığı", "dığım", "an"], "answers": ["dığı"],
+     "hint": {"en": "The doer is Ali, a third person.", "ru": "Исполнитель — Али, третье лицо."},
+     "why": {"en": "al + dık + ı → aldığı; -dığım would be “I”.", "ru": "al + dık + ı → aldığı; -dığım — это «я»."}},
+    {"type": "fill", "text": "Gelecek yıl ziyaret ed___ şehir İzmir.", "cue": {"en": "(the city we will visit)", "ru": "(город, который мы посетим)"}, "answers": ["eceğimiz"],
+     "hint": {"en": "Future participle + the possessive of biz.", "ru": "Будущее причастие + притяжательный аффикс biz."},
+     "why": {"en": "ed + ecek + imiz → edeceğimiz (k → ğ).", "ru": "ed + ecek + imiz → edeceğimiz (k → ğ)."}},
+    {"type": "build", "answers": ["Bu benim en sevdiğim film."],
+     "hint": {"en": "This, my, most, loved, film.", "ru": "Это, мой, самый, любимый, фильм."},
+     "why": {"en": "Bu + benim + en sevdiğim (that I love most) + film.", "ru": "Bu + benim + en sevdiğim (который я больше всего люблю) + film."}},
+    {"type": "correct", "text": "Benim okuduğu kitap çok ilginç.", "answers": ["Benim okuduğum kitap çok ilginç.", "Okuduğum kitap çok ilginç."],
+     "hint": {"en": "Who read it?", "ru": "Кто читал?"},
+     "why": {"en": "benim requires -um: okuduğum.", "ru": "benim требует -um: okuduğum."}},
+    {"type": "translate", "source": {"en": "Where is the book you bought?", "ru": "Где книга, которую ты купил?"}, "answers": ["Aldığın kitap nerede?", "Senin aldığın kitap nerede?"],
+     "hint": {"en": "almak = to buy; nerede = where.", "ru": "almak = покупать; nerede = где."},
+     "why": {"en": "al + dık + ın → aldığın kitap + nerede?", "ru": "al + dık + ın → aldığın kitap + nerede?"}}
+  ]
+}

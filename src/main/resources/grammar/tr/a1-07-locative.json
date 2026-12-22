@@ -1,0 +1,68 @@
+{
+  "id": "tr.a1.locative",
+  "level": "A1",
+  "title": {"en": "Where? The locative -da and var / yok", "ru": "Где? Местный падеж -da и var / yok"},
+  "goal": {"en": "Say where something is and whether it exists: Kitap masada. Bahçede kedi var.", "ru": "Говорить, где что-то находится и есть ли оно: Kitap masada. Bahçede kedi var."},
+  "explanation": {
+    "en": [
+      "The locative case answers the question nerede? (where?). Its suffix has four forms: -da / -de by the two-way harmony, and -ta / -te after the voiceless consonants f, s, t, k, ç, ş, h, p.",
+      "So: ev → evde, okul → okulda, kitap → kitapta, sokak → sokakta, Türkiye → Türkiye’de. After a proper name the suffix is separated by an apostrophe: İstanbul’da, Ali’de.",
+      "var means “there is”, yok means “there is not”. They stand at the end of the sentence, usually after a place in the locative: Bahçede kedi var. Bugün sınıfta öğretmen yok. The question is var mı? / yok mu?",
+      "The locative also takes the personal endings of “to be”: Ben evdeyim (I am at home), Biz okuldayız (We are at school)."
+    ],
+    "ru": [
+      "Местный падеж отвечает на вопрос nerede? (где?). У аффикса четыре формы: -da / -de по двухвариантной гармонии и -ta / -te после глухих согласных f, s, t, k, ç, ş, h, p.",
+      "Поэтому: ev → evde, okul → okulda, kitap → kitapta, sokak → sokakta, Türkiye → Türkiye’de. После имени собственного аффикс отделяется апострофом: İstanbul’da, Ali’de.",
+      "var значит «есть, имеется», yok — «нет». Они стоят в конце предложения, обычно после места в местном падеже: Bahçede kedi var. Bugün sınıfta öğretmen yok. Вопрос: var mı? / yok mu?",
+      "К местному падежу присоединяются и личные окончания «быть»: Ben evdeyim (Я дома), Biz okuldayız (Мы в школе)."
+    ]
+  },
+  "pattern": {"en": "noun + -DA (da / de / ta / te) · place-DA + thing + var / yok", "ru": "сущ. + -DA (da / de / ta / te) · место-DA + предмет + var / yok"},
+  "table": {
+    "columns": {"en": ["Word ends in", "Suffix", "Examples"], "ru": ["Слово оканчивается на", "Аффикс", "Примеры"]},
+    "rows": [
+      [{"en": "back vowel word, voiced end", "ru": "задний ряд, звонкий конец"}, "-da", "masada, okulda"],
+      [{"en": "front vowel word, voiced end", "ru": "передний ряд, звонкий конец"}, "-de", "evde, şehirde"],
+      [{"en": "back vowel word, f s t k ç ş h p", "ru": "задний ряд, f s t k ç ş h p"}, "-ta", "kitapta, sokakta"],
+      [{"en": "front vowel word, f s t k ç ş h p", "ru": "передний ряд, f s t k ç ş h p"}, "-te", "sepette, süpermarkette"]
+    ]
+  },
+  "examples": [
+    {"text": "Kitap masada.", "en": "The book is on the table.", "ru": "Книга на столе."},
+    {"text": "Ali şimdi evde.", "en": "Ali is at home now.", "ru": "Али сейчас дома."},
+    {"text": "İstanbul’da yaşıyorum.", "en": "I live in Istanbul.", "ru": "Я живу в Стамбуле."},
+    {"text": "Parkta çocuklar var.", "en": "There are children in the park.", "ru": "В парке есть дети."},
+    {"text": "Bugün sınıfta öğretmen yok.", "en": "There is no teacher in the classroom today.", "ru": "Сегодня в классе нет учителя."}
+  ],
+  "steps": {
+    "en": ["Look at the last sound of the word: park ends in k, a voiceless consonant → t.", "Look at the last vowel: a → a.", "park + ta = parkta (in the park); then add what is there: Parkta çocuklar var."],
+    "ru": ["Посмотрите на последний звук слова: park оканчивается на глухую k → t.", "Посмотрите на последнюю гласную: a → a.", "park + ta = parkta (в парке); затем добавьте, что там есть: Parkta çocuklar var."]
+  },
+  "mistakes": [
+    {"wrong": "Ali okulta.", "right": "Ali okulda.", "en": "okul ends in l, which is voiced: -da, not -ta.", "ru": "okul оканчивается на звонкую l: -da, а не -ta."},
+    {"wrong": "İstanbulda", "right": "İstanbul’da", "en": "Suffixes on proper names are separated with an apostrophe.", "ru": "Аффиксы у имён собственных отделяются апострофом."},
+    {"wrong": "Evde var kedi.", "right": "Evde kedi var.", "en": "var / yok comes at the end of the sentence.", "ru": "var / yok стоит в конце предложения."}
+  ],
+  "summary": {"en": "Where = -da / -de, after f s t k ç ş h p -ta / -te; apostrophe after names. var = there is, yok = there is not, at the end.", "ru": "Где = -da / -de, после f s t k ç ş h p — -ta / -te; апостроф после имён. var = есть, yok = нет, в конце предложения."},
+  "requires": ["tr.a1.present"],
+  "exercises": [
+    {"type": "choice", "text": "Kitap masa___.", "options": ["da", "de", "ta"], "answers": ["da"],
+     "hint": {"en": "masa ends in the vowel a.", "ru": "masa оканчивается на гласную a."},
+     "why": {"en": "A vowel is voiced, and a is a back vowel: masada.", "ru": "Гласная — звонкий звук, a — заднего ряда: masada."}},
+    {"type": "choice", "text": "Çocuklar park___.", "options": ["ta", "da", "te"], "answers": ["ta"],
+     "hint": {"en": "park ends in k.", "ru": "park оканчивается на k."},
+     "why": {"en": "k is voiceless, so d becomes t; a gives a: parkta.", "ru": "k глухая, поэтому d → t; a даёт a: parkta."}},
+    {"type": "fill", "text": "Annem şimdi ev___.", "cue": {"en": "(at home)", "ru": "(дома)"}, "answers": ["de"],
+     "hint": {"en": "ev has a front vowel and ends in v.", "ru": "В ev гласная переднего ряда, конец на v."},
+     "why": {"en": "v is voiced, e is front: evde.", "ru": "v звонкая, e переднего ряда: evde."}},
+    {"type": "build", "answers": ["Burada çay var mı?"],
+     "hint": {"en": "Place first, var mı at the end.", "ru": "Сначала место, var mı в конце."},
+     "why": {"en": "Burada (here) + çay (tea) + var (there is) + mı (question).", "ru": "Burada (здесь) + çay (чай) + var (есть) + mı (вопрос)."}},
+    {"type": "correct", "text": "Ali okulta.", "answers": ["Ali okulda."],
+     "hint": {"en": "Is l voiced or voiceless?", "ru": "l звонкая или глухая?"},
+     "why": {"en": "-ta is only for words ending in f, s, t, k, ç, ş, h, p. okul → okulda.", "ru": "-ta только после f, s, t, k, ç, ş, h, p. okul → okulda."}},
+    {"type": "translate", "source": {"en": "There is a cat in the garden.", "ru": "В саду есть кошка."}, "answers": ["Bahçede kedi var.", "Bahçede bir kedi var."],
+     "hint": {"en": "bahçe = garden, kedi = cat.", "ru": "bahçe = сад, kedi = кошка."},
+     "why": {"en": "bahçe + de = bahçede; kedi var = there is a cat.", "ru": "bahçe + de = bahçede; kedi var = есть кошка."}}
+  ]
+}

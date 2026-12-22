@@ -1,0 +1,258 @@
+{
+  "id": "ru.b1.aspect-usage",
+  "level": "B1",
+  "title": {
+    "tr": "Görünüş seçimi: mastar ve yardımcı fiiller",
+    "en": "Choosing aspect: infinitives and helper verbs"
+  },
+  "goal": {
+    "tr": "Mastarda doğru görünüşü seçin: Я начал читать. Мне нужно купить хлеб. Здесь нельзя курить.",
+    "en": "Choose aspect in the infinitive: Я начал читать. Мне нужно купить хлеб. Здесь нельзя курить."
+  },
+  "explanation": {
+    "tr": [
+      "начинать / начать, продолжать, кончать / кончить, уставать, привыкать gibi fiillerden sonra her zaman НСВ mastar gelir, çünkü süreçten söz edilir: Я начал читать. Он кончил работать в шесть.",
+      "Tek seferlik, sonucu beklenen bir iş için mastar СВ olur: Мне нужно купить хлеб. Я хочу посмотреть этот фильм. Düzenli veya genel bir eylem için НСВ: Я люблю смотреть фильмы. Надо каждый день делать зарядку.",
+      "нельзя + НСВ = yasak (Здесь нельзя курить — burada sigara içilmez); нельзя + СВ = imkânsız (Это окно нельзя открыть — bu pencere açılamıyor). не надо + НСВ = gerek yok veya yapma: Не надо звонить."
+    ],
+    "en": [
+      "After начинать / начать, продолжать, кончать / кончить, уставать, привыкать the infinitive is always imperfective, because they speak about a process: Я начал читать. Он кончил работать в шесть.",
+      "For a single action with an expected result the infinitive is perfective: Мне нужно купить хлеб. Я хочу посмотреть этот фильм. For regular or general actions it is imperfective: Я люблю смотреть фильмы. Надо каждый день делать зарядку.",
+      "нельзя + imperfective = forbidden (Здесь нельзя курить — no smoking here); нельзя + perfective = impossible (Это окно нельзя открыть — this window can’t be opened). не надо + imperfective = no need / don’t: Не надо звонить."
+    ]
+  },
+  "pattern": {
+    "tr": "начать / кончить / продолжать + НСВ · tek sonuç: нужно / хочу + СВ · нельзя + НСВ = yasak, нельзя + СВ = imkânsız",
+    "en": "начать / кончить / продолжать + imperfective · one result: нужно / хочу + perfective · нельзя + impf. = forbidden, нельзя + pf. = impossible"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Durum",
+        "Görünüş",
+        "Örnek"
+      ],
+      "en": [
+        "Case",
+        "Aspect",
+        "Example"
+      ]
+    },
+    "rows": [
+      [
+        "начать, кончить, продолжать",
+        "НСВ",
+        "Я начал учить русский."
+      ],
+      [
+        {
+          "tr": "tek sonuç",
+          "en": "one result"
+        },
+        "СВ",
+        "Мне надо позвонить маме."
+      ],
+      [
+        {
+          "tr": "düzenli / genel",
+          "en": "regular / general"
+        },
+        "НСВ",
+        "Я люблю гулять."
+      ],
+      [
+        {
+          "tr": "нельзя: yasak",
+          "en": "нельзя: forbidden"
+        },
+        "НСВ",
+        "Здесь нельзя курить."
+      ],
+      [
+        {
+          "tr": "нельзя: imkânsız",
+          "en": "нельзя: impossible"
+        },
+        "СВ",
+        "Дверь нельзя открыть."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Я начал учить русский язык в прошлом году.",
+      "tr": "Geçen yıl Rusça öğrenmeye başladım.",
+      "en": "I started learning Russian last year."
+    },
+    {
+      "text": "Мне нужно купить хлеб.",
+      "tr": "Ekmek almam gerekiyor.",
+      "en": "I need to buy bread."
+    },
+    {
+      "text": "Я люблю гулять в парке.",
+      "tr": "Parkta yürümeyi severim.",
+      "en": "I like walking in the park."
+    },
+    {
+      "text": "Здесь нельзя фотографировать.",
+      "tr": "Burada fotoğraf çekmek yasak.",
+      "en": "Taking photos is not allowed here."
+    },
+    {
+      "text": "Эту задачу нельзя решить без компьютера.",
+      "tr": "Bu problem bilgisayarsız çözülemez.",
+      "en": "This problem can’t be solved without a computer."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Ana fiile bakın: кончить.",
+      "кончить → her zaman НСВ mastar.",
+      "Он кончил писать."
+    ],
+    "en": [
+      "Look at the main verb: кончить.",
+      "кончить → always imperfective infinitive.",
+      "Он кончил писать."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Я начал прочитать книгу.",
+      "right": "Я начал читать книгу.",
+      "tr": "начать + НСВ.",
+      "en": "начать + imperfective."
+    },
+    {
+      "wrong": "Здесь нельзя закурить (yasak anlamında).",
+      "right": "Здесь нельзя курить.",
+      "tr": "Yasak → нельзя + НСВ.",
+      "en": "Forbidden → нельзя + imperfective."
+    },
+    {
+      "wrong": "Мне нужно покупать хлеб сегодня (bir kez).",
+      "right": "Мне нужно купить хлеб сегодня.",
+      "tr": "Tek seferlik sonuç → СВ.",
+      "en": "A single result → perfective."
+    }
+  ],
+  "summary": {
+    "tr": "начать / кончить / продолжать + НСВ. Tek sonuç + СВ, düzenli + НСВ. нельзя + НСВ yasak, + СВ imkânsız.",
+    "en": "начать / кончить / продолжать + impf. One result + pf., regular + impf. нельзя + impf. forbidden, + pf. impossible."
+  },
+  "requires": [
+    "ru.a2.future"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Я начал ___ русский язык.",
+      "options": [
+        "учить",
+        "выучить",
+        "учу"
+      ],
+      "answers": [
+        "учить"
+      ],
+      "hint": {
+        "tr": "начать’tan sonra hangi görünüş?",
+        "en": "Which aspect after начать?"
+      },
+      "why": {
+        "tr": "Her zaman НСВ: учить.",
+        "en": "Always imperfective: учить."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Здесь нельзя ___.",
+      "options": [
+        "курить",
+        "закурить",
+        "курю"
+      ],
+      "answers": [
+        "курить"
+      ],
+      "hint": {
+        "tr": "Bir yasak.",
+        "en": "A prohibition."
+      },
+      "why": {
+        "tr": "Yasak → нельзя + НСВ.",
+        "en": "Forbidden → нельзя + imperfective."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Мне нужно ___ маме сегодня.",
+      "cue": {
+        "tr": "позвонить / звонить, bir kez",
+        "en": "позвонить / звонить, once"
+      },
+      "answers": [
+        "позвонить"
+      ],
+      "hint": {
+        "tr": "Tek seferlik eylem.",
+        "en": "A one-off action."
+      },
+      "why": {
+        "tr": "СВ: позвонить.",
+        "en": "Perfective: позвонить."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Я люблю гулять в парке."
+      ],
+      "hint": {
+        "tr": "Özne, люблю, НСВ mastar, yer.",
+        "en": "Subject, люблю, impf. infinitive, place."
+      },
+      "why": {
+        "tr": "Я + люблю + гулять + в парке.",
+        "en": "Я + люблю + гулять + в парке."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Я начал прочитать книгу.",
+      "answers": [
+        "Я начал читать книгу."
+      ],
+      "hint": {
+        "tr": "начать + ?",
+        "en": "начать + ?"
+      },
+      "why": {
+        "tr": "читать.",
+        "en": "читать."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Ekmek almam gerekiyor.",
+        "en": "I need to buy bread."
+      },
+      "answers": [
+        "Мне нужно купить хлеб.",
+        "Мне надо купить хлеб.",
+        "Мне нужно купить хлеба.",
+        "Мне надо купить хлеба."
+      ],
+      "hint": {
+        "tr": "Мне нужно / надо + СВ.",
+        "en": "Мне нужно / надо + perfective."
+      },
+      "why": {
+        "tr": "Tek seferlik → купить.",
+        "en": "One-off → купить."
+      }
+    }
+  ]
+}

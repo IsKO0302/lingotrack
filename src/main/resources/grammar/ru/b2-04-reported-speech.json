@@ -1,0 +1,237 @@
+{
+  "id": "ru.b2.reported-speech",
+  "level": "B2",
+  "title": {
+    "tr": "Dolaylı anlatım: что, ли, чтобы",
+    "en": "Reported speech: что, ли, чтобы"
+  },
+  "goal": {
+    "tr": "Başkasının sözlerini aktarın: Он сказал, что устал. Она спросила, приду ли я. Мама попросила, чтобы я позвонил.",
+    "en": "Report what others said: Он сказал, что устал. Она спросила, приду ли я. Мама попросила, чтобы я позвонил."
+  },
+  "explanation": {
+    "tr": [
+      "Rusçada dolaylı anlatımda zaman kaydırılmaz: konuşanın kullandığı zaman korunur. “Я устал” → Он сказал, что устал. “Я приду” → Она сказала, что придёт. Sadece zamirler değişir.",
+      "Soru kelimesi olan sorular aynen aktarılır: “Где ты живёшь?” → Он спросил, где я живу. Evet / hayır soruları ли ile: soru konusu olan kelime başa, ardından ли: “Ты придёшь?” → Она спросила, приду ли я. “Ты был в Москве?” → Он спросил, был ли я в Москве.",
+      "Rica ve emirler чтобы + geçmiş biçimle aktarılır: “Позвони!” → Мама попросила, чтобы я позвонил. Ya da попросить / сказать + yönelme / belirtme + mastar: Мама попросила меня позвонить. Burada если kullanılmaz: Он спросил, приду ли я (not: если я приду)."
+    ],
+    "en": [
+      "Russian does not shift tenses in reported speech: the original tense stays. “Я устал” → Он сказал, что устал. “Я приду” → Она сказала, что придёт (English: she said she would come). Only pronouns change.",
+      "Questions with a question word keep it: “Где ты живёшь?” → Он спросил, где я живу. Yes / no questions use ли: the word in question comes first, then ли: “Ты придёшь?” → Она спросила, приду ли я. “Ты был в Москве?” → Он спросил, был ли я в Москве.",
+      "Requests and commands use чтобы + past form: “Позвони!” → Мама попросила, чтобы я позвонил. Or попросить + accusative + infinitive: Мама попросила меня позвонить. Don’t use если for “whether”: Он спросил, приду ли я (not если я приду)."
+    ]
+  },
+  "pattern": {
+    "tr": "сказал, что + aynı zaman · спросил, где / когда … · спросил, + kelime + ли · попросил, чтобы + geçmiş",
+    "en": "сказал, что + same tense · спросил, где / когда … · спросил, + word + ли · попросил, чтобы + past"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Doğrudan",
+        "Dolaylı"
+      ],
+      "en": [
+        "Direct",
+        "Reported"
+      ]
+    },
+    "rows": [
+      [
+        "“Я устал.”",
+        "Он сказал, что устал."
+      ],
+      [
+        "“Я приду завтра.”",
+        "Она сказала, что придёт завтра."
+      ],
+      [
+        "“Где ты живёшь?”",
+        "Он спросил, где я живу."
+      ],
+      [
+        "“Ты придёшь?”",
+        "Она спросила, приду ли я."
+      ],
+      [
+        "“Позвони!”",
+        "Мама попросила, чтобы я позвонил."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Он сказал, что очень устал.",
+      "tr": "Çok yorulduğunu söyledi.",
+      "en": "He said he was very tired."
+    },
+    {
+      "text": "Она сказала, что придёт завтра.",
+      "tr": "Yarın geleceğini söyledi.",
+      "en": "She said she would come tomorrow."
+    },
+    {
+      "text": "Он спросил, где я живу.",
+      "tr": "Nerede yaşadığımı sordu.",
+      "en": "He asked where I lived."
+    },
+    {
+      "text": "Она спросила, приду ли я на вечеринку.",
+      "tr": "Partiye gelip gelmeyeceğimi sordu.",
+      "en": "She asked whether I would come to the party."
+    },
+    {
+      "text": "Мама попросила, чтобы я купил хлеб.",
+      "tr": "Annem ekmek almamı istedi.",
+      "en": "Mum asked me to buy bread."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Doğrudan soru: “Ты знаешь Анну?” (evet / hayır).",
+      "Soru konusu fiil başa: знаю + ли.",
+      "Он спросил, знаю ли я Анну."
+    ],
+    "en": [
+      "Direct question: “Ты знаешь Анну?” (yes / no).",
+      "The verb in question first: знаю + ли.",
+      "Он спросил, знаю ли я Анну."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Она сказала, что она придёт бы завтра.",
+      "right": "Она сказала, что придёт завтра.",
+      "tr": "Zaman korunur, бы eklenmez.",
+      "en": "Keep the tense; no бы."
+    },
+    {
+      "wrong": "Он спросил, если я приду.",
+      "right": "Он спросил, приду ли я.",
+      "tr": "“-ip -mediği” → ли.",
+      "en": "“whether” → ли."
+    },
+    {
+      "wrong": "Мама попросила, чтобы я позвоню.",
+      "right": "Мама попросила, чтобы я позвонил.",
+      "tr": "чтобы + geçmiş biçim.",
+      "en": "чтобы + past form."
+    }
+  ],
+  "summary": {
+    "tr": "Zaman kaymaz. что (bilgi), soru kelimesi, kelime + ли (evet / hayır), чтобы + geçmiş (rica). если değil ли.",
+    "en": "No tense shift. что (statement), question word, word + ли (yes / no), чтобы + past (request). ли, not если."
+  },
+  "requires": [
+    "ru.b1.chtoby"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Она сказала, что ___ завтра.",
+      "options": [
+        "придёт",
+        "пришла бы",
+        "придёт бы"
+      ],
+      "answers": [
+        "придёт"
+      ],
+      "hint": {
+        "tr": "Doğrudan: “Я приду”.",
+        "en": "Direct: “Я приду”."
+      },
+      "why": {
+        "tr": "Zaman korunur: придёт.",
+        "en": "Tense kept: придёт."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Он спросил, приду ___ я.",
+      "options": [
+        "ли",
+        "если",
+        "что"
+      ],
+      "answers": [
+        "ли"
+      ],
+      "hint": {
+        "tr": "Evet / hayır sorusu.",
+        "en": "A yes / no question."
+      },
+      "why": {
+        "tr": "приду ли я.",
+        "en": "приду ли я."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Мама попросила, ___ я купил хлеб.",
+      "cue": {
+        "tr": "rica",
+        "en": "request"
+      },
+      "answers": [
+        "чтобы"
+      ],
+      "hint": {
+        "tr": "Rica + geçmiş biçim.",
+        "en": "Request + past form."
+      },
+      "why": {
+        "tr": "чтобы.",
+        "en": "чтобы."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Он спросил, где я живу."
+      ],
+      "hint": {
+        "tr": "Он спросил + soru kelimesi + cümle.",
+        "en": "Он спросил + question word + clause."
+      },
+      "why": {
+        "tr": "Он спросил + где + я живу.",
+        "en": "Он спросил + где + я живу."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Он спросил, если я приду.",
+      "answers": [
+        "Он спросил, приду ли я."
+      ],
+      "hint": {
+        "tr": "“-ip -mediğini” nasıl aktarılır?",
+        "en": "How is “whether” expressed?"
+      },
+      "why": {
+        "tr": "ли.",
+        "en": "ли."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Çok yorulduğunu söyledi.",
+        "en": "He said he was very tired."
+      },
+      "answers": [
+        "Он сказал, что очень устал.",
+        "Он сказал, что он очень устал."
+      ],
+      "hint": {
+        "tr": "сказал, что + устал.",
+        "en": "сказал, что + устал."
+      },
+      "why": {
+        "tr": "Zaman kaymaz.",
+        "en": "No tense shift."
+      }
+    }
+  ]
+}

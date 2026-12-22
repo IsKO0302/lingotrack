@@ -1,0 +1,68 @@
+{
+  "id": "tr.b2.cause-concession",
+  "level": "B2",
+  "title": {"en": "Because and although: -dığı için, -masına rağmen", "ru": "Потому что и хотя: -dığı için, -masına rağmen"},
+  "goal": {"en": "Give reasons and contrasts with clauses: Hasta olduğu için gelmedi. Yorgun olmasına rağmen çalıştı.", "ru": "Выражать причину и уступку придаточными: Hasta olduğu için gelmedi. Yorgun olmasına rağmen çalıştı."},
+  "explanation": {
+    "en": [
+      "A reason clause is -DIk + possessive + için: Hasta olduğu için gelmedi (He didn’t come because he was ill). Geç kaldığım için özür dilerim (I’m sorry for being late). With a future reason use -(y)AcAğI için: Yarın sınavım olacağı için erken yatıyorum.",
+      "Another common form is -DIğIndAn (dolayı): Yağmur yağdığından maç ertelendi. Both mean “because”; için is the most neutral.",
+      "Concession (“although”) is -mA + possessive + -(n)A rağmen: Yorgun olmasına rağmen çalıştı (Although she was tired, she worked). Çok çalışmama rağmen sınavı geçemedim (Although I studied a lot, I couldn’t pass). With a noun: Yağmura rağmen (in spite of the rain)."
+    ],
+    "ru": [
+      "Придаточное причины — -DIk + притяжательный аффикс + için: Hasta olduğu için gelmedi (Он не пришёл, потому что болел). Geç kaldığım için özür dilerim (Извините за опоздание). Для будущей причины — -(y)AcAğI için: Yarın sınavım olacağı için erken yatıyorum.",
+      "Другая частая форма — -DIğIndAn (dolayı): Yağmur yağdığından maç ertelendi. Обе значат «потому что»; için — самая нейтральная.",
+      "Уступка («хотя») — -mA + притяжательный аффикс + -(n)A rağmen: Yorgun olmasına rağmen çalıştı (Хотя она устала, она работала). Çok çalışmama rağmen sınavı geçemedim (Хотя я много занимался, я не сдал). С существительным: Yağmura rağmen (несмотря на дождь)."
+    ]
+  },
+  "pattern": {"en": "because: stem + -DIğ + possessive + için · although: stem + -mA + possessive + -(n)A rağmen", "ru": "потому что: основа + -DIğ + притяж. + için · хотя: основа + -mA + притяж. + -(n)A rağmen"},
+  "table": {
+    "columns": {"en": ["Who", "because (gelmek)", "although (gelmek)"], "ru": ["Кто", "потому что (gelmek)", "хотя (gelmek)"]},
+    "rows": [
+      ["ben", "geldiğim için", "gelmeme rağmen"],
+      ["sen", "geldiğin için", "gelmene rağmen"],
+      ["o", "geldiği için", "gelmesine rağmen"],
+      ["biz", "geldiğimiz için", "gelmemize rağmen"],
+      ["siz", "geldiğiniz için", "gelmenize rağmen"],
+      ["onlar", "geldikleri için", "gelmelerine rağmen"]
+    ]
+  },
+  "examples": [
+    {"text": "Hasta olduğu için okula gelmedi.", "en": "He didn’t come to school because he was ill.", "ru": "Он не пришёл в школу, потому что болел."},
+    {"text": "Geç kaldığım için özür dilerim.", "en": "I’m sorry for being late.", "ru": "Извините, что опоздал."},
+    {"text": "Yağmur yağdığından maç ertelendi.", "en": "The match was postponed because it rained.", "ru": "Матч перенесли, потому что шёл дождь."},
+    {"text": "Yorgun olmasına rağmen çalışmaya devam etti.", "en": "Although she was tired, she kept working.", "ru": "Хотя она устала, она продолжала работать."},
+    {"text": "Yağmura rağmen dışarı çıktık.", "en": "We went out in spite of the rain.", "ru": "Несмотря на дождь, мы вышли на улицу."}
+  ],
+  "steps": {
+    "en": ["Find the subject of the clause: biz (we).", "For “although”: stem + -mA + -mIz: çalış + ma + mız.", "Add -A rağmen: çalışmamıza rağmen (although we worked)."],
+    "ru": ["Найдите подлежащее придаточного: biz (мы).", "Для «хотя»: основа + -mA + -mIz: çalış + ma + mız.", "Добавьте -A rağmen: çalışmamıza rağmen (хотя мы работали)."]
+  },
+  "mistakes": [
+    {"wrong": "Hasta için gelmedi.", "right": "Hasta olduğu için gelmedi.", "en": "An adjective needs olmak to become a clause: olduğu için.", "ru": "Прилагательному нужен глагол olmak: olduğu için."},
+    {"wrong": "Yorgun olduğuna rağmen çalıştı.", "right": "Yorgun olmasına rağmen çalıştı.", "en": "rağmen is used with -mA, not -DIk.", "ru": "С rağmen используется -mA, а не -DIk."},
+    {"wrong": "Çok çalışmama rağmen sınavı geçtim.", "right": "Çok çalıştığım için sınavı geçtim.", "en": "Working a lot and passing do not contrast: use a reason clause.", "ru": "Много заниматься и сдать — не противоречие: нужна причина."}
+  ],
+  "summary": {"en": "Because: -dığı için / -dığından. Although: -masına rağmen. With nouns: -A rağmen (yağmura rağmen).", "ru": "Потому что: -dığı için / -dığından. Хотя: -masına rağmen. С существительными: -A rağmen (yağmura rağmen)."},
+  "requires": ["tr.b1.object-participle"],
+  "exercises": [
+    {"type": "choice", "text": "Hasta ol___ için okula gelmedi.", "options": ["duğu", "ması", "acak"], "answers": ["duğu"],
+     "hint": {"en": "için after a clause takes -DIk + possessive.", "ru": "için после придаточного требует -DIk + притяжательный."},
+     "why": {"en": "ol + duğ + u + için = because he was ill.", "ru": "ol + duğ + u + için = потому что болел."}},
+    {"type": "choice", "text": "Yorgun ol___ rağmen çalışmaya devam etti.", "options": ["masına", "duğuna", "ması için"], "answers": ["masına"],
+     "hint": {"en": "rağmen needs -mA + possessive + dative.", "ru": "rağmen требует -mA + притяжательный + дательный."},
+     "why": {"en": "ol + ma + sı + na rağmen = although she was tired.", "ru": "ol + ma + sı + na rağmen = хотя она устала."}},
+    {"type": "fill", "text": "Geç kal___ için özür dilerim.", "cue": {"en": "(because I was late)", "ru": "(за то, что я опоздал)"}, "answers": ["dığım"],
+     "hint": {"en": "-DIk + the possessive of ben.", "ru": "-DIk + притяжательный аффикс ben."},
+     "why": {"en": "kal + dık + ım → kaldığım için.", "ru": "kal + dık + ım → kaldığım için."}},
+    {"type": "build", "answers": ["Yağmura rağmen dışarı çıktık."],
+     "hint": {"en": "Noun in the dative + rağmen, then the action.", "ru": "Существительное в дательном + rağmen, затем действие."},
+     "why": {"en": "Yağmura rağmen (in spite of the rain) + dışarı çıktık (we went out).", "ru": "Yağmura rağmen (несмотря на дождь) + dışarı çıktık (мы вышли)."}},
+    {"type": "correct", "text": "Yorgun olduğuna rağmen çalıştı.", "answers": ["Yorgun olmasına rağmen çalıştı."],
+     "hint": {"en": "Which verbal noun goes with rağmen?", "ru": "Какое отглагольное имя сочетается с rağmen?"},
+     "why": {"en": "rağmen → -mA: olmasına rağmen.", "ru": "rağmen → -mA: olmasına rağmen."}},
+    {"type": "translate", "source": {"en": "Although I studied a lot, I couldn’t pass the exam.", "ru": "Хотя я много занимался, я не смог сдать экзамен."}, "answers": ["Çok çalışmama rağmen sınavı geçemedim.", "Çok çalışmama rağmen sınavı geçmedim."],
+     "hint": {"en": "çalış + ma + m + a rağmen; geçememek = cannot pass.", "ru": "çalış + ma + m + a rağmen; geçememek = не смочь сдать."},
+     "why": {"en": "çalışmama rağmen = although I studied; geçemedim = I couldn’t pass.", "ru": "çalışmama rağmen = хотя я занимался; geçemedim = не смог сдать."}}
+  ]
+}

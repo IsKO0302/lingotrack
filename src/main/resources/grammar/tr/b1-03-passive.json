@@ -1,0 +1,65 @@
+{
+  "id": "tr.b1.passive",
+  "level": "B1",
+  "title": {"en": "The passive: -ıl, -ın, -n", "ru": "Страдательный залог: -ıl, -ın, -n"},
+  "goal": {"en": "Say what is done without naming who does it: Bu ev 1990’da yapıldı. Burada sigara içilmez.", "ru": "Говорить, что делается, не называя исполнителя: Bu ev 1990’da yapıldı. Burada sigara içilmez."},
+  "explanation": {
+    "en": [
+      "The passive suffix comes right after the stem, before the tense. Its form depends on the end of the stem: after a vowel → -n (oku-n, bekle-n); after l → -In (bil-in, al-ın, bul-un); after any other consonant → -Il (yap-ıl, yaz-ıl, gör-ül, iç-il).",
+      "The doer may be added with tarafından (by), but usually it is left out: Bu roman Orhan Pamuk tarafından yazıldı (This novel was written by Orhan Pamuk).",
+      "Turkish also uses the passive of verbs without an object to make general statements and rules: Burada sigara içilmez (Smoking is not allowed here), Bu kelime nasıl yazılır? (How is this word written?)"
+    ],
+    "ru": [
+      "Аффикс страдательного залога стоит сразу после основы, перед временем. Форма зависит от конца основы: после гласной → -n (oku-n, bekle-n); после l → -In (bil-in, al-ın, bul-un); после любой другой согласной → -Il (yap-ıl, yaz-ıl, gör-ül, iç-il).",
+      "Исполнителя можно назвать с tarafından (кем), но обычно его не называют: Bu roman Orhan Pamuk tarafından yazıldı (Этот роман написан Орханом Памуком).",
+      "Турецкий использует страдательный залог и от глаголов без объекта — для общих утверждений и правил: Burada sigara içilmez (Здесь не курят), Bu kelime nasıl yazılır? (Как пишется это слово?)"
+    ]
+  },
+  "pattern": {"en": "vowel stem + -n · stem in l + -In · other stem + -Il · then tense + ending", "ru": "основа на гласную + -n · основа на l + -In · другая основа + -Il · затем время + окончание"},
+  "table": {
+    "columns": {"en": ["Stem ends in", "Suffix", "Active", "Passive"], "ru": ["Основа на", "Аффикс", "Действительный", "Страдательный"]},
+    "rows": [
+      [{"en": "a vowel", "ru": "гласную"}, "-n", "okumak, beklemek", "okunmak, beklenmek"],
+      ["l", "-In", "bilmek, almak", "bilinmek, alınmak"],
+      [{"en": "other consonant", "ru": "другую согласную"}, "-Il", "yapmak, görmek", "yapılmak, görülmek"]
+    ]
+  },
+  "examples": [
+    {"text": "Bu ev 1990’da yapıldı.", "en": "This house was built in 1990.", "ru": "Этот дом построен в 1990 году."},
+    {"text": "Türkiye’de çok çay içilir.", "en": "A lot of tea is drunk in Turkey.", "ru": "В Турции пьют много чая."},
+    {"text": "Bu kitap çok okunuyor.", "en": "This book is read a lot.", "ru": "Эту книгу много читают."},
+    {"text": "Burada fotoğraf çekilmez.", "en": "Photos may not be taken here.", "ru": "Здесь нельзя фотографировать."},
+    {"text": "Mektuplar dün gönderildi.", "en": "The letters were sent yesterday.", "ru": "Письма отправили вчера."}
+  ],
+  "steps": {
+    "en": ["Find the stem and its last sound: açmak → aç, ends in ç.", "ç is a consonant other than l → -Il with four-way harmony: aç + ıl.", "Add the tense: açıl + dı = açıldı (was opened)."],
+    "ru": ["Найдите основу и её последний звук: açmak → aç, на ç.", "ç — согласная, но не l → -Il с четырёхвариантной гармонией: aç + ıl.", "Добавьте время: açıl + dı = açıldı (была открыта)."]
+  },
+  "mistakes": [
+    {"wrong": "Bu kelime nasıl yazınır?", "right": "Bu kelime nasıl yazılır?", "en": "yaz ends in z, not in l, so the passive is -Il.", "ru": "yaz оканчивается на z, а не на l, поэтому -Il."},
+    {"wrong": "Kitap okuldu.", "right": "Kitap okundu.", "en": "oku ends in a vowel → -n.", "ru": "oku оканчивается на гласную → -n."},
+    {"wrong": "Para bulıldu.", "right": "Para bulundu.", "en": "bul ends in l → -In with u: bulundu.", "ru": "bul оканчивается на l → -In с u: bulundu."}
+  ],
+  "summary": {"en": "Passive: vowel → -n, l → -In, other consonants → -Il, then the tense. Doer: … tarafından (optional).", "ru": "Страдательный залог: гласная → -n, l → -In, другие согласные → -Il, затем время. Исполнитель: … tarafından (необязательно)."},
+  "requires": ["tr.a2.aorist"],
+  "exercises": [
+    {"type": "choice", "text": "Bu köprü 1973’te yap___.", "options": ["ıldı", "ındı", "tı"], "answers": ["ıldı"],
+     "hint": {"en": "yap ends in p, not in l or a vowel.", "ru": "yap оканчивается на p, не на l и не на гласную."},
+     "why": {"en": "Other consonant → -Il: yap + ıl + dı = yapıldı. yaptı would mean someone built it (active).", "ru": "Другая согласная → -Il: yap + ıl + dı = yapıldı. yaptı — действительный залог."}},
+    {"type": "choice", "text": "Bu kitap çok oku___.", "options": ["nuyor", "luyor", "unuyor"], "answers": ["nuyor"],
+     "hint": {"en": "oku ends in a vowel.", "ru": "oku оканчивается на гласную."},
+     "why": {"en": "Vowel → -n: oku + n + uyor = okunuyor.", "ru": "Гласная → -n: oku + n + uyor = okunuyor."}},
+    {"type": "fill", "text": "Mektuplar dün gönder___.", "cue": {"en": "(were sent)", "ru": "(были отправлены)"}, "answers": ["ildi"],
+     "hint": {"en": "gönder ends in r.", "ru": "gönder оканчивается на r."},
+     "why": {"en": "r → -Il with front harmony: gönder + il + di.", "ru": "r → -Il с гармонией переднего ряда: gönder + il + di."}},
+    {"type": "build", "answers": ["Burada sigara içilmez."],
+     "hint": {"en": "Place, object, impersonal passive verb.", "ru": "Место, объект, безличный страдательный глагол."},
+     "why": {"en": "Burada (here) + sigara (cigarette) + iç + il + mez (is not smoked).", "ru": "Burada (здесь) + sigara (сигарета) + iç + il + mez (не курят)."}},
+    {"type": "correct", "text": "Bu kelime nasıl yazınır?", "answers": ["Bu kelime nasıl yazılır?"],
+     "hint": {"en": "Does yaz end in l?", "ru": "yaz оканчивается на l?"},
+     "why": {"en": "Only stems in l take -In; yaz takes -Il: yazılır.", "ru": "Только основы на l получают -In; yaz получает -Il: yazılır."}},
+    {"type": "translate", "source": {"en": "The door was opened.", "ru": "Дверь открыли."}, "answers": ["Kapı açıldı."],
+     "hint": {"en": "kapı = door, açmak = to open.", "ru": "kapı = дверь, açmak = открывать."},
+     "why": {"en": "aç + ıl + dı = açıldı.", "ru": "aç + ıl + dı = açıldı."}}
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "id": "ru.a1.prepositional",
+  "level": "A1",
+  "title": {
+    "tr": "Nerede? Bulunma hâli: в / на + -е",
+    "en": "Where? The prepositional case: в / на + -е"
+  },
+  "goal": {
+    "tr": "Bir şeyin nerede olduğunu söyleyin: Я живу в Москве. Книга на столе.",
+    "en": "Say where something is: Я живу в Москве. Книга на столе."
+  },
+  "explanation": {
+    "tr": [
+      "Где? (nerede?) sorusuna в veya на + bulunma hâli (предложный падеж) ile cevap verilir. Türkçedeki -de / -da eki gibidir, ama Rusçada edat + ek birlikte kullanılır: в доме (evde), на столе (masanın üstünde).",
+      "Çoğu isim -е alır: стол → на столе, Москва → в Москве, окно → в окне. -ия, -ие, -ий ile bitenler -ии alır: Россия → в России, здание → в здании. -ь ile biten dişiller -и alır: дверь → на двери.",
+      "в “içinde” demektir (в городе, в школе), на ise “üstünde” ve bazı yerler için kullanılır: на столе, на работе, на улице, на почте, на концерте."
+    ],
+    "en": [
+      "The question Где? (where?) is answered with в or на + the prepositional case: в доме (in the house), на столе (on the table). Both the preposition and the ending are needed.",
+      "Most nouns take -е: стол → на столе, Москва → в Москве, окно → в окне. Nouns in -ия, -ие, -ий take -ии: Россия → в России, здание → в здании. Feminine nouns in -ь take -и: дверь → на двери.",
+      "в means “in” (в городе, в школе); на means “on” and is also used with certain places and events: на столе, на работе, на улице, на почте, на концерте."
+    ]
+  },
+  "pattern": {
+    "tr": "Где? → в / на + isim-е (-ия → -ии, dişil -ь → -и)",
+    "en": "Где? → в / на + noun-е (-ия → -ии, feminine -ь → -и)"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Yalın",
+        "Где?",
+        "Kural"
+      ],
+      "en": [
+        "Nominative",
+        "Где?",
+        "Rule"
+      ]
+    },
+    "rows": [
+      [
+        "стол",
+        "на столе",
+        "+ е"
+      ],
+      [
+        "Москва",
+        "в Москве",
+        {
+          "tr": "а → е",
+          "en": "а → е"
+        }
+      ],
+      [
+        "окно",
+        "в окне",
+        {
+          "tr": "о → е",
+          "en": "о → е"
+        }
+      ],
+      [
+        "Россия",
+        "в России",
+        {
+          "tr": "ия → ии",
+          "en": "ия → ии"
+        }
+      ],
+      [
+        "дверь",
+        "на двери",
+        {
+          "tr": "ь → и (dişil)",
+          "en": "ь → и (fem.)"
+        }
+      ],
+      [
+        "работа",
+        "на работе",
+        {
+          "tr": "на ile",
+          "en": "with на"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Я живу в Москве.",
+      "tr": "Moskova’da yaşıyorum.",
+      "en": "I live in Moscow."
+    },
+    {
+      "text": "Книга на столе.",
+      "tr": "Kitap masanın üstünde.",
+      "en": "The book is on the table."
+    },
+    {
+      "text": "Папа на работе.",
+      "tr": "Babam işte.",
+      "en": "Dad is at work."
+    },
+    {
+      "text": "Мы учимся в университете.",
+      "tr": "Üniversitede okuyoruz.",
+      "en": "We study at university."
+    },
+    {
+      "text": "Она живёт в России.",
+      "tr": "O Rusya’da yaşıyor.",
+      "en": "She lives in Russia."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Edatı seçin: şehir → в.",
+      "İsmi bulunma hâline koyun: Казань → в Казани (dişil -ь → -и).",
+      "Cümle: Я живу в Казани."
+    ],
+    "en": [
+      "Choose the preposition: a city → в.",
+      "Put the noun into the prepositional: Казань → в Казани (fem. -ь → -и).",
+      "Sentence: Я живу в Казани."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Я живу в Москва.",
+      "right": "Я живу в Москве.",
+      "tr": "в’dan sonra bulunma hâli: -е.",
+      "en": "After в use the prepositional: -е."
+    },
+    {
+      "wrong": "Она живёт в Россие.",
+      "right": "Она живёт в России.",
+      "tr": "-ия → -ии.",
+      "en": "-ия → -ии."
+    },
+    {
+      "wrong": "Папа в работе.",
+      "right": "Папа на работе.",
+      "tr": "работа ile на kullanılır.",
+      "en": "работа takes на."
+    }
+  ],
+  "summary": {
+    "tr": "Где? → в / на + -е. -ия → -ии; dişil -ь → -и. на: работа, улица, почта, концерт.",
+    "en": "Где? → в / на + -е. -ия → -ии; fem. -ь → -и. на: работа, улица, почта, концерт."
+  },
+  "requires": [
+    "ru.a1.present"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Я живу в ___.",
+      "options": [
+        "Москве",
+        "Москва",
+        "Москву"
+      ],
+      "answers": [
+        "Москве"
+      ],
+      "hint": {
+        "tr": "Где? sorusu.",
+        "en": "Question Где?"
+      },
+      "why": {
+        "tr": "в + -е: в Москве.",
+        "en": "в + -е: в Москве."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Папа ___ работе.",
+      "options": [
+        "на",
+        "в",
+        "у"
+      ],
+      "answers": [
+        "на"
+      ],
+      "hint": {
+        "tr": "работа özel bir kelime.",
+        "en": "работа is a special word."
+      },
+      "why": {
+        "tr": "на работе.",
+        "en": "на работе."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Она живёт в ___.",
+      "cue": {
+        "tr": "Россия",
+        "en": "Россия"
+      },
+      "answers": [
+        "России"
+      ],
+      "hint": {
+        "tr": "-ия ile biter.",
+        "en": "It ends in -ия."
+      },
+      "why": {
+        "tr": "-ия → -ии.",
+        "en": "-ия → -ии."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Мы учимся в университете."
+      ],
+      "hint": {
+        "tr": "Özne, fiil, в + yer.",
+        "en": "Subject, verb, в + place."
+      },
+      "why": {
+        "tr": "Мы + учимся + в университете.",
+        "en": "Мы + учимся + в университете."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Книга на стол.",
+      "answers": [
+        "Книга на столе."
+      ],
+      "hint": {
+        "tr": "на’dan sonra hangi hâl?",
+        "en": "Which case after на here?"
+      },
+      "why": {
+        "tr": "на столе.",
+        "en": "на столе."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Moskova’da yaşıyorum.",
+        "en": "I live in Moscow."
+      },
+      "answers": [
+        "Я живу в Москве."
+      ],
+      "hint": {
+        "tr": "жить → живу; в Москве.",
+        "en": "жить → живу; в Москве."
+      },
+      "why": {
+        "tr": "Где? → в + -е.",
+        "en": "Где? → в + -е."
+      }
+    }
+  ]
+}

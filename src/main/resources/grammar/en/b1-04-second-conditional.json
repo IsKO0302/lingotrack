@@ -1,0 +1,246 @@
+{
+  "id": "en.b1.second-conditional",
+  "level": "B1",
+  "title": {
+    "tr": "Hayalî koşul: Second Conditional",
+    "ru": "Нереальное условие: Second Conditional"
+  },
+  "goal": {
+    "tr": "Şimdiki ve gelecekteki hayalî durumları anlatın: If I had more time, I would learn Chinese.",
+    "ru": "Говорить о воображаемых ситуациях в настоящем и будущем: If I had more time, I would learn Chinese."
+  },
+  "explanation": {
+    "tr": [
+      "Second Conditional, şimdi doğru olmayan veya pek olası görülmeyen durumlar içindir: if + Past Simple, would + fiil: If I had more money, I would travel (param yok). If I won the lottery, I would buy a house.",
+      "Geçmiş zaman biçimi burada geçmişi değil, gerçek dışılığı gösterir. be fiili için genelde bütün şahıslarda were kullanılır: If I were you, I would accept the offer (Senin yerinde olsam teklifi kabul ederdim).",
+      "First ve Second Conditional’ı karşılaştırın: If I see him, I will tell him (onu görmem olası). If I saw him, I would tell him (pek olası değil). would kısa biçimi ’d: I’d travel."
+    ],
+    "ru": [
+      "Second Conditional — для ситуаций, которые сейчас не соответствуют действительности или маловероятны: if + Past Simple, would + глагол: If I had more money, I would travel (денег нет). If I won the lottery, I would buy a house.",
+      "Форма прошедшего времени здесь обозначает не прошлое, а нереальность. Для be обычно используется were во всех лицах: If I were you, I would accept the offer (На твоём месте я бы принял предложение).",
+      "Сравните First и Second Conditional: If I see him, I will tell him (вполне возможно). If I saw him, I would tell him (маловероятно). Краткая форма would — ’d: I’d travel."
+    ]
+  },
+  "pattern": {
+    "tr": "if + Past Simple (were), would + yalın fiil",
+    "ru": "if + Past Simple (were), would + глагол"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Tür",
+        "Gerçeklik",
+        "Örnek"
+      ],
+      "ru": [
+        "Тип",
+        "Реальность",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        "First",
+        {
+          "tr": "olası",
+          "ru": "вероятно"
+        },
+        "If I have time, I will help you."
+      ],
+      [
+        "Second",
+        {
+          "tr": "hayalî, şimdi",
+          "ru": "нереально, сейчас"
+        },
+        "If I had time, I would help you."
+      ],
+      [
+        "Second",
+        {
+          "tr": "tavsiye",
+          "ru": "совет"
+        },
+        "If I were you, I would rest."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "If I had more time, I would learn Chinese.",
+      "tr": "Daha çok zamanım olsa Çince öğrenirdim.",
+      "ru": "Если бы у меня было больше времени, я бы учил китайский."
+    },
+    {
+      "text": "If I were you, I would accept the offer.",
+      "tr": "Senin yerinde olsam teklifi kabul ederdim.",
+      "ru": "На твоём месте я бы принял предложение."
+    },
+    {
+      "text": "What would you do if you won the lottery?",
+      "tr": "Piyangoyu kazansan ne yapardın?",
+      "ru": "Что бы ты сделал, если бы выиграл в лотерею?"
+    },
+    {
+      "text": "If she lived closer, we would see her more often.",
+      "tr": "Daha yakında otursa onu daha sık görürdük.",
+      "ru": "Если бы она жила ближе, мы бы виделись чаще."
+    },
+    {
+      "text": "I wouldn’t do that if I were you.",
+      "tr": "Senin yerinde olsam bunu yapmazdım.",
+      "ru": "На твоём месте я бы этого не делал."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Durum gerçek dışı mı? Evet → Second.",
+      "if’li tarafta Past Simple: If I had …",
+      "Sonuçta would + yalın fiil: I would travel."
+    ],
+    "ru": [
+      "Ситуация нереальна? Да → Second.",
+      "В части с if — Past Simple: If I had …",
+      "В результате would + глагол: I would travel."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "If I would have money, I would buy a car.",
+      "right": "If I had money, I would buy a car.",
+      "tr": "if’li tarafta would kullanılmaz.",
+      "ru": "В части с if would не используется."
+    },
+    {
+      "wrong": "If I was you, I would go.",
+      "right": "If I were you, I would go.",
+      "tr": "Kalıp: If I were you.",
+      "ru": "Устойчивое выражение: If I were you."
+    },
+    {
+      "wrong": "If I had time, I will help you.",
+      "right": "If I had time, I would help you.",
+      "tr": "Past Simple ile sonuçta would gelir.",
+      "ru": "При Past Simple в условии — would в результате."
+    }
+  ],
+  "summary": {
+    "tr": "Hayalî şimdi / gelecek: if + Past Simple, would + fiil. Tavsiye: If I were you, I would …",
+    "ru": "Нереальное настоящее / будущее: if + Past Simple, would + глагол. Совет: If I were you, I would …"
+  },
+  "requires": [
+    "en.b1.first-conditional"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "If I ___ more time, I would learn Chinese.",
+      "options": [
+        "had",
+        "have",
+        "would have"
+      ],
+      "answers": [
+        "had"
+      ],
+      "hint": {
+        "tr": "Gerçek dışı durum.",
+        "ru": "Нереальная ситуация."
+      },
+      "why": {
+        "tr": "if + Past Simple: had.",
+        "ru": "if + Past Simple: had."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "If I were you, I ___ the offer.",
+      "options": [
+        "would accept",
+        "will accept",
+        "accepted"
+      ],
+      "answers": [
+        "would accept"
+      ],
+      "hint": {
+        "tr": "Hayalî koşulun sonucu.",
+        "ru": "Результат нереального условия."
+      },
+      "why": {
+        "tr": "would + fiil.",
+        "ru": "would + глагол."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "If I ___ you, I would rest.",
+      "cue": {
+        "tr": "be",
+        "ru": "be"
+      },
+      "answers": [
+        "were"
+      ],
+      "hint": {
+        "tr": "Tavsiye kalıbı.",
+        "ru": "Устойчивое выражение для совета."
+      },
+      "why": {
+        "tr": "If I were you.",
+        "ru": "If I were you."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "What would you do if you won the lottery?"
+      ],
+      "hint": {
+        "tr": "Soru: What would you do + if …",
+        "ru": "Вопрос: What would you do + if …"
+      },
+      "why": {
+        "tr": "What + would you do + if you won + the lottery.",
+        "ru": "What + would you do + if you won + the lottery."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "If I would have money, I would buy a car.",
+      "answers": [
+        "If I had money, I would buy a car.",
+        "If I had money, I'd buy a car."
+      ],
+      "hint": {
+        "tr": "if’li tarafta would olur mu?",
+        "ru": "Ставится ли would в части с if?"
+      },
+      "why": {
+        "tr": "if + had.",
+        "ru": "if + had."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Senin yerinde olsam bunu yapmazdım.",
+        "ru": "На твоём месте я бы этого не делал."
+      },
+      "answers": [
+        "If I were you, I wouldn't do that.",
+        "If I were you, I would not do that.",
+        "I wouldn't do that if I were you.",
+        "I would not do that if I were you."
+      ],
+      "hint": {
+        "tr": "If I were you + wouldn’t.",
+        "ru": "If I were you + wouldn’t."
+      },
+      "why": {
+        "tr": "Tavsiye → Second Conditional.",
+        "ru": "Совет → Second Conditional."
+      }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "en.b2.advanced-passive",
+  "level": "B2",
+  "title": {
+    "tr": "İleri edilgen: It is said that…, have something done",
+    "ru": "Сложный пассив: It is said that…, have something done"
+  },
+  "goal": {
+    "tr": "Genel kanıları ve başkasına yaptırılan işleri anlatın: He is said to be very rich. I had my car repaired.",
+    "ru": "Передавать общее мнение и услуги: He is said to be very rich. I had my car repaired."
+  },
+  "explanation": {
+    "tr": [
+      "Haber ve resmî dilde düşünce fiilleri (say, believe, think, report, expect) edilgen kullanılır. İki yapı vardır: It is said that he is rich. / He is said to be rich (Zengin olduğu söyleniyor).",
+      "İkinci yapıda olay daha önceyse to have + 3. hâl kullanılır: The thieves are believed to have left the country (Hırsızların ülkeyi terk ettiğine inanılıyor).",
+      "have / get + nesne + 3. hâl, bir işi başkasına yaptırmayı anlatır: I had my car repaired (arabamı tamir ettirdim). She gets her hair cut every month. Talihsiz olaylar için de: He had his phone stolen."
+    ],
+    "ru": [
+      "В новостях и официальном стиле глаголы мнения (say, believe, think, report, expect) употребляются в пассиве. Две конструкции: It is said that he is rich. / He is said to be rich (Говорят, что он богат).",
+      "Во второй конструкции, если событие произошло раньше, используется to have + 3-я форма: The thieves are believed to have left the country (Считается, что воры покинули страну).",
+      "have / get + объект + 3-я форма — сделать что-то не самому, а чужими руками: I had my car repaired (мне починили машину). She gets her hair cut every month. А также о неприятностях: He had his phone stolen (у него украли телефон)."
+    ]
+  },
+  "pattern": {
+    "tr": "It is said / believed that + cümle · özne + is said / believed + to + fiil / to have + 3. hâl · have / get + nesne + 3. hâl",
+    "ru": "It is said / believed that + предл. · подлежащее + is said / believed + to + глагол / to have + 3-я форма · have / get + объект + 3-я форма"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Yapı",
+        "Örnek"
+      ],
+      "ru": [
+        "Конструкция",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        "It is said that …",
+        "It is said that he is very rich."
+      ],
+      [
+        "… is said to …",
+        "He is said to be very rich."
+      ],
+      [
+        "… is believed to have …",
+        "They are believed to have escaped."
+      ],
+      [
+        "have + nesne + 3. hâl",
+        "I had my car repaired."
+      ],
+      [
+        "get + nesne + 3. hâl",
+        "She gets her hair cut."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "He is said to be the best doctor in the city.",
+      "tr": "Onun şehirdeki en iyi doktor olduğu söyleniyor.",
+      "ru": "Говорят, что он лучший врач в городе."
+    },
+    {
+      "text": "It is believed that the painting is a copy.",
+      "tr": "Tablonun bir kopya olduğuna inanılıyor.",
+      "ru": "Считается, что картина — копия."
+    },
+    {
+      "text": "The thieves are thought to have left the country.",
+      "tr": "Hırsızların ülkeden ayrıldığı düşünülüyor.",
+      "ru": "Предполагается, что воры покинули страну."
+    },
+    {
+      "text": "I had my car repaired yesterday.",
+      "tr": "Dün arabamı tamir ettirdim.",
+      "ru": "Вчера мне починили машину."
+    },
+    {
+      "text": "She gets her hair cut every month.",
+      "tr": "Her ay saçını kestirir.",
+      "ru": "Она стрижётся каждый месяц."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Kendiniz mi yaptınız? Hayır → have something done.",
+      "have’ın zamanı: geçmiş → had.",
+      "Nesne + 3. hâl: I had my phone repaired."
+    ],
+    "ru": [
+      "Делали сами? Нет → have something done.",
+      "Время have: прошлое → had.",
+      "Объект + 3-я форма: I had my phone repaired."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I repaired my car at the garage.",
+      "right": "I had my car repaired at the garage.",
+      "tr": "İşi tamirci yaptıysa have + nesne + 3. hâl.",
+      "ru": "Если чинил мастер — have + объект + 3-я форма."
+    },
+    {
+      "wrong": "He is said that he is rich.",
+      "right": "He is said to be rich.",
+      "tr": "Kişi özne olunca to + fiil gelir.",
+      "ru": "Если подлежащее — человек, нужно to + глагол."
+    },
+    {
+      "wrong": "I had cut my hair yesterday.",
+      "right": "I had my hair cut yesterday.",
+      "tr": "Nesne 3. hâlden önce gelir.",
+      "ru": "Объект стоит перед 3-й формой."
+    }
+  ],
+  "summary": {
+    "tr": "It is said that … / He is said to … (önceki olay: to have + 3. hâl). Başkasına yaptırmak: have / get + nesne + 3. hâl.",
+    "ru": "It is said that … / He is said to … (раньше: to have + 3-я форма). Чужими руками: have / get + объект + 3-я форма."
+  },
+  "requires": [
+    "en.b1.passive"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "He is said ___ very rich.",
+      "options": [
+        "to be",
+        "that he is",
+        "being"
+      ],
+      "answers": [
+        "to be"
+      ],
+      "hint": {
+        "tr": "Özne he.",
+        "ru": "Подлежащее he."
+      },
+      "why": {
+        "tr": "He is said + to be.",
+        "ru": "He is said + to be."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "I ___ yesterday.",
+      "options": [
+        "had my car repaired",
+        "had repaired my car",
+        "repaired my car by a mechanic"
+      ],
+      "answers": [
+        "had my car repaired"
+      ],
+      "hint": {
+        "tr": "Arabayı tamirci tamir etti.",
+        "ru": "Машину починил мастер."
+      },
+      "why": {
+        "tr": "have + nesne + 3. hâl.",
+        "ru": "have + объект + 3-я форма."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "The thieves are thought to ___ left the country.",
+      "cue": {
+        "tr": "daha önce",
+        "ru": "раньше"
+      },
+      "answers": [
+        "have"
+      ],
+      "hint": {
+        "tr": "to + ? + 3. hâl.",
+        "ru": "to + ? + 3-я форма."
+      },
+      "why": {
+        "tr": "to have left.",
+        "ru": "to have left."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "It is believed that the painting is a copy."
+      ],
+      "hint": {
+        "tr": "It is believed that + cümle.",
+        "ru": "It is believed that + предложение."
+      },
+      "why": {
+        "tr": "It is believed + that + the painting is a copy.",
+        "ru": "It is believed + that + the painting is a copy."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I had cut my hair yesterday.",
+      "answers": [
+        "I had my hair cut yesterday.",
+        "I got my hair cut yesterday."
+      ],
+      "hint": {
+        "tr": "Nesne nerede olmalı?",
+        "ru": "Где должен стоять объект?"
+      },
+      "why": {
+        "tr": "had + my hair + cut.",
+        "ru": "had + my hair + cut."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Her ay saçını kestirir.",
+        "ru": "Она стрижётся каждый месяц."
+      },
+      "answers": [
+        "She gets her hair cut every month.",
+        "She has her hair cut every month.",
+        "Every month she gets her hair cut.",
+        "Every month she has her hair cut."
+      ],
+      "hint": {
+        "tr": "get / have + her hair + cut.",
+        "ru": "get / have + her hair + cut."
+      },
+      "why": {
+        "tr": "Başkasına yaptırma.",
+        "ru": "Чужими руками."
+      }
+    }
+  ]
+}

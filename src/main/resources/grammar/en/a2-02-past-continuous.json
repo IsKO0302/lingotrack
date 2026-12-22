@@ -1,0 +1,234 @@
+{
+  "id": "en.a2.past-continuous",
+  "level": "A2",
+  "title": {
+    "tr": "Geçmişte süren eylem: Past Continuous",
+    "ru": "Прошедшее длительное: Past Continuous"
+  },
+  "goal": {
+    "tr": "Geçmişte bir anda süren eylemleri anlatın: I was cooking when you called.",
+    "ru": "Описывать действие, которое шло в момент прошлого: I was cooking when you called."
+  },
+  "explanation": {
+    "tr": [
+      "Past Continuous, geçmişte belli bir anda süren eylemi gösterir: At eight o’clock I was having dinner. Yapı: was / were + fiil-ing.",
+      "Sık sık Past Simple ile birlikte kullanılır: uzun süren arka plan eylemi Past Continuous, onu kesen kısa olay Past Simple olur: I was cooking when the phone rang. While I was walking home, I saw Tom.",
+      "when genelde kısa olaydan, while ise uzun eylemden önce gelir. Olumsuz: wasn’t / weren’t + -ing. Soru: What were you doing at 10?"
+    ],
+    "ru": [
+      "Past Continuous показывает действие, которое длилось в определённый момент прошлого: At eight o’clock I was having dinner. Строение: was / were + глагол-ing.",
+      "Часто сочетается с Past Simple: длительный фон — Past Continuous, короткое событие, которое его прерывает, — Past Simple: I was cooking when the phone rang. While I was walking home, I saw Tom.",
+      "when обычно стоит перед коротким событием, while — перед длительным. Отрицание: wasn’t / weren’t + -ing. Вопрос: What were you doing at 10?"
+    ]
+  },
+  "pattern": {
+    "tr": "was / were + fiil-ing · uzun eylem (Past Continuous) + when + kısa olay (Past Simple)",
+    "ru": "was / were + глагол-ing · длительное (Past Continuous) + when + короткое (Past Simple)"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Özne",
+        "Olumlu",
+        "Olumsuz"
+      ],
+      "ru": [
+        "Подлежащее",
+        "Утверждение",
+        "Отрицание"
+      ]
+    },
+    "rows": [
+      [
+        "I / he / she / it",
+        "was working",
+        "wasn’t working"
+      ],
+      [
+        "you / we / they",
+        "were working",
+        "weren’t working"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I was cooking when you called.",
+      "tr": "Sen aradığında yemek yapıyordum.",
+      "ru": "Я готовил, когда ты позвонил."
+    },
+    {
+      "text": "At eight o’clock we were having dinner.",
+      "tr": "Saat sekizde akşam yemeği yiyorduk.",
+      "ru": "В восемь часов мы ужинали."
+    },
+    {
+      "text": "While she was walking home, it started to rain.",
+      "tr": "O eve yürürken yağmur başladı.",
+      "ru": "Пока она шла домой, начался дождь."
+    },
+    {
+      "text": "They weren’t listening to the teacher.",
+      "tr": "Öğretmeni dinlemiyorlardı.",
+      "ru": "Они не слушали учителя."
+    },
+    {
+      "text": "What were you doing at ten last night?",
+      "tr": "Dün gece saat onda ne yapıyordun?",
+      "ru": "Что ты делал вчера в десять вечера?"
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Uzun eylemi bulun: walk home.",
+      "was / were + -ing: I was walking home.",
+      "Kısa olayı Past Simple ile ekleyin: when I saw Tom."
+    ],
+    "ru": [
+      "Найдите длительное действие: walk home.",
+      "was / were + -ing: I was walking home.",
+      "Добавьте короткое событие в Past Simple: when I saw Tom."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I was cook when you called.",
+      "right": "I was cooking when you called.",
+      "tr": "was’tan sonra fiil -ing alır.",
+      "ru": "После was нужен глагол с -ing."
+    },
+    {
+      "wrong": "They was watching TV.",
+      "right": "They were watching TV.",
+      "tr": "they ile were kullanılır.",
+      "ru": "С they используется were."
+    },
+    {
+      "wrong": "I was cooking when the phone was ringing.",
+      "right": "I was cooking when the phone rang.",
+      "tr": "Kesen kısa olay Past Simple olur.",
+      "ru": "Короткое прерывающее событие — Past Simple."
+    }
+  ],
+  "summary": {
+    "tr": "Geçmişte süren: was / were + -ing. Kesen kısa olay: Past Simple (when …).",
+    "ru": "Длилось в прошлом: was / were + -ing. Короткое прерывающее событие: Past Simple (when …)."
+  },
+  "requires": [
+    "en.a2.past-simple",
+    "en.a1.present-continuous"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "I ___ when you called.",
+      "options": [
+        "was cooking",
+        "cooked",
+        "am cooking"
+      ],
+      "answers": [
+        "was cooking"
+      ],
+      "hint": {
+        "tr": "Aradığında eylem sürüyordu.",
+        "ru": "Когда ты позвонил, действие ещё шло."
+      },
+      "why": {
+        "tr": "Süren eylem → was cooking.",
+        "ru": "Длительное → was cooking."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "I was cooking when the phone ___.",
+      "options": [
+        "rang",
+        "was ringing",
+        "rings"
+      ],
+      "answers": [
+        "rang"
+      ],
+      "hint": {
+        "tr": "Telefonun çalması kısa bir olay.",
+        "ru": "Звонок — короткое событие."
+      },
+      "why": {
+        "tr": "Kısa olay → Past Simple: rang.",
+        "ru": "Короткое событие → Past Simple: rang."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "They ___ watching TV at nine.",
+      "cue": {
+        "tr": "be, geçmiş",
+        "ru": "be, прошедшее"
+      },
+      "answers": [
+        "were"
+      ],
+      "hint": {
+        "tr": "they için.",
+        "ru": "Для they."
+      },
+      "why": {
+        "tr": "they → were.",
+        "ru": "they → were."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "What were you doing at ten last night?"
+      ],
+      "hint": {
+        "tr": "Soru kelimesi, were, özne, -ing, zaman.",
+        "ru": "Вопросительное слово, were, подлежащее, -ing, время."
+      },
+      "why": {
+        "tr": "What + were + you + doing + at ten last night.",
+        "ru": "What + were + you + doing + at ten last night."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I was cook when you called.",
+      "answers": [
+        "I was cooking when you called."
+      ],
+      "hint": {
+        "tr": "was’tan sonra fiil nasıl olur?",
+        "ru": "Какой глагол после was?"
+      },
+      "why": {
+        "tr": "cooking.",
+        "ru": "cooking."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Saat sekizde akşam yemeği yiyorduk.",
+        "ru": "В восемь часов мы ужинали."
+      },
+      "answers": [
+        "We were having dinner at eight o'clock.",
+        "At eight o'clock we were having dinner.",
+        "We were eating dinner at eight o'clock.",
+        "At eight o'clock we were eating dinner.",
+        "We were having dinner at eight.",
+        "We were eating dinner at eight."
+      ],
+      "hint": {
+        "tr": "were + having dinner.",
+        "ru": "were + having dinner."
+      },
+      "why": {
+        "tr": "Belli bir anda süren → Past Continuous.",
+        "ru": "Длилось в определённый момент → Past Continuous."
+      }
+    }
+  ]
+}

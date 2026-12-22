@@ -1,0 +1,70 @@
+{
+  "id": "tr.a2.necessity",
+  "level": "A2",
+  "title": {"en": "Must and should: -malı", "ru": "Должен и следует: -malı"},
+  "goal": {"en": "Say what someone must or should do: Doktora gitmelisin. Erken yatmalıyım.", "ru": "Говорить, что кто-то должен или следует сделать: Doktora gitmelisin. Erken yatmalıyım."},
+  "explanation": {
+    "en": [
+      "The suffix -mAlI (two-way: -malı / -meli) expresses necessity, duty and advice: gitmeliyim (I must go), dinlenmelisin (you should rest).",
+      "The personal endings are those of “to be”: -yIm, -sIn, —, -yIz, -sInIz, -lAr. Because -mAlI ends in a vowel, ben and biz need y: gitmeliyim, gitmeliyiz.",
+      "The negative puts -mA before it: gitmemeliyim (I must not go), yememelisin (you should not eat). The question particle follows: Gitmeli miyim?",
+      "For a general rule without a person Turkish often uses the infinitive with lazım or gerek: Her gün su içmek lazım (One should drink water every day)."
+    ],
+    "ru": [
+      "Аффикс -mAlI (два варианта: -malı / -meli) выражает необходимость, долг и совет: gitmeliyim (я должен идти), dinlenmelisin (тебе следует отдохнуть).",
+      "Личные окончания — как у «быть»: -yIm, -sIn, —, -yIz, -sInIz, -lAr. Так как -mAlI оканчивается на гласную, для ben и biz нужна y: gitmeliyim, gitmeliyiz.",
+      "Отрицание ставит -mA перед ним: gitmemeliyim (мне нельзя идти), yememelisin (тебе не следует есть). Вопросительная частица идёт после: Gitmeli miyim?",
+      "Для общего правила без лица часто используют инфинитив с lazım или gerek: Her gün su içmek lazım (Надо каждый день пить воду)."
+    ]
+  },
+  "pattern": {"en": "stem + -mAlI + -yIm / -sIn / — / -yIz / -sInIz / -lAr · negative: stem + -mA + -mAlI", "ru": "основа + -mAlI + -yIm / -sIn / — / -yIz / -sInIz / -lAr · отрицание: основа + -mA + -mAlI"},
+  "table": {
+    "columns": {"en": ["Person", "çalışmak (work)", "gitmek (go)", "negative"], "ru": ["Лицо", "çalışmak (работать)", "gitmek (идти)", "отрицание"]},
+    "rows": [
+      ["ben", "çalışmalıyım", "gitmeliyim", "gitmemeliyim"],
+      ["sen", "çalışmalısın", "gitmelisin", "gitmemelisin"],
+      ["o", "çalışmalı", "gitmeli", "gitmemeli"],
+      ["biz", "çalışmalıyız", "gitmeliyiz", "gitmemeliyiz"],
+      ["siz", "çalışmalısınız", "gitmelisiniz", "gitmemelisiniz"],
+      ["onlar", "çalışmalılar", "gitmeliler", "gitmemeliler"]
+    ]
+  },
+  "examples": [
+    {"text": "Hastasın, doktora gitmelisin.", "en": "You are ill, you should go to the doctor.", "ru": "Ты болен, тебе надо к врачу."},
+    {"text": "Bu akşam erken yatmalıyım.", "en": "I must go to bed early tonight.", "ru": "Сегодня мне надо рано лечь спать."},
+    {"text": "Çocuklar bu kadar şeker yememeli.", "en": "Children should not eat so much sugar.", "ru": "Детям не стоит есть столько сахара."},
+    {"text": "Sınav için daha çok çalışmalıyız.", "en": "We must study more for the exam.", "ru": "Нам надо больше заниматься к экзамену."},
+    {"text": "Her gün su içmek lazım.", "en": "One should drink water every day.", "ru": "Надо каждый день пить воду."}
+  ],
+  "steps": {
+    "en": ["Take the stem: kalkmak (to get up) → kalk.", "Add -mAlI with back harmony: kalk + malı.", "Add the ending: biz → y + ız: kalkmalıyız (we must get up)."],
+    "ru": ["Возьмите основу: kalkmak (вставать) → kalk.", "Добавьте -mAlI с гармонией заднего ряда: kalk + malı.", "Добавьте окончание: biz → y + ız: kalkmalıyız (мы должны встать)."]
+  },
+  "mistakes": [
+    {"wrong": "Biz yarın erken kalkmalıız.", "right": "Biz yarın erken kalkmalıyız.", "en": "-malı ends in a vowel, so biz needs y.", "ru": "-malı оканчивается на гласную, поэтому для biz нужна y."},
+    {"wrong": "Sen gitmalısın.", "right": "Sen gitmelisin.", "en": "git has the front vowel i: -meli.", "ru": "В git гласная переднего ряда i: -meli."},
+    {"wrong": "Sen gitmelisin değil.", "right": "Sen gitmemelisin.", "en": "The verb is negated with -mA inside it.", "ru": "Глагол отрицается аффиксом -mA внутри слова."}
+  ],
+  "summary": {"en": "Must / should = -malı / -meli + -yım, -sın, —, -yız, -sınız, -lar. Must not = -mamalı / -memeli. General rule: -mak lazım / gerek.", "ru": "Должен / следует = -malı / -meli + -yım, -sın, —, -yız, -sınız, -lar. Нельзя = -mamalı / -memeli. Общее правило: -mak lazım / gerek."},
+  "requires": ["tr.a2.aorist"],
+  "exercises": [
+    {"type": "choice", "text": "Sen daha çok çalış___.", "options": ["malısın", "melisin", "malıyım"], "answers": ["malısın"],
+     "hint": {"en": "çalış- has back vowels; the subject is sen.", "ru": "В çalış- гласные заднего ряда; подлежащее — sen."},
+     "why": {"en": "Back harmony → -malı, sen → -sın: çalışmalısın.", "ru": "Задний ряд → -malı, sen → -sın: çalışmalısın."}},
+    {"type": "choice", "text": "Hastasın, doktora git___.", "options": ["melisin", "malısın", "meliyim"], "answers": ["melisin"],
+     "hint": {"en": "git- has the front vowel i; you talk to sen.", "ru": "В git- гласная переднего ряда i; обращение к sen."},
+     "why": {"en": "Front harmony → -meli + sin: gitmelisin.", "ru": "Передний ряд → -meli + sin: gitmelisin."}},
+    {"type": "fill", "text": "Çocuklar bu kadar şeker ye___.", "cue": {"en": "(should not eat)", "ru": "(не следует есть)"}, "answers": ["memeli"],
+     "hint": {"en": "Negative + necessity; onlar needs no ending.", "ru": "Отрицание + необходимость; onlar без окончания."},
+     "why": {"en": "ye + me + meli = yememeli.", "ru": "ye + me + meli = yememeli."}},
+    {"type": "build", "answers": ["Bu akşam erken yatmalıyım."],
+     "hint": {"en": "Time, “early”, verb.", "ru": "Время, «рано», глагол."},
+     "why": {"en": "Bu akşam (tonight) + erken (early) + yatmalıyım (I must go to bed).", "ru": "Bu akşam (сегодня вечером) + erken (рано) + yatmalıyım (я должен лечь)."}},
+    {"type": "correct", "text": "Biz yarın erken kalkmalıız.", "answers": ["Biz yarın erken kalkmalıyız.", "Yarın erken kalkmalıyız."],
+     "hint": {"en": "Two vowels meet at the end.", "ru": "В конце встречаются две гласные."},
+     "why": {"en": "kalkmalı + y + ız: the buffer y separates the vowels.", "ru": "kalkmalı + y + ız: связка y разделяет гласные."}},
+    {"type": "translate", "source": {"en": "You must drink water.", "ru": "Тебе надо пить воду."}, "answers": ["Sen su içmelisin.", "Su içmelisin."], "anyOrder": true,
+     "hint": {"en": "su = water, içmek = to drink.", "ru": "su = вода, içmek = пить."},
+     "why": {"en": "iç + meli + sin = içmelisin.", "ru": "iç + meli + sin = içmelisin."}}
+  ]
+}

@@ -1,0 +1,120 @@
+/* Colours of both themes. Every other sheet uses only these names. */
+.root {
+    -blue: #5574E8;
+    -blue-strong: #3F5BD0;
+    -blue-text: #3F5BD0;
+    -blue-soft: #E9EDFD;
+    -violet: #927BE8;
+    -violet-strong: #6A4FD0;
+    -violet-soft: #F0ECFD;
+    -mint: #78CFB4;
+    -mint-strong: #1F7A60;
+    -mint-soft: #E2F6F0;
+    -amber: #E9B44C;
+    -amber-strong: #8A5A00;
+    -amber-soft: #FFF4DC;
+    -coral: #EE8E7B;
+    -coral-strong: #A8402B;
+    -coral-soft: #FDEDE9;
+    -danger: #B3382C;
+    -danger-soft: #FDECEA;
+
+    /* Parts of the vocabulary in charts: checked for colour blindness */
+    -chart-new: #927BE8;
+    -chart-learning: #3F5BD0;
+    -chart-mastered: #2FA184;
+    -chart-track: #E9EBF5;
+    -step-empty: #CDD2E6;
+
+    -page: linear-gradient(to bottom right, #F7F8FD, #F2EFFC);
+    -surface: #FFFFFF;
+    -surface-quiet: #F6F7FB;
+    -surface-hover: #EEF1FB;
+    -picture: #F3F5FC;
+    -line: #E6E8F2;
+    -line-strong: #8B91A8;
+    -text: #222638;
+    -text-soft: #5F657B;
+    -on-strong: #FFFFFF;
+    -shade: rgba(52, 62, 120, 0.10);
+    -dim: rgba(34, 38, 56, 0.42);
+
+    /* Answers to the mouse. "Reactions" gives them their strength */
+    -tint: transparent;
+    -lift: rgba(38, 46, 110, 0.06);
+
+    -fx-font-family: "Manrope";
+    -fx-font-size: 15px;
+    -fx-background-color: -page;
+    -fx-accent: -blue-strong;
+    -fx-focus-color: -blue-strong;
+    -fx-faint-focus-color: transparent;
+}
+
+.root:dark {
+    -blue: #7C95F2;
+    -blue-strong: #4465DB;
+    -blue-text: #A9BAF8;
+    -blue-soft: #2A3157;
+    -violet: #A08BF0;
+    -violet-strong: #7B62DC;
+    -violet-soft: #332D55;
+    -mint: #78CFB4;
+    -mint-strong: #8BDCC3;
+    -mint-soft: #203F3B;
+    -amber: #E9B44C;
+    -amber-strong: #F0C574;
+    -amber-soft: #42361F;
+    -coral: #EE8E7B;
+    -coral-strong: #F5A796;
+    -coral-soft: #47302F;
+    -danger: #F49A8F;
+    -danger-soft: #472B2E;
+
+    -chart-new: #A08BF0;
+    -chart-learning: #4465DB;
+    -chart-mastered: #2FA184;
+    -chart-track: #31365A;
+    -step-empty: #464D78;
+
+    -page: linear-gradient(to bottom right, #14172A, #1A1830);
+    -surface: #1E2136;
+    -surface-quiet: #262A43;
+    -surface-hover: #2D3250;
+    -picture: #E7EAF6;
+    -line: #343A5C;
+    -line-strong: #7E86A8;
+    -text: #EEF0FA;
+    -text-soft: #B3B9D2;
+    -shade: rgba(0, 0, 0, 0.35);
+    -dim: rgba(8, 9, 18, 0.62);
+}
+
+.label { -fx-text-fill: -text; }
+.icon { -fx-fill: -text-soft; }
+
+/*
+   One scale for every text. Nothing is smaller than 13 px, and only these sizes are used:
+   word 44 · title 30 · number 28 · heading 19 · subheading 16 · body 15 · button 14 · small 13.5 · badge 13
+*/
+.title { -fx-font-family: "Manrope ExtraBold"; -fx-font-size: 30px; }
+.heading { -fx-font-weight: bold; -fx-font-size: 19px; }
+.subheading { -fx-font-weight: bold; -fx-font-size: 16px; }
+.paragraph { -fx-line-spacing: 3px; }
+.paragraph.title { -fx-line-spacing: 0; }
+.soft { -fx-text-fill: -text-soft; }
+.small { -fx-font-size: 13.5px; }
+.number { -fx-font-family: "Manrope ExtraBold"; -fx-font-size: 28px; }
+.strong { -fx-font-weight: bold; }
+.good { -fx-text-fill: -mint-strong; }
+.bad { -fx-text-fill: -danger; }
+.warn { -fx-text-fill: -amber-strong; }
+
+/* Colour of a category: a soft surface and a strong text of the same hue */
+.color-blue { -hue: -blue; -hue-soft: -blue-soft; -hue-strong: -blue-strong; }
+.color-violet { -hue: -violet; -hue-soft: -violet-soft; -hue-strong: -violet-strong; }
+.color-mint { -hue: -mint; -hue-soft: -mint-soft; -hue-strong: -mint-strong; }
+.color-amber { -hue: -amber; -hue-soft: -amber-soft; -hue-strong: -amber-strong; }
+.color-coral { -hue: -coral; -hue-soft: -coral-soft; -hue-strong: -coral-strong; }
+.root:dark .color-blue { -hue-strong: -blue-text; }
+.root:dark .color-violet { -hue-strong: #C3B5F8; }

@@ -1,0 +1,57 @@
+/* Shared by the three PDFs: the colours of LingoTrack, Manrope, tables, boxes */
+:root {
+  --blue: #5574E8; --blue-strong: #3F5BD0; --blue-soft: #E9EDFD;
+  --violet: #927BE8; --violet-strong: #6A4FD0; --violet-soft: #F0ECFD;
+  --mint: #78CFB4; --mint-strong: #1F7A60; --mint-soft: #E2F6F0;
+  --amber-soft: #FFF4DC; --amber-strong: #8A5A00;
+  --coral-soft: #FDEDE9; --coral-strong: #A8402B;
+  --text: #222638; --text-soft: #5F657B; --line: #E6E8F2; --quiet: #F6F7FB;
+}
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font-family: "Manrope", "Segoe UI", sans-serif; color: var(--text); line-height: 1.55;
+  font-variant-ligatures: none; hyphens: manual; }
+h1, h2, h3, h4 { line-height: 1.25; break-after: avoid; page-break-after: avoid; }
+h2 { color: var(--blue-strong); font-weight: 800; }
+h3 { color: var(--violet-strong); font-weight: 700; }
+p { margin: 0 0 0.7em; orphans: 3; widows: 3; }
+strong { font-weight: 700; }
+em { font-style: normal; color: var(--violet-strong); font-weight: 600; }
+code { font-family: Consolas, monospace; font-size: 0.86em; background: var(--quiet);
+  border: 1px solid var(--line); border-radius: 4px; padding: 0 0.25em; overflow-wrap: anywhere; }
+a { color: inherit; text-decoration: none; }
+ul, ol { margin: 0 0 0.8em; padding-left: 1.3em; }
+li { margin: 0.15em 0; }
+table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 0.4em 0 1em;
+  border: 1px solid var(--line); border-radius: 8px; }
+tr { break-inside: avoid; }
+thead th { background: var(--blue-soft); color: var(--blue-strong); text-align: left; font-weight: 700; }
+th, td { padding: 0.45em 0.7em; vertical-align: top; border-bottom: 1px solid var(--line); overflow-wrap: break-word; }
+tbody tr:last-child td { border-bottom: none; }
+tbody tr:nth-child(even) td { background: #FAFBFE; }
+figure { margin: 0.6em 0 1.2em; break-inside: avoid; text-align: center; }
+figure img { max-width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+figcaption { font-size: 0.82em; color: var(--text-soft); margin-top: 0.4em; }
+.box { border-radius: 10px; padding: 0.8em 1em 0.3em; margin: 0.6em 0 1em; break-inside: avoid;
+  border-left: 5px solid var(--blue); background: var(--blue-soft); }
+.box-title { font-weight: 800; margin-bottom: 0.4em; color: var(--blue-strong); }
+.box.kural { border-color: var(--violet); background: var(--violet-soft); }
+.box.kural .box-title { color: var(--violet-strong); }
+.box.ornek { border-color: var(--mint); background: var(--mint-soft); }
+.box.ornek .box-title { color: var(--mint-strong); }
+.box.dikkat { border-color: #E9B44C; background: var(--amber-soft); }
+.box.dikkat .box-title { color: var(--amber-strong); }
+.box.alistirma { border-color: var(--blue); background: #fff; border: 1px solid var(--line);
+  border-left: 5px solid var(--blue); }
+.box.cevap { border-color: var(--mint); background: #fff; border: 1px solid var(--line);
+  border-left: 5px solid var(--mint); }
+.box.not { border-color: var(--line); background: var(--quiet); }
+.box.not .box-title { color: var(--text-soft); }
+.box table { background: #fff; }
+.wrong { color: var(--coral-strong); font-weight: 700; }
+.right { color: var(--mint-strong); font-weight: 700; }
+.page-break { break-before: page; page-break-before: always; }
+pre { background: #222638; color: #E9EDFD; border-radius: 8px; padding: 0.7em 0.9em; font-size: 0.8em;
+  line-height: 1.45; white-space: pre-wrap; break-inside: avoid; margin: 0.4em 0 1em; }
+pre code { background: none; border: none; padding: 0; color: inherit; font-size: 1em; }
+

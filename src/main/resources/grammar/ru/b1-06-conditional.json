@@ -1,0 +1,252 @@
+{
+  "id": "ru.b1.conditional",
+  "level": "B1",
+  "title": {
+    "tr": "Koşul: если ve бы",
+    "en": "Conditions: если and бы"
+  },
+  "goal": {
+    "tr": "Gerçek ve hayalî koşulları anlatın: Если будет дождь, мы останемся дома. Если бы у меня было время, я бы пришёл.",
+    "en": "Talk about real and unreal conditions: Если будет дождь, мы останемся дома. Если бы у меня было время, я бы пришёл."
+  },
+  "explanation": {
+    "tr": [
+      "Gerçek koşul: если + gelecek zaman (Rusçada iki tarafta da gelecek): Если будет дождь, мы останемся дома. Если ты придёшь, мы поговорим.",
+      "Hayalî koşul: если бы + geçmiş zaman, sonuçta бы + geçmiş zaman. Aynı biçim şimdi ve geçmiş için kullanılır: Если бы у меня было время, я бы пришёл (vaktim olsaydı / olsa gelirdim).",
+      "бы dilek ve kibar istek için de kullanılır: Я бы хотел чаю (Çay isterdim). Хорошо бы поехать на море! бы genelde fiilin yanında veya cümlenin ikinci sırasında durur."
+    ],
+    "en": [
+      "Real condition: если + future (Russian uses the future in both parts, unlike English): Если будет дождь, мы останемся дома. Если ты придёшь, мы поговорим.",
+      "Unreal condition: если бы + past tense, and бы + past tense in the result. The same form covers present and past: Если бы у меня было время, я бы пришёл (If I had time / had had time, I would come / would have come).",
+      "бы also expresses wishes and polite requests: Я бы хотел чаю (I would like some tea). Хорошо бы поехать на море! бы usually stands next to the verb or in second position."
+    ]
+  },
+  "pattern": {
+    "tr": "gerçek: если + gelecek, gelecek · hayalî: если бы + geçmiş, бы + geçmiş",
+    "en": "real: если + future, future · unreal: если бы + past, бы + past"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Tür",
+        "Koşul",
+        "Sonuç"
+      ],
+      "en": [
+        "Type",
+        "Condition",
+        "Result"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "gerçek",
+          "en": "real"
+        },
+        "Если будет дождь,",
+        "мы останемся дома."
+      ],
+      [
+        {
+          "tr": "gerçek",
+          "en": "real"
+        },
+        "Если ты позвонишь,",
+        "я приду."
+      ],
+      [
+        {
+          "tr": "hayalî",
+          "en": "unreal"
+        },
+        "Если бы я знал,",
+        "я бы сказал."
+      ],
+      [
+        {
+          "tr": "dilek",
+          "en": "wish"
+        },
+        "—",
+        "Я бы хотел кофе."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Если завтра будет хорошая погода, мы поедем на дачу.",
+      "tr": "Yarın hava güzel olursa yazlığa gideriz.",
+      "en": "If the weather is good tomorrow, we will go to the dacha."
+    },
+    {
+      "text": "Если ты позвонишь, я приду.",
+      "tr": "Ararsan gelirim.",
+      "en": "If you call, I will come."
+    },
+    {
+      "text": "Если бы я знал, я бы тебе сказал.",
+      "tr": "Bilseydim sana söylerdim.",
+      "en": "If I had known, I would have told you."
+    },
+    {
+      "text": "Если бы у меня было больше денег, я бы купил машину.",
+      "tr": "Daha çok param olsa araba alırdım.",
+      "en": "If I had more money, I would buy a car."
+    },
+    {
+      "text": "Я бы хотел заказать столик.",
+      "tr": "Bir masa ayırtmak isterdim.",
+      "en": "I would like to book a table."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Durum gerçek mi? Hayır → если бы.",
+      "Koşul: если бы + geçmiş: если бы я знал.",
+      "Sonuç: я бы сказал."
+    ],
+    "en": [
+      "Is it real? No → если бы.",
+      "Condition: если бы + past: если бы я знал.",
+      "Result: я бы сказал."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Если завтра идёт дождь, мы останемся дома.",
+      "right": "Если завтра будет дождь, мы останемся дома.",
+      "tr": "Gelecekteki koşul → gelecek zaman.",
+      "en": "Future condition → future tense."
+    },
+    {
+      "wrong": "Если бы я знаю, я бы сказал.",
+      "right": "Если бы я знал, я бы сказал.",
+      "tr": "бы + geçmiş zaman.",
+      "en": "бы + past tense."
+    },
+    {
+      "wrong": "Если бы у меня было время, я приду.",
+      "right": "Если бы у меня было время, я бы пришёл.",
+      "tr": "Hayalî sonuç → бы + geçmiş.",
+      "en": "Unreal result → бы + past."
+    }
+  ],
+  "summary": {
+    "tr": "Gerçek: если + gelecek. Hayalî: если бы + geçmiş, бы + geçmiş. Kibar dilek: я бы хотел.",
+    "en": "Real: если + future. Unreal: если бы + past, бы + past. Polite wish: я бы хотел."
+  },
+  "requires": [
+    "ru.a2.future"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Если завтра ___ дождь, мы останемся дома.",
+      "options": [
+        "будет",
+        "был",
+        "есть"
+      ],
+      "answers": [
+        "будет"
+      ],
+      "hint": {
+        "tr": "Gelecekteki koşul.",
+        "en": "A future condition."
+      },
+      "why": {
+        "tr": "если + gelecek: будет.",
+        "en": "если + future: будет."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Если бы я знал, я бы тебе ___.",
+      "options": [
+        "сказал",
+        "скажу",
+        "говорю"
+      ],
+      "answers": [
+        "сказал"
+      ],
+      "hint": {
+        "tr": "бы + ?",
+        "en": "бы + ?"
+      },
+      "why": {
+        "tr": "Geçmiş zaman: сказал.",
+        "en": "Past tense: сказал."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Я ___ хотел заказать столик.",
+      "cue": {
+        "tr": "kibar dilek",
+        "en": "polite wish"
+      },
+      "answers": [
+        "бы"
+      ],
+      "hint": {
+        "tr": "isterdim / would like.",
+        "en": "would like."
+      },
+      "why": {
+        "tr": "я бы хотел.",
+        "en": "я бы хотел."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Если ты позвонишь, я приду."
+      ],
+      "hint": {
+        "tr": "Если + gelecek, gelecek.",
+        "en": "Если + future, future."
+      },
+      "why": {
+        "tr": "Если ты позвонишь + я приду.",
+        "en": "Если ты позвонишь + я приду."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Если бы я знаю, я бы сказал.",
+      "answers": [
+        "Если бы я знал, я бы сказал.",
+        "Если бы я знала, я бы сказала."
+      ],
+      "hint": {
+        "tr": "бы’den sonra hangi zaman?",
+        "en": "Which tense after бы?"
+      },
+      "why": {
+        "tr": "знал.",
+        "en": "знал."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Daha çok param olsa araba alırdım.",
+        "en": "If I had more money, I would buy a car."
+      },
+      "answers": [
+        "Если бы у меня было больше денег, я бы купил машину.",
+        "Если бы у меня было больше денег, я бы купила машину."
+      ],
+      "hint": {
+        "tr": "если бы + было, бы + купил.",
+        "en": "если бы + было, бы + купил."
+      },
+      "why": {
+        "tr": "Hayalî koşul.",
+        "en": "Unreal condition."
+      }
+    }
+  ]
+}

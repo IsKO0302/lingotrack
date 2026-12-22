@@ -1,0 +1,64 @@
+{
+  "language": "tr",
+  "version": 1,
+  "explainedIn": [
+    "en",
+    "ru"
+  ],
+  "instructions": {
+    "choice": {
+      "en": "Choose the right form.",
+      "ru": "Выберите правильную форму."
+    },
+    "fill": {
+      "en": "Type the missing part.",
+      "ru": "Впишите недостающую часть."
+    },
+    "build": {
+      "en": "Put the words in the right order.",
+      "ru": "Составьте предложение из слов."
+    },
+    "correct": {
+      "en": "The sentence has a mistake. Write it correctly.",
+      "ru": "В предложении есть ошибка. Напишите его правильно."
+    },
+    "translate": {
+      "en": "Translate into Turkish.",
+      "ru": "Переведите на турецкий."
+    }
+  },
+  "lessons": [
+    "a1-01-alphabet.json",
+    "a1-02-to-be.json",
+    "a1-03-plural.json",
+    "a1-04-questions.json",
+    "a1-05-possessive.json",
+    "a1-06-present.json",
+    "a1-07-locative.json",
+    "a1-08-direction.json",
+    "a2-01-accusative.json",
+    "a2-02-past.json",
+    "a2-03-aorist.json",
+    "a2-04-future.json",
+    "a2-05-ability.json",
+    "a2-06-necessity.json",
+    "a2-07-comparison.json",
+    "a2-08-compounds.json",
+    "b1-01-reported-past.json",
+    "b1-02-conditional.json",
+    "b1-03-passive.json",
+    "b1-04-causative.json",
+    "b1-05-subject-participle.json",
+    "b1-06-object-participle.json",
+    "b1-07-converbs.json",
+    "b1-08-verbal-nouns.json",
+    "b2-01-reported-speech.json",
+    "b2-02-unreal-conditional.json",
+    "b2-03-cause-concession.json",
+    "b2-04-time-clauses.json",
+    "b2-05-as-if.json",
+    "b2-06-connectors.json",
+    "b2-07-formal-style.json",
+    "b2-08-when-after.json"
+  ]
+}

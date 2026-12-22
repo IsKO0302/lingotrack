@@ -1,0 +1,69 @@
+{
+  "id": "tr.a2.compounds",
+  "level": "A2",
+  "title": {"en": "Of: Ali’nin evi and Türk kahvesi", "ru": "Родительный падеж и сочетания: Ali’nin evi и Türk kahvesi"},
+  "goal": {"en": "Join two nouns: the owner and the thing (Ali’nin evi) or a type of thing (okul çantası).", "ru": "Соединять два существительных: владелец и предмет (Ali’nin evi) или вид предмета (okul çantası)."},
+  "explanation": {
+    "en": [
+      "When one noun belongs to another, the owner takes the genitive -(n)In and the thing owned takes the possessive -(s)I: Ali’nin evi (Ali’s house), okulun bahçesi (the garden of the school).",
+      "The genitive is -In after a consonant and -nIn after a vowel, with four-way harmony: evin, okulun, arabanın, Ayşe’nin. Exceptions: ben → benim, biz → bizim, su → suyun.",
+      "When the first noun only says what kind of thing it is, there is no genitive: Türk kahvesi (Turkish coffee), okul çantası (school bag), elma suyu (apple juice). Only the second noun has -(s)I.",
+      "In both kinds the second noun keeps its suffix when more suffixes follow, and n comes in before a case: okul çantasını, Ali’nin evinde (in Ali’s house)."
+    ],
+    "ru": [
+      "Когда одно существительное принадлежит другому, владелец получает аффикс родительного падежа -(n)In, а предмет — притяжательный -(s)I: Ali’nin evi (дом Али), okulun bahçesi (сад школы).",
+      "Родительный падеж: -In после согласной и -nIn после гласной, с четырёхвариантной гармонией: evin, okulun, arabanın, Ayşe’nin. Исключения: ben → benim, biz → bizim, su → suyun.",
+      "Если первое существительное только называет вид предмета, родительного падежа нет: Türk kahvesi (турецкий кофе), okul çantası (школьная сумка), elma suyu (яблочный сок). Аффикс -(s)I только у второго слова.",
+      "В обоих случаях второе слово сохраняет свой аффикс, если дальше идут другие, а перед падежом появляется n: okul çantasını, Ali’nin evinde (в доме Али)."
+    ]
+  },
+  "pattern": {"en": "owner-(n)In + thing-(s)I · kind + thing-(s)I", "ru": "владелец-(n)In + предмет-(s)I · вид + предмет-(s)I"},
+  "table": {
+    "columns": {"en": ["Type", "Example", "Meaning"], "ru": ["Тип", "Пример", "Значение"]},
+    "rows": [
+      [{"en": "owner", "ru": "владелец"}, "Ali’nin evi", {"en": "Ali’s house", "ru": "дом Али"}],
+      [{"en": "owner", "ru": "владелец"}, "öğretmenin adı", {"en": "the teacher’s name", "ru": "имя учителя"}],
+      [{"en": "owner", "ru": "владелец"}, "arabanın rengi", {"en": "the colour of the car", "ru": "цвет машины"}],
+      [{"en": "kind", "ru": "вид"}, "Türk kahvesi", {"en": "Turkish coffee", "ru": "турецкий кофе"}],
+      [{"en": "kind", "ru": "вид"}, "okul çantası", {"en": "school bag", "ru": "школьная сумка"}]
+    ]
+  },
+  "examples": [
+    {"text": "Ayşe’nin kedisi çok tatlı.", "en": "Ayşe’s cat is very sweet.", "ru": "Кошка Айше очень милая."},
+    {"text": "Bu okulun bahçesi çok büyük.", "en": "The garden of this school is very big.", "ru": "Сад этой школы очень большой."},
+    {"text": "Bir fincan Türk kahvesi, lütfen.", "en": "A cup of Turkish coffee, please.", "ru": "Чашку турецкого кофе, пожалуйста."},
+    {"text": "Arkadaşımın adı Can.", "en": "My friend’s name is Can.", "ru": "Моего друга зовут Джан."},
+    {"text": "Evin kapısı kırmızı.", "en": "The door of the house is red.", "ru": "Дверь дома красная."}
+  ],
+  "steps": {
+    "en": ["Find the owner and the thing: öğretmen (teacher) → ad (name).", "The owner takes the genitive: öğretmen ends in a consonant, e → -in: öğretmenin.", "The thing takes the possessive: ad + ı = adı → öğretmenin adı."],
+    "ru": ["Найдите владельца и предмет: öğretmen (учитель) → ad (имя).", "Владелец в родительном падеже: öğretmen на согласную, e → -in: öğretmenin.", "Предмет с притяжательным аффиксом: ad + ı = adı → öğretmenin adı."]
+  },
+  "mistakes": [
+    {"wrong": "Benim arkadaşım adı Can.", "right": "Benim arkadaşımın adı Can.", "en": "The owner (my friend) needs the genitive -In.", "ru": "Владелец (мой друг) требует родительного падежа -In."},
+    {"wrong": "Türk kahve", "right": "Türk kahvesi", "en": "In a compound the second noun takes -(s)I.", "ru": "В сочетании второе слово получает -(s)I."},
+    {"wrong": "Ayşe’in kedisi", "right": "Ayşe’nin kedisi", "en": "After a vowel the genitive is -nIn.", "ru": "После гласной родительный падеж — -nIn."}
+  ],
+  "summary": {"en": "Owner: -(n)ın / -(n)in / -(n)un / -(n)ün + possessive on the thing. Kind of thing: no genitive, only -(s)I on the second noun.", "ru": "Владелец: -(n)ın / -(n)in / -(n)un / -(n)ün + притяжательный аффикс у предмета. Вид предмета: без родительного, только -(s)I у второго слова."},
+  "requires": ["tr.a1.possessive"],
+  "exercises": [
+    {"type": "choice", "text": "Ayşe’___ kedisi çok tatlı.", "options": ["nin", "in", "ın"], "answers": ["nin"],
+     "hint": {"en": "Ayşe ends in a vowel.", "ru": "Ayşe оканчивается на гласную."},
+     "why": {"en": "After a vowel the genitive is -nIn; e → i: Ayşe’nin.", "ru": "После гласной родительный -nIn; e → i: Ayşe’nin."}},
+    {"type": "choice", "text": "Bir fincan Türk kahve___, lütfen.", "options": ["si", "i", "yi"], "answers": ["si"],
+     "hint": {"en": "A kind of coffee; kahve ends in a vowel.", "ru": "Вид кофе; kahve оканчивается на гласную."},
+     "why": {"en": "Compound: only -(s)I on the second noun; after a vowel -si: kahvesi.", "ru": "Сочетание: только -(s)I у второго слова; после гласной -si: kahvesi."}},
+    {"type": "fill", "text": "Öğretmen___ adı ne?", "cue": {"en": "(the teacher’s name)", "ru": "(имя учителя)"}, "answers": ["in"],
+     "hint": {"en": "öğretmen ends in a consonant; the last vowel is e.", "ru": "öğretmen на согласную; последняя гласная e."},
+     "why": {"en": "Genitive after a consonant: -in → öğretmenin adı.", "ru": "Родительный после согласной: -in → öğretmenin adı."}},
+    {"type": "build", "answers": ["Bu okulun bahçesi çok büyük."],
+     "hint": {"en": "Owner with -un, the thing with -si, then the adjective.", "ru": "Владелец с -un, предмет с -si, затем прилагательное."},
+     "why": {"en": "Bu okulun (of this school) + bahçesi (its garden) + çok büyük.", "ru": "Bu okulun (этой школы) + bahçesi (её сад) + çok büyük."}},
+    {"type": "correct", "text": "Benim arkadaşım adı Can.", "answers": ["Benim arkadaşımın adı Can.", "Arkadaşımın adı Can."],
+     "hint": {"en": "Whose name is it?", "ru": "Чьё это имя?"},
+     "why": {"en": "arkadaşım (my friend) is the owner: arkadaşım + ın → arkadaşımın adı.", "ru": "arkadaşım (мой друг) — владелец: arkadaşım + ın → arkadaşımın adı."}},
+    {"type": "translate", "source": {"en": "The door of the house is red.", "ru": "Дверь дома красная."}, "answers": ["Evin kapısı kırmızı."],
+     "hint": {"en": "ev = house, kapı = door, kırmızı = red.", "ru": "ev = дом, kapı = дверь, kırmızı = красный."},
+     "why": {"en": "ev + in = evin; kapı + sı = kapısı.", "ru": "ev + in = evin; kapı + sı = kapısı."}}
+  ]
+}

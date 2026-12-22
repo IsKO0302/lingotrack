@@ -1,0 +1,243 @@
+{
+  "id": "ru.a2.aspect-intro",
+  "level": "A2",
+  "title": {
+    "tr": "Fiil görünüşüne giriş: делать / сделать",
+    "en": "Introduction to aspect: делать / сделать"
+  },
+  "goal": {
+    "tr": "Süreç ile sonucu ayırın: Я читал книгу (okuyordum). Я прочитал книгу (okudum, bitirdim).",
+    "en": "Distinguish process and result: Я читал книгу (I was reading). Я прочитал книгу (I read it through)."
+  },
+  "explanation": {
+    "tr": [
+      "Rusça fiillerin çoğu çift hâlinde gelir: bitmemiş görünüş (несовершенный вид, НСВ) ve bitmiş görünüş (совершенный вид, СВ). НСВ süreci, tekrarı veya genel eylemi; СВ tek seferlik, sonucu olan, tamamlanmış eylemi bildirir.",
+      "Çiftler çoğunlukla ön ekle yapılır: делать → сделать, читать → прочитать, писать → написать, пить → выпить. Bazen sonek değişir: решать → решить, давать → дать; bazen bambaşka kelimedir: говорить → сказать, брать → взять.",
+      "Geçmişte: Вчера я весь вечер писал письмо (süreç) — Я написал письмо и отправил его (sonuç). Tekrar: Каждый день я покупал хлеб (НСВ). Bitmiş görünüşün şimdiki zamanı yoktur."
+    ],
+    "en": [
+      "Most Russian verbs come in pairs: imperfective (НСВ) and perfective (СВ). The imperfective expresses a process, repetition or the action in general; the perfective a single completed action with a result.",
+      "Pairs are often made with a prefix: делать → сделать, читать → прочитать, писать → написать, пить → выпить. Sometimes the suffix changes: решать → решить, давать → дать; sometimes it is a different word: говорить → сказать, брать → взять.",
+      "In the past: Вчера я весь вечер писал письмо (process) — Я написал письмо и отправил его (result). Repetition: Каждый день я покупал хлеб (imperfective). Perfective verbs have no present tense."
+    ]
+  },
+  "pattern": {
+    "tr": "НСВ: süreç, tekrar, genel · СВ: tek seferlik sonuç · делать → сделать, читать → прочитать",
+    "en": "imperfective: process, repetition, general · perfective: one result · делать → сделать, читать → прочитать"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "НСВ (süreç / process)",
+        "СВ (sonuç / result)"
+      ],
+      "en": [
+        "Imperfective (process)",
+        "Perfective (result)"
+      ]
+    },
+    "rows": [
+      [
+        "делать",
+        "сделать"
+      ],
+      [
+        "читать",
+        "прочитать"
+      ],
+      [
+        "писать",
+        "написать"
+      ],
+      [
+        "покупать",
+        "купить"
+      ],
+      [
+        "решать",
+        "решить"
+      ],
+      [
+        "говорить",
+        "сказать"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Вчера я весь вечер читал.",
+      "tr": "Dün bütün akşam okudum (okuyup durdum).",
+      "en": "Yesterday I spent the whole evening reading."
+    },
+    {
+      "text": "Я прочитал эту книгу за два дня.",
+      "tr": "Bu kitabı iki günde okuyup bitirdim.",
+      "en": "I read this book in two days."
+    },
+    {
+      "text": "Каждое утро она пила кофе.",
+      "tr": "Her sabah kahve içerdi.",
+      "en": "Every morning she drank coffee."
+    },
+    {
+      "text": "Она выпила кофе и ушла.",
+      "tr": "Kahvesini içti ve gitti.",
+      "en": "She drank her coffee and left."
+    },
+    {
+      "text": "Ты уже сделал домашнее задание?",
+      "tr": "Ödevini yaptın mı (bitirdin mi)?",
+      "en": "Have you done your homework yet?"
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Sonuç mu süreç mi? “bitirdim” → sonuç.",
+      "Bitmiş görünüş: написать.",
+      "Я написал письмо."
+    ],
+    "en": [
+      "Result or process? “I finished it” → result.",
+      "Perfective: написать.",
+      "Я написал письмо."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Каждый день я купил хлеб.",
+      "right": "Каждый день я покупал хлеб.",
+      "tr": "Tekrar → bitmemiş görünüş.",
+      "en": "Repetition → imperfective."
+    },
+    {
+      "wrong": "Я весь вечер написал письмо.",
+      "right": "Я весь вечер писал письмо.",
+      "tr": "весь вечер süreci gösterir → НСВ.",
+      "en": "весь вечер shows a process → imperfective."
+    },
+    {
+      "wrong": "Я сделаю сейчас домашнее задание (şimdi yapıyorum).",
+      "right": "Я сейчас делаю домашнее задание.",
+      "tr": "Şimdiki zaman için НСВ: делаю.",
+      "en": "The present needs the imperfective: делаю."
+    }
+  ],
+  "summary": {
+    "tr": "НСВ = süreç, tekrar; СВ = tek seferlik tamamlanmış sonuç. СВ’nin şimdiki zamanı yok.",
+    "en": "Imperfective = process, repetition; perfective = one completed result. Perfectives have no present."
+  },
+  "requires": [
+    "ru.a2.past"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Каждое утро она ___ кофе.",
+      "options": [
+        "пила",
+        "выпила",
+        "выпьет"
+      ],
+      "answers": [
+        "пила"
+      ],
+      "hint": {
+        "tr": "Her sabah → tekrar.",
+        "en": "Every morning → repetition."
+      },
+      "why": {
+        "tr": "Tekrar → НСВ: пила.",
+        "en": "Repetition → imperfective: пила."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Я ___ эту книгу за два дня.",
+      "options": [
+        "прочитал",
+        "читал",
+        "читаю"
+      ],
+      "answers": [
+        "прочитал"
+      ],
+      "hint": {
+        "tr": "за два дня → sonuç.",
+        "en": "за два дня → result."
+      },
+      "why": {
+        "tr": "Sonuç → СВ: прочитал.",
+        "en": "Result → perfective: прочитал."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Она ___ кофе и ушла.",
+      "cue": {
+        "tr": "пить, sonuç",
+        "en": "пить, result"
+      },
+      "answers": [
+        "выпила"
+      ],
+      "hint": {
+        "tr": "İçti ve bitirdi.",
+        "en": "She finished it."
+      },
+      "why": {
+        "tr": "пить → выпить: выпила.",
+        "en": "пить → выпить: выпила."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Вчера я весь вечер читал."
+      ],
+      "hint": {
+        "tr": "Zaman, özne, süre, НСВ fiil.",
+        "en": "Time, subject, duration, imperfective verb."
+      },
+      "why": {
+        "tr": "Вчера + я + весь вечер + читал.",
+        "en": "Вчера + я + весь вечер + читал."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Каждый день я купил хлеб.",
+      "answers": [
+        "Каждый день я покупал хлеб."
+      ],
+      "hint": {
+        "tr": "Tekrar mı, tek seferlik mi?",
+        "en": "Repeated or once?"
+      },
+      "why": {
+        "tr": "Tekrar → покупал.",
+        "en": "Repetition → покупал."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Mektubu yazdım ve gönderdim.",
+        "en": "I wrote the letter and sent it."
+      },
+      "answers": [
+        "Я написал письмо и отправил его.",
+        "Я написала письмо и отправила его.",
+        "Я написал письмо и отправил.",
+        "Я написала письмо и отправила."
+      ],
+      "hint": {
+        "tr": "написать, отправить: СВ.",
+        "en": "написать, отправить: perfective."
+      },
+      "why": {
+        "tr": "Ardışık sonuçlar → СВ.",
+        "en": "Successive results → perfective."
+      }
+    }
+  ]
+}

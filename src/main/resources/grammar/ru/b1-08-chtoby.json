@@ -1,0 +1,254 @@
+{
+  "id": "ru.b1.chtoby",
+  "level": "B1",
+  "title": {
+    "tr": "Amaç ve istek: чтобы",
+    "en": "Purpose and wishes: чтобы"
+  },
+  "goal": {
+    "tr": "Amaç ve isteği bildirin: Я учу русский, чтобы читать Толстого. Мама хочет, чтобы я позвонил.",
+    "en": "Express purpose and wishes: Я учу русский, чтобы читать Толстого. Мама хочет, чтобы я позвонил."
+  },
+  "explanation": {
+    "tr": [
+      "Amaç bildirirken özne aynıysa чтобы + mastar: Я учу русский, чтобы читать Толстого (Tolstoy’u okumak için). Hareket fiillerinden sonra чтобы atılabilir: Я пришёл поговорить.",
+      "Özneler farklıysa чтобы + geçmiş zaman biçimi kullanılır (anlam geçmiş değildir): Я говорю медленно, чтобы ты понял (anlayasın diye). Мама хочет, чтобы я позвонил (aramamı istiyor).",
+      "хотеть, просить, сказать (rica anlamında), нужно gibi fiillerden sonra başka bir kişinin yapması istenen şey чтобы + geçmiş ile verilir: Он попросил, чтобы мы подождали. Karşılaştırın: Я хочу позвонить (ben) — Я хочу, чтобы ты позвонил (sen)."
+    ],
+    "en": [
+      "For purpose with the same subject: чтобы + infinitive: Я учу русский, чтобы читать Толстого (in order to read Tolstoy). After verbs of motion чтобы can be dropped: Я пришёл поговорить.",
+      "With different subjects use чтобы + the past-tense form (the meaning is not past): Я говорю медленно, чтобы ты понял (so that you understand). Мама хочет, чтобы я позвонил (Mum wants me to call).",
+      "After хотеть, просить, сказать (as a request), нужно, what another person should do is чтобы + past form: Он попросил, чтобы мы подождали. Compare: Я хочу позвонить (I) — Я хочу, чтобы ты позвонил (you)."
+    ]
+  },
+  "pattern": {
+    "tr": "aynı özne: чтобы + mastar · farklı özne: чтобы + geçmiş biçim · хотеть, просить + чтобы",
+    "en": "same subject: чтобы + infinitive · different subject: чтобы + past form · хотеть, просить + чтобы"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Durum",
+        "Yapı",
+        "Örnek"
+      ],
+      "en": [
+        "Case",
+        "Construction",
+        "Example"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "aynı özne, amaç",
+          "en": "same subject, purpose"
+        },
+        "чтобы + mastar",
+        "Я работаю, чтобы жить."
+      ],
+      [
+        {
+          "tr": "farklı özne, amaç",
+          "en": "different subject, purpose"
+        },
+        "чтобы + geçmiş",
+        "Я пишу, чтобы ты знал."
+      ],
+      [
+        {
+          "tr": "istek, aynı kişi",
+          "en": "wish, same person"
+        },
+        "хочу + mastar",
+        "Я хочу уехать."
+      ],
+      [
+        {
+          "tr": "istek, başka kişi",
+          "en": "wish, other person"
+        },
+        "хочу, чтобы + geçmiş",
+        "Я хочу, чтобы ты уехал."
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Я учу русский язык, чтобы читать Толстого.",
+      "tr": "Tolstoy’u okumak için Rusça öğreniyorum.",
+      "en": "I am learning Russian to read Tolstoy."
+    },
+    {
+      "text": "Говорите медленно, чтобы все поняли.",
+      "tr": "Herkes anlasın diye yavaş konuşun.",
+      "en": "Speak slowly so that everyone understands."
+    },
+    {
+      "text": "Мама хочет, чтобы я позвонил.",
+      "tr": "Annem aramamı istiyor.",
+      "en": "Mum wants me to call."
+    },
+    {
+      "text": "Он попросил, чтобы мы подождали.",
+      "tr": "Beklememizi rica etti.",
+      "en": "He asked us to wait."
+    },
+    {
+      "text": "Я пришёл, чтобы поговорить с тобой.",
+      "tr": "Seninle konuşmak için geldim.",
+      "en": "I came to talk to you."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Özneler: я (istiyor) — ты (aramalı) → farklı.",
+      "чтобы + geçmiş biçim: позвонил.",
+      "Я хочу, чтобы ты позвонил."
+    ],
+    "en": [
+      "Subjects: я (wants) — ты (should call) → different.",
+      "чтобы + past form: позвонил.",
+      "Я хочу, чтобы ты позвонил."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Мама хочет, чтобы я позвоню.",
+      "right": "Мама хочет, чтобы я позвонил.",
+      "tr": "Farklı özne → чтобы + geçmiş biçim.",
+      "en": "Different subject → чтобы + past form."
+    },
+    {
+      "wrong": "Я хочу, чтобы я уехал.",
+      "right": "Я хочу уехать.",
+      "tr": "Aynı özne → mastar.",
+      "en": "Same subject → infinitive."
+    },
+    {
+      "wrong": "Я учу русский, чтобы я читаю книги.",
+      "right": "Я учу русский, чтобы читать книги.",
+      "tr": "Aynı özne → чтобы + mastar.",
+      "en": "Same subject → чтобы + infinitive."
+    }
+  ],
+  "summary": {
+    "tr": "Amaç / istek: aynı özne → (чтобы) + mastar; farklı özne → чтобы + geçmiş biçim.",
+    "en": "Purpose / wish: same subject → (чтобы) + infinitive; different subject → чтобы + past form."
+  },
+  "requires": [
+    "ru.b1.conditional"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "Мама хочет, чтобы я ___.",
+      "options": [
+        "позвонил",
+        "позвоню",
+        "позвонить"
+      ],
+      "answers": [
+        "позвонил"
+      ],
+      "hint": {
+        "tr": "Annem ister, ben ararım → farklı özne.",
+        "en": "Mum wants, I call → different subjects."
+      },
+      "why": {
+        "tr": "чтобы + geçmiş biçim.",
+        "en": "чтобы + past form."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "Я учу русский, чтобы ___ Толстого.",
+      "options": [
+        "читать",
+        "читал",
+        "читаю"
+      ],
+      "answers": [
+        "читать"
+      ],
+      "hint": {
+        "tr": "Öğrenen ve okuyan aynı kişi.",
+        "en": "The learner and the reader are the same."
+      },
+      "why": {
+        "tr": "чтобы + mastar.",
+        "en": "чтобы + infinitive."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "Говорите медленно, чтобы все ___.",
+      "cue": {
+        "tr": "понять",
+        "en": "понять"
+      },
+      "answers": [
+        "поняли"
+      ],
+      "hint": {
+        "tr": "Farklı özne: все.",
+        "en": "Different subject: все."
+      },
+      "why": {
+        "tr": "чтобы + поняли.",
+        "en": "чтобы + поняли."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Он попросил, чтобы мы подождали."
+      ],
+      "hint": {
+        "tr": "Ana cümle, virgül, чтобы + özne + geçmiş.",
+        "en": "Main clause, comma, чтобы + subject + past."
+      },
+      "why": {
+        "tr": "Он попросил + чтобы + мы подождали.",
+        "en": "Он попросил + чтобы + мы подождали."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Мама хочет, чтобы я позвоню.",
+      "answers": [
+        "Мама хочет, чтобы я позвонил.",
+        "Мама хочет, чтобы я позвонила."
+      ],
+      "hint": {
+        "tr": "чтобы’den sonra hangi biçim?",
+        "en": "Which form after чтобы?"
+      },
+      "why": {
+        "tr": "Geçmiş biçim.",
+        "en": "Past form."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Seninle konuşmak için geldim.",
+        "en": "I came to talk to you."
+      },
+      "answers": [
+        "Я пришёл, чтобы поговорить с тобой.",
+        "Я пришла, чтобы поговорить с тобой.",
+        "Я пришёл поговорить с тобой.",
+        "Я пришла поговорить с тобой."
+      ],
+      "hint": {
+        "tr": "пришёл + (чтобы) + поговорить.",
+        "en": "пришёл + (чтобы) + поговорить."
+      },
+      "why": {
+        "tr": "Aynı özne → mastar.",
+        "en": "Same subject → infinitive."
+      }
+    }
+  ]
+}

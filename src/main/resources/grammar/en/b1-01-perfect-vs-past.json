@@ -1,0 +1,236 @@
+{
+  "id": "en.b1.perfect-vs-past",
+  "level": "B1",
+  "title": {
+    "tr": "Present Perfect mi, Past Simple mı?",
+    "ru": "Present Perfect или Past Simple?"
+  },
+  "goal": {
+    "tr": "İki zamanı doğru seçin: I have lived here since 2019. I lived in Izmir for two years.",
+    "ru": "Правильно выбирать между временами: I have lived here since 2019. I lived in Izmir for two years."
+  },
+  "explanation": {
+    "tr": [
+      "Present Perfect geçmişi şimdiye bağlar: eylem şimdiye kadar sürüyor veya sonucu şimdi önemli. Past Simple ise bitmiş, şimdiyle bağı olmayan bir dönemden söz eder: I have lived here for five years (hâlâ burada yaşıyorum). I lived in Izmir for two years (artık orada yaşamıyorum).",
+      "for bir süreyi (for three years, for a week), since bir başlangıç noktasını (since 2019, since Monday, since I was a child) gösterir. Her ikisi de Present Perfect ile şimdiye kadar süren durumlar için kullanılır.",
+      "Bitmemiş zaman ifadeleri (today, this week, this year) Present Perfect ile, bitmiş olanlar (yesterday, last week, ago) Past Simple ile kullanılır. When …? sorusu her zaman Past Simple ister: When did you arrive?"
+    ],
+    "ru": [
+      "Present Perfect связывает прошлое с настоящим: действие продолжается до сих пор или важен его результат. Past Simple говорит о завершённом периоде, не связанном с настоящим: I have lived here for five years (и живу сейчас). I lived in Izmir for two years (больше там не живу).",
+      "for указывает длительность (for three years, for a week), since — начальную точку (since 2019, since Monday, since I was a child). Оба используются с Present Perfect для состояний, длящихся до сих пор. Русское настоящее время («Я живу здесь пять лет») переводится Present Perfect.",
+      "Незавершённые периоды (today, this week, this year) сочетаются с Present Perfect, завершённые (yesterday, last week, ago) — с Past Simple. Вопрос When …? всегда требует Past Simple: When did you arrive?"
+    ]
+  },
+  "pattern": {
+    "tr": "şimdiye kadar: have / has + 3. hâl + for / since · bitmiş zaman: Past Simple + ago / last / yesterday",
+    "ru": "до сих пор: have / has + 3-я форма + for / since · завершённое время: Past Simple + ago / last / yesterday"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Present Perfect",
+        "Past Simple"
+      ],
+      "ru": [
+        "Present Perfect",
+        "Past Simple"
+      ]
+    },
+    "rows": [
+      [
+        "for five years (hâlâ / до сих пор)",
+        "for five years (bitti / закончилось)"
+      ],
+      [
+        "since 2019",
+        "in 2019"
+      ],
+      [
+        "this week, today",
+        "last week, yesterday"
+      ],
+      [
+        "ever, never, already, yet, just",
+        "ago, When …?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I have lived in Ankara since 2019.",
+      "tr": "2019’dan beri Ankara’da yaşıyorum.",
+      "ru": "Я живу в Анкаре с 2019 года."
+    },
+    {
+      "text": "She lived in London for two years, then she moved to Paris.",
+      "tr": "İki yıl Londra’da yaşadı, sonra Paris’e taşındı.",
+      "ru": "Она два года жила в Лондоне, потом переехала в Париж."
+    },
+    {
+      "text": "We have known each other for ten years.",
+      "tr": "On yıldır birbirimizi tanıyoruz.",
+      "ru": "Мы знаем друг друга десять лет."
+    },
+    {
+      "text": "When did you arrive?",
+      "tr": "Ne zaman geldin?",
+      "ru": "Когда ты приехал?"
+    },
+    {
+      "text": "I haven’t seen him this week.",
+      "tr": "Bu hafta onu görmedim.",
+      "ru": "На этой неделе я его не видел."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Durum hâlâ sürüyor mu? Evet → Present Perfect.",
+      "Başlangıç noktası mı süre mi? 2019 → since.",
+      "Cümle: I have worked here since 2019."
+    ],
+    "ru": [
+      "Состояние продолжается? Да → Present Perfect.",
+      "Точка отсчёта или длительность? 2019 → since.",
+      "Предложение: I have worked here since 2019."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I live here since 2019.",
+      "right": "I have lived here since 2019.",
+      "tr": "Şimdiye kadar süren durum → Present Perfect.",
+      "ru": "Состояние до сих пор → Present Perfect."
+    },
+    {
+      "wrong": "I have known her since three years.",
+      "right": "I have known her for three years.",
+      "tr": "Süre → for.",
+      "ru": "Длительность → for."
+    },
+    {
+      "wrong": "When have you arrived?",
+      "right": "When did you arrive?",
+      "tr": "When ile Past Simple kullanılır.",
+      "ru": "С When используется Past Simple."
+    }
+  ],
+  "summary": {
+    "tr": "Hâlâ süren veya şimdiye bağlı → Present Perfect (for süre, since başlangıç). Bitmiş zaman, ago, When? → Past Simple.",
+    "ru": "Длится до сих пор или связано с настоящим → Present Perfect (for — срок, since — начало). Завершённое время, ago, When? → Past Simple."
+  },
+  "requires": [
+    "en.a2.present-perfect"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "We have known each other ___ ten years.",
+      "options": [
+        "for",
+        "since",
+        "ago"
+      ],
+      "answers": [
+        "for"
+      ],
+      "hint": {
+        "tr": "ten years bir süredir.",
+        "ru": "ten years — длительность."
+      },
+      "why": {
+        "tr": "Süre → for.",
+        "ru": "Длительность → for."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "When ___?",
+      "options": [
+        "did you arrive",
+        "have you arrived",
+        "you arrived"
+      ],
+      "answers": [
+        "did you arrive"
+      ],
+      "hint": {
+        "tr": "When sorusu.",
+        "ru": "Вопрос When."
+      },
+      "why": {
+        "tr": "When → Past Simple.",
+        "ru": "When → Past Simple."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "I have lived in Ankara ___ 2019.",
+      "cue": {
+        "tr": "başlangıç noktası",
+        "ru": "начальная точка"
+      },
+      "answers": [
+        "since"
+      ],
+      "hint": {
+        "tr": "2019 bir başlangıç noktası.",
+        "ru": "2019 — точка отсчёта."
+      },
+      "why": {
+        "tr": "Başlangıç → since.",
+        "ru": "Начало → since."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "She lived in London for two years."
+      ],
+      "hint": {
+        "tr": "Bitmiş dönem → Past Simple.",
+        "ru": "Завершённый период → Past Simple."
+      },
+      "why": {
+        "tr": "She + lived + in London + for two years.",
+        "ru": "She + lived + in London + for two years."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "I live here since 2019.",
+      "answers": [
+        "I have lived here since 2019.",
+        "I've lived here since 2019.",
+        "I have been living here since 2019.",
+        "I've been living here since 2019."
+      ],
+      "hint": {
+        "tr": "Şimdiye kadar süren durum.",
+        "ru": "Состояние до сих пор."
+      },
+      "why": {
+        "tr": "Present Perfect: have lived.",
+        "ru": "Present Perfect: have lived."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "On yıldır birbirimizi tanıyoruz.",
+        "ru": "Мы знаем друг друга десять лет."
+      },
+      "answers": [
+        "We have known each other for ten years.",
+        "We've known each other for ten years."
+      ],
+      "hint": {
+        "tr": "know + Present Perfect + for.",
+        "ru": "know + Present Perfect + for."
+      },
+      "why": {
+        "tr": "Hâlâ süren durum, süre → for.",
+        "ru": "Длящееся состояние, срок → for."
+      }
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "en.a2.prepositions-time",
+  "level": "A2",
+  "title": {
+    "tr": "Zaman edatları: in, on, at",
+    "ru": "Предлоги времени: in, on, at"
+  },
+  "goal": {
+    "tr": "Zamanı doğru edatla söyleyin: at 7 o’clock, on Monday, in July.",
+    "ru": "Правильно называть время с предлогом: at 7 o’clock, on Monday, in July."
+  },
+  "explanation": {
+    "tr": [
+      "at kesin saatler ve bazı kalıplar içindir: at 7 o’clock, at noon, at night, at the weekend (İngiliz İngilizcesi).",
+      "on günler ve tarihler içindir: on Monday, on 5 May, on my birthday, on Friday morning.",
+      "in daha uzun dönemler içindir: in July, in 2024, in summer, in the morning / afternoon / evening. next, last, this, every kelimelerinden önce edat kullanılmaz: next Monday, last year, every day."
+    ],
+    "ru": [
+      "at — с точным временем и в некоторых выражениях: at 7 o’clock, at noon, at night, at the weekend (британский вариант).",
+      "on — с днями и датами: on Monday, on 5 May, on my birthday, on Friday morning.",
+      "in — с более длинными периодами: in July, in 2024, in summer, in the morning / afternoon / evening. Перед next, last, this, every предлог не нужен: next Monday, last year, every day."
+    ]
+  },
+  "pattern": {
+    "tr": "at + saat · on + gün / tarih · in + ay / yıl / mevsim / günün bölümü · next / last / every: edat yok",
+    "ru": "at + час · on + день / дата · in + месяц / год / сезон / часть дня · next / last / every: без предлога"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Edat",
+        "Ne ile",
+        "Örnek"
+      ],
+      "ru": [
+        "Предлог",
+        "С чем",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        "at",
+        {
+          "tr": "saat",
+          "ru": "время на часах"
+        },
+        "at 7 o’clock, at noon, at night"
+      ],
+      [
+        "on",
+        {
+          "tr": "gün, tarih",
+          "ru": "день, дата"
+        },
+        "on Monday, on 5 May"
+      ],
+      [
+        "in",
+        {
+          "tr": "ay, yıl, mevsim",
+          "ru": "месяц, год, сезон"
+        },
+        "in July, in 2024, in winter"
+      ],
+      [
+        "in",
+        {
+          "tr": "günün bölümü",
+          "ru": "часть дня"
+        },
+        "in the morning"
+      ],
+      [
+        "—",
+        "next / last / every",
+        "next week, every day"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "The film starts at 8 o’clock.",
+      "tr": "Film saat sekizde başlıyor.",
+      "ru": "Фильм начинается в восемь часов."
+    },
+    {
+      "text": "My birthday is on 12 March.",
+      "tr": "Doğum günüm 12 Mart’ta.",
+      "ru": "Мой день рождения 12 марта."
+    },
+    {
+      "text": "We go to the sea in summer.",
+      "tr": "Yazın denize gideriz.",
+      "ru": "Летом мы ездим на море."
+    },
+    {
+      "text": "I usually read in the evening.",
+      "tr": "Genelde akşamları okurum.",
+      "ru": "Обычно я читаю по вечерам."
+    },
+    {
+      "text": "I will see you next Friday.",
+      "tr": "Gelecek cuma görüşürüz.",
+      "ru": "Увидимся в следующую пятницу."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Zaman ifadesinin türünü bulun: Monday → gün.",
+      "Gün → on.",
+      "Cümle: I have English on Monday."
+    ],
+    "ru": [
+      "Определите тип выражения времени: Monday → день.",
+      "День → on.",
+      "Предложение: I have English on Monday."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "I was born in 5 May.",
+      "right": "I was born on 5 May.",
+      "tr": "Tarih → on.",
+      "ru": "Дата → on."
+    },
+    {
+      "wrong": "See you on next week.",
+      "right": "See you next week.",
+      "tr": "next’ten önce edat kullanılmaz.",
+      "ru": "Перед next предлог не нужен."
+    },
+    {
+      "wrong": "The lesson starts in 9 o’clock.",
+      "right": "The lesson starts at 9 o’clock.",
+      "tr": "Saat → at.",
+      "ru": "Время на часах → at."
+    }
+  ],
+  "summary": {
+    "tr": "at saat, on gün ve tarih, in ay / yıl / mevsim / sabah. next, last, every önünde edat yok.",
+    "ru": "at — час, on — день и дата, in — месяц / год / сезон / утро. Перед next, last, every предлога нет."
+  },
+  "requires": [
+    "en.a1.present-simple"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "The film starts ___ 8 o’clock.",
+      "options": [
+        "at",
+        "on",
+        "in"
+      ],
+      "answers": [
+        "at"
+      ],
+      "hint": {
+        "tr": "Kesin saat.",
+        "ru": "Точное время."
+      },
+      "why": {
+        "tr": "Saat → at.",
+        "ru": "Час → at."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "My birthday is ___ 12 March.",
+      "options": [
+        "on",
+        "in",
+        "at"
+      ],
+      "answers": [
+        "on"
+      ],
+      "hint": {
+        "tr": "Tarih.",
+        "ru": "Дата."
+      },
+      "why": {
+        "tr": "Tarih → on.",
+        "ru": "Дата → on."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "We go to the sea ___ summer.",
+      "cue": {
+        "tr": "mevsim",
+        "ru": "сезон"
+      },
+      "answers": [
+        "in"
+      ],
+      "hint": {
+        "tr": "Mevsimler uzun dönemlerdir.",
+        "ru": "Сезон — длинный период."
+      },
+      "why": {
+        "tr": "Mevsim → in.",
+        "ru": "Сезон → in."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "I usually read in the evening."
+      ],
+      "hint": {
+        "tr": "Özne, zarf, fiil, zaman.",
+        "ru": "Подлежащее, наречие, глагол, время."
+      },
+      "why": {
+        "tr": "I + usually + read + in the evening.",
+        "ru": "I + usually + read + in the evening."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "See you on next week.",
+      "answers": [
+        "See you next week."
+      ],
+      "hint": {
+        "tr": "next’ten önce edat gerekir mi?",
+        "ru": "Нужен ли предлог перед next?"
+      },
+      "why": {
+        "tr": "Edat yok: next week.",
+        "ru": "Без предлога: next week."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "1990’da doğdum.",
+        "ru": "Я родился в 1990 году."
+      },
+      "answers": [
+        "I was born in 1990."
+      ],
+      "hint": {
+        "tr": "Yıl → in.",
+        "ru": "Год → in."
+      },
+      "why": {
+        "tr": "I was born + in 1990.",
+        "ru": "I was born + in 1990."
+      }
+    }
+  ]
+}

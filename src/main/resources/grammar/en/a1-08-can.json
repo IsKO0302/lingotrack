@@ -1,0 +1,245 @@
+{
+  "id": "en.a1.can",
+  "level": "A1",
+  "title": {
+    "tr": "Yapabilmek: can, can’t",
+    "ru": "Уметь и мочь: can, can’t"
+  },
+  "goal": {
+    "tr": "Yetenek, izin ve rica anlatın: I can swim. Can I open the window? Can you help me?",
+    "ru": "Говорить об умении, разрешении и просьбе: I can swim. Can I open the window? Can you help me?"
+  },
+  "explanation": {
+    "tr": [
+      "can bütün şahıslarda aynıdır ve ondan sonra fiil yalın gelir: I can swim, she can swim (not: she cans, she can swims). Yetenek bildirir: He can speak three languages.",
+      "Olumsuz: cannot / can’t: I can’t drive. Soru: Can you …? Kısa cevap: Yes, I can. / No, I can’t.",
+      "can izin istemek ve rica etmek için de kullanılır: Can I sit here? (Buraya oturabilir miyim?) Can you open the door, please? (Kapıyı açabilir misin?)"
+    ],
+    "ru": [
+      "can одинаков для всех лиц, после него глагол стоит в начальной форме без to: I can swim, she can swim (а не she cans, she can swims). Выражает умение: He can speak three languages.",
+      "Отрицание: cannot / can’t: I can’t drive. Вопрос: Can you …? Краткий ответ: Yes, I can. / No, I can’t.",
+      "can также выражает разрешение и просьбу: Can I sit here? (Можно мне здесь сесть?) Can you open the door, please? (Можешь открыть дверь?)"
+    ]
+  },
+  "pattern": {
+    "tr": "özne + can / can’t + yalın fiil · soru: Can + özne + fiil?",
+    "ru": "подлежащее + can / can’t + глагол · вопрос: Can + подлежащее + глагол?"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Kullanım",
+        "Örnek"
+      ],
+      "ru": [
+        "Значение",
+        "Пример"
+      ]
+    },
+    "rows": [
+      [
+        {
+          "tr": "yetenek",
+          "ru": "умение"
+        },
+        "I can swim."
+      ],
+      [
+        {
+          "tr": "yeteneksizlik",
+          "ru": "неумение"
+        },
+        "She can’t drive."
+      ],
+      [
+        {
+          "tr": "izin",
+          "ru": "разрешение"
+        },
+        "Can I come in?"
+      ],
+      [
+        {
+          "tr": "rica",
+          "ru": "просьба"
+        },
+        "Can you help me?"
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "I can swim, but I can’t dive.",
+      "tr": "Yüzebilirim ama dalamam.",
+      "ru": "Я умею плавать, но не умею нырять."
+    },
+    {
+      "text": "My sister can speak French.",
+      "tr": "Kız kardeşim Fransızca konuşabiliyor.",
+      "ru": "Моя сестра говорит по-французски."
+    },
+    {
+      "text": "Can I open the window?",
+      "tr": "Pencereyi açabilir miyim?",
+      "ru": "Можно открыть окно?"
+    },
+    {
+      "text": "Can you help me, please?",
+      "tr": "Bana yardım edebilir misin lütfen?",
+      "ru": "Помоги мне, пожалуйста."
+    },
+    {
+      "text": "We can’t come tomorrow.",
+      "tr": "Yarın gelemeyiz.",
+      "ru": "Мы не сможем прийти завтра."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Özneyi yazın: she.",
+      "can ekleyin (değişmez): she can.",
+      "Yalın fiil ekleyin: She can drive."
+    ],
+    "ru": [
+      "Напишите подлежащее: she.",
+      "Добавьте can (не изменяется): she can.",
+      "Добавьте глагол: She can drive."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "She cans swim.",
+      "right": "She can swim.",
+      "tr": "can şahsa göre değişmez.",
+      "ru": "can не изменяется по лицам."
+    },
+    {
+      "wrong": "He can speaks English.",
+      "right": "He can speak English.",
+      "tr": "can’den sonra fiil yalın olur.",
+      "ru": "После can глагол в начальной форме."
+    },
+    {
+      "wrong": "I can to drive.",
+      "right": "I can drive.",
+      "tr": "can’den sonra to gelmez.",
+      "ru": "После can не ставится to."
+    }
+  ],
+  "summary": {
+    "tr": "can + yalın fiil, bütün şahıslarda aynı. Olumsuz can’t. Soru Can …? Yetenek, izin, rica.",
+    "ru": "can + глагол без to, одинаково для всех лиц. Отрицание can’t. Вопрос Can …? Умение, разрешение, просьба."
+  },
+  "requires": [
+    "en.a1.present-simple"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "My sister ___ French.",
+      "options": [
+        "can speak",
+        "cans speak",
+        "can speaks"
+      ],
+      "answers": [
+        "can speak"
+      ],
+      "hint": {
+        "tr": "can değişmez, fiil yalın.",
+        "ru": "can не меняется, глагол в начальной форме."
+      },
+      "why": {
+        "tr": "can + speak.",
+        "ru": "can + speak."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ I open the window?",
+      "options": [
+        "Can",
+        "Do",
+        "Am"
+      ],
+      "answers": [
+        "Can"
+      ],
+      "hint": {
+        "tr": "İzin istiyorsunuz.",
+        "ru": "Вы просите разрешения."
+      },
+      "why": {
+        "tr": "İzin → Can I …?",
+        "ru": "Разрешение → Can I …?"
+      }
+    },
+    {
+      "type": "fill",
+      "text": "We ___ come tomorrow.",
+      "cue": {
+        "tr": "gelemeyiz",
+        "ru": "не сможем"
+      },
+      "answers": [
+        "can't",
+        "cannot"
+      ],
+      "hint": {
+        "tr": "can’in olumsuzu.",
+        "ru": "Отрицание can."
+      },
+      "why": {
+        "tr": "can’t / cannot.",
+        "ru": "can’t / cannot."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Can you help me, please?"
+      ],
+      "hint": {
+        "tr": "Can, özne, fiil, nesne.",
+        "ru": "Can, подлежащее, глагол, объект."
+      },
+      "why": {
+        "tr": "Can + you + help + me + please.",
+        "ru": "Can + you + help + me + please."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "He can speaks English.",
+      "answers": [
+        "He can speak English."
+      ],
+      "hint": {
+        "tr": "can’den sonra fiil nasıl olur?",
+        "ru": "Какой глагол после can?"
+      },
+      "why": {
+        "tr": "Yalın fiil: speak.",
+        "ru": "Начальная форма: speak."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Yüzebilirim ama araba süremem.",
+        "ru": "Я умею плавать, но не умею водить машину."
+      },
+      "answers": [
+        "I can swim, but I can’t drive."
+      ],
+      "hint": {
+        "tr": "can / can’t + yalın fiil.",
+        "ru": "can / can’t + глагол."
+      },
+      "why": {
+        "tr": "swim, drive yalın kalır.",
+        "ru": "swim, drive в начальной форме."
+      }
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "en.b2.mixed-conditionals",
+  "level": "B2",
+  "title": {
+    "tr": "Karma koşul cümleleri",
+    "ru": "Смешанные условные предложения"
+  },
+  "goal": {
+    "tr": "Geçmişi şimdiyle ve şimdiyi geçmişle bağlayın: If I had taken the job, I would be rich now.",
+    "ru": "Связывать прошлое с настоящим и наоборот: If I had taken the job, I would be rich now."
+  },
+  "explanation": {
+    "tr": [
+      "Karma koşulda iki taraf farklı zamanlara aittir. Geçmişteki koşul → şimdiki sonuç: if + had + 3. hâl, would + yalın fiil: If I had taken that job, I would be rich now (işi almadım, şimdi zengin değilim).",
+      "Şimdiki (kalıcı) durum → geçmişteki sonuç: if + Past Simple, would have + 3. hâl: If I spoke French, I would have understood the film (Fransızca bilmiyorum, bu yüzden filmi anlamadım).",
+      "Doğru türü seçmek için her tarafın hangi zamana ait olduğunu sorun: now, today → would + fiil; yesterday, last year → would have + 3. hâl."
+    ],
+    "ru": [
+      "В смешанном условии части относятся к разным временам. Условие в прошлом → результат сейчас: if + had + 3-я форма, would + глагол: If I had taken that job, I would be rich now (не взял работу — сейчас не богат).",
+      "Постоянное состояние сейчас → результат в прошлом: if + Past Simple, would have + 3-я форма: If I spoke French, I would have understood the film (я не знаю французского, поэтому не понял фильм).",
+      "Чтобы выбрать тип, спросите, к какому времени относится каждая часть: now, today → would + глагол; yesterday, last year → would have + 3-я форма."
+    ]
+  },
+  "pattern": {
+    "tr": "geçmiş → şimdi: if + had + 3. hâl, would + fiil · şimdi → geçmiş: if + Past Simple, would have + 3. hâl",
+    "ru": "прошлое → сейчас: if + had + 3-я форма, would + глагол · сейчас → прошлое: if + Past Simple, would have + 3-я форма"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Koşul",
+        "Sonuç",
+        "Tür"
+      ],
+      "ru": [
+        "Условие",
+        "Результат",
+        "Тип"
+      ]
+    },
+    "rows": [
+      [
+        "If I had taken the job,",
+        "I would be rich now.",
+        {
+          "tr": "geçmiş → şimdi",
+          "ru": "прошлое → сейчас"
+        }
+      ],
+      [
+        "If I hadn’t missed the bus,",
+        "I would be at home now.",
+        {
+          "tr": "geçmiş → şimdi",
+          "ru": "прошлое → сейчас"
+        }
+      ],
+      [
+        "If I spoke French,",
+        "I would have understood the film.",
+        {
+          "tr": "şimdi → geçmiş",
+          "ru": "сейчас → прошлое"
+        }
+      ],
+      [
+        "If she weren’t so shy,",
+        "she would have asked.",
+        {
+          "tr": "şimdi → geçmiş",
+          "ru": "сейчас → прошлое"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "If I had taken that job, I would be rich now.",
+      "tr": "O işi kabul etseydim şimdi zengin olurdum.",
+      "ru": "Если бы я тогда согласился на ту работу, сейчас был бы богат."
+    },
+    {
+      "text": "If I hadn’t missed the bus, I would be at home now.",
+      "tr": "Otobüsü kaçırmasaydım şimdi evde olurdum.",
+      "ru": "Если бы я не опоздал на автобус, сейчас был бы дома."
+    },
+    {
+      "text": "If I spoke French, I would have understood the film.",
+      "tr": "Fransızca bilseydim filmi anlardım.",
+      "ru": "Если бы я знал французский, я бы понял фильм."
+    },
+    {
+      "text": "If she weren’t so shy, she would have asked a question.",
+      "tr": "Bu kadar utangaç olmasaydı bir soru sorardı.",
+      "ru": "Если бы она не была такой застенчивой, она бы задала вопрос."
+    },
+    {
+      "text": "If we had booked a table, we wouldn’t be waiting now.",
+      "tr": "Masa ayırtsaydık şimdi beklemiyor olurduk.",
+      "ru": "Если бы мы забронировали столик, сейчас бы не ждали."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Koşulun zamanı: geçmiş (missed the bus).",
+      "Sonucun zamanı: şimdi (now).",
+      "Birleştirin: If I hadn’t missed the bus, I would be at home now."
+    ],
+    "ru": [
+      "Время условия: прошлое (missed the bus).",
+      "Время результата: сейчас (now).",
+      "Соедините: If I hadn’t missed the bus, I would be at home now."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "If I had taken the job, I would have been rich now.",
+      "right": "If I had taken the job, I would be rich now.",
+      "tr": "now → would + yalın fiil.",
+      "ru": "now → would + глагол."
+    },
+    {
+      "wrong": "If I had spoken French, I would understand the film yesterday.",
+      "right": "If I spoke French, I would have understood the film yesterday.",
+      "tr": "yesterday → would have + 3. hâl; kalıcı durum → Past Simple.",
+      "ru": "yesterday → would have + 3-я форма; постоянное состояние → Past Simple."
+    },
+    {
+      "wrong": "If we booked a table last week, we wouldn’t be waiting.",
+      "right": "If we had booked a table last week, we wouldn’t be waiting.",
+      "tr": "last week → had + 3. hâl.",
+      "ru": "last week → had + 3-я форма."
+    }
+  ],
+  "summary": {
+    "tr": "Geçmiş koşul + şimdiki sonuç: had + 3. hâl → would + fiil. Şimdiki durum + geçmiş sonuç: Past Simple → would have + 3. hâl.",
+    "ru": "Условие в прошлом + результат сейчас: had + 3-я форма → would + глагол. Состояние сейчас + результат в прошлом: Past Simple → would have + 3-я форма."
+  },
+  "requires": [
+    "en.b2.third-conditional"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "If I had taken that job, I ___ rich now.",
+      "options": [
+        "would be",
+        "would have been",
+        "had been"
+      ],
+      "answers": [
+        "would be"
+      ],
+      "hint": {
+        "tr": "now → şimdi.",
+        "ru": "now → сейчас."
+      },
+      "why": {
+        "tr": "Şimdiki sonuç → would be.",
+        "ru": "Результат сейчас → would be."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "If I ___ French, I would have understood the film.",
+      "options": [
+        "spoke",
+        "had spoken",
+        "would speak"
+      ],
+      "answers": [
+        "spoke"
+      ],
+      "hint": {
+        "tr": "Fransızca bilmemek kalıcı bir durum.",
+        "ru": "Не знать французский — постоянное состояние."
+      },
+      "why": {
+        "tr": "Şimdiki durum → Past Simple.",
+        "ru": "Состояние сейчас → Past Simple."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "If I hadn’t missed the bus, I ___ be at home now.",
+      "cue": {
+        "tr": "şimdi",
+        "ru": "сейчас"
+      },
+      "answers": [
+        "would"
+      ],
+      "hint": {
+        "tr": "Şimdiki hayalî sonuç.",
+        "ru": "Воображаемый результат сейчас."
+      },
+      "why": {
+        "tr": "would be.",
+        "ru": "would be."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "If we had booked a table, we would not be waiting now."
+      ],
+      "hint": {
+        "tr": "Geçmiş koşul, şimdiki sonuç.",
+        "ru": "Условие в прошлом, результат сейчас."
+      },
+      "why": {
+        "tr": "If we had booked a table + we would not be waiting now.",
+        "ru": "If we had booked a table + we would not be waiting now."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "If I had taken the job, I would have been rich now.",
+      "answers": [
+        "If I had taken the job, I would be rich now.",
+        "If I'd taken the job, I would be rich now.",
+        "If I had taken the job, I'd be rich now."
+      ],
+      "hint": {
+        "tr": "now’a hangi sonuç uyar?",
+        "ru": "Какой результат подходит к now?"
+      },
+      "why": {
+        "tr": "would be.",
+        "ru": "would be."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "Otobüsü kaçırmasaydım şimdi evde olurdum.",
+        "ru": "Если бы я не опоздал на автобус, сейчас был бы дома."
+      },
+      "answers": [
+        "If I hadn't missed the bus, I would be at home now.",
+        "If I hadn't missed the bus, I'd be at home now.",
+        "I would be at home now if I hadn't missed the bus.",
+        "I'd be at home now if I hadn't missed the bus."
+      ],
+      "hint": {
+        "tr": "hadn’t missed + would be.",
+        "ru": "hadn’t missed + would be."
+      },
+      "why": {
+        "tr": "Geçmiş → şimdi karma koşul.",
+        "ru": "Смешанное: прошлое → сейчас."
+      }
+    }
+  ]
+}

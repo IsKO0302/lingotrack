@@ -1,0 +1,259 @@
+{
+  "id": "ru.b2.gerunds",
+  "level": "B2",
+  "title": {
+    "tr": "Zarf-fiiller: читая, прочитав",
+    "en": "Verbal adverbs: читая, прочитав"
+  },
+  "goal": {
+    "tr": "Zarf-fiil kullanın: Читая книгу, я пил чай. Прочитав письмо, она заплакала.",
+    "en": "Use verbal adverbs: Читая книгу, я пил чай. Прочитав письмо, она заплакала."
+  },
+  "explanation": {
+    "tr": [
+      "Zarf-fiil (деепричастие) aynı öznenin ek bir eylemini gösterir, Türkçedeki -arak, -ken, -ıp eklerine benzer. НСВ fiilden yapılan zarf-fiil eş zamanlı eylemdir: şimdiki zamanın они biçiminden -ют / -ят atılır, -я / -а eklenir: читают → читая, говорят → говоря, слышат → слыша.",
+      "СВ fiilden yapılan zarf-fiil daha önce bitmiş eylemi bildirir: geçmiş kökü + -в (-вшись): прочитать → прочитав, сделать → сделав, вернуться → вернувшись. Прочитав письмо, она заплакала (Mektubu okuyunca ağladı).",
+      "Zarf-fiilin öznesi ana cümlenin öznesiyle aynı olmalıdır. Zarf-fiil grubu virgülle ayrılır. Yanlış: Подходя к дому, пошёл дождь (yağmur eve yaklaşmıyor). Doğru: Когда я подходил к дому, пошёл дождь."
+    ],
+    "en": [
+      "A verbal adverb (деепричастие) shows an extra action of the same subject, like English “while doing / having done”. From imperfective verbs it means a simultaneous action: take the они form, drop -ют / -ят, add -я / -а: читают → читая, говорят → говоря, слышат → слыша.",
+      "From perfective verbs it shows an action completed before: past stem + -в (-вшись for -ся verbs): прочитать → прочитав, сделать → сделав, вернуться → вернувшись. Прочитав письмо, она заплакала (Having read the letter, she burst into tears).",
+      "The subject of the verbal adverb must be the subject of the main clause, and the phrase is set off by commas. Wrong: Подходя к дому, пошёл дождь (the rain wasn’t approaching the house). Right: Когда я подходил к дому, пошёл дождь."
+    ]
+  },
+  "pattern": {
+    "tr": "НСВ: они-kök + -я / -а (aynı anda) · СВ: geçmiş kök + -в / -вшись (önce) · özne aynı, virgülle",
+    "en": "impf.: они-stem + -я / -а (at the same time) · pf.: past stem + -в / -вшись (before) · same subject, commas"
+  },
+  "table": {
+    "columns": {
+      "tr": [
+        "Fiil",
+        "Zarf-fiil",
+        "Anlam"
+      ],
+      "en": [
+        "Verb",
+        "Verbal adverb",
+        "Meaning"
+      ]
+    },
+    "rows": [
+      [
+        "читать (НСВ)",
+        "читая",
+        {
+          "tr": "okurken",
+          "en": "while reading"
+        }
+      ],
+      [
+        "говорить (НСВ)",
+        "говоря",
+        {
+          "tr": "konuşurken",
+          "en": "while speaking"
+        }
+      ],
+      [
+        "прочитать (СВ)",
+        "прочитав",
+        {
+          "tr": "okuduktan sonra",
+          "en": "having read"
+        }
+      ],
+      [
+        "сделать (СВ)",
+        "сделав",
+        {
+          "tr": "yaptıktan sonra",
+          "en": "having done"
+        }
+      ],
+      [
+        "вернуться (СВ)",
+        "вернувшись",
+        {
+          "tr": "döndükten sonra",
+          "en": "having returned"
+        }
+      ]
+    ]
+  },
+  "examples": [
+    {
+      "text": "Читая книгу, я пил чай.",
+      "tr": "Kitap okurken çay içiyordum.",
+      "en": "While reading a book, I was drinking tea."
+    },
+    {
+      "text": "Прочитав письмо, она заплакала.",
+      "tr": "Mektubu okuyunca ağladı.",
+      "en": "Having read the letter, she burst into tears."
+    },
+    {
+      "text": "Вернувшись домой, он сразу лёг спать.",
+      "tr": "Eve dönünce hemen yattı.",
+      "en": "Having come home, he went straight to bed."
+    },
+    {
+      "text": "Он говорил, глядя в окно.",
+      "tr": "Pencereden bakarak konuşuyordu.",
+      "en": "He was speaking, looking out of the window."
+    },
+    {
+      "text": "Закончив работу, мы пошли в кафе.",
+      "tr": "İşi bitirdikten sonra kafeye gittik.",
+      "en": "Having finished work, we went to a café."
+    }
+  ],
+  "steps": {
+    "tr": [
+      "Önce bitmiş mi, aynı anda mı? Önce → СВ.",
+      "закончить → geçmiş kök законч- + -ив.",
+      "Закончив работу, мы пошли домой."
+    ],
+    "en": [
+      "Before or at the same time? Before → perfective.",
+      "закончить → past stem законч- + -ив.",
+      "Закончив работу, мы пошли домой."
+    ]
+  },
+  "mistakes": [
+    {
+      "wrong": "Подходя к дому, пошёл дождь.",
+      "right": "Когда я подходил к дому, пошёл дождь.",
+      "tr": "Zarf-fiilin öznesi ana öznede olmalı.",
+      "en": "The verbal adverb needs the same subject."
+    },
+    {
+      "wrong": "Читав книгу, я пил чай.",
+      "right": "Читая книгу, я пил чай.",
+      "tr": "Eş zamanlı → НСВ: читая.",
+      "en": "Simultaneous → imperfective: читая."
+    },
+    {
+      "wrong": "Прочитая письмо, она ушла.",
+      "right": "Прочитав письмо, она ушла.",
+      "tr": "СВ → -в: прочитав.",
+      "en": "Perfective → -в: прочитав."
+    }
+  ],
+  "summary": {
+    "tr": "НСВ zarf-fiil (-я / -а) = aynı anda; СВ zarf-fiil (-в, -вшись) = önce. Özne aynı, virgülle ayrılır.",
+    "en": "Imperfective (-я / -а) = at the same time; perfective (-в, -вшись) = before. Same subject, commas."
+  },
+  "requires": [
+    "ru.b1.aspect-usage"
+  ],
+  "exercises": [
+    {
+      "type": "choice",
+      "text": "___ книгу, я пил чай.",
+      "options": [
+        "Читая",
+        "Прочитав",
+        "Читав"
+      ],
+      "answers": [
+        "Читая"
+      ],
+      "hint": {
+        "tr": "Aynı anda.",
+        "en": "At the same time."
+      },
+      "why": {
+        "tr": "НСВ: читая.",
+        "en": "Imperfective: читая."
+      }
+    },
+    {
+      "type": "choice",
+      "text": "___ письмо, она заплакала.",
+      "options": [
+        "Прочитав",
+        "Читая",
+        "Прочитая"
+      ],
+      "answers": [
+        "Прочитав"
+      ],
+      "hint": {
+        "tr": "Önce okudu, sonra ağladı.",
+        "en": "First read, then cried."
+      },
+      "why": {
+        "tr": "СВ: прочитав.",
+        "en": "Perfective: прочитав."
+      }
+    },
+    {
+      "type": "fill",
+      "text": "___ домой, он сразу лёг спать.",
+      "cue": {
+        "tr": "вернуться, önce",
+        "en": "вернуться, before"
+      },
+      "answers": [
+        "Вернувшись"
+      ],
+      "hint": {
+        "tr": "-ся fiili, СВ.",
+        "en": "A -ся verb, perfective."
+      },
+      "why": {
+        "tr": "-вшись: вернувшись.",
+        "en": "-вшись: вернувшись."
+      }
+    },
+    {
+      "type": "build",
+      "answers": [
+        "Он говорил, глядя в окно."
+      ],
+      "hint": {
+        "tr": "Ana cümle, virgül, zarf-fiil grubu.",
+        "en": "Main clause, comma, verbal adverb phrase."
+      },
+      "why": {
+        "tr": "Он говорил + глядя в окно.",
+        "en": "Он говорил + глядя в окно."
+      }
+    },
+    {
+      "type": "correct",
+      "text": "Прочитая письмо, она ушла.",
+      "answers": [
+        "Прочитав письмо, она ушла."
+      ],
+      "hint": {
+        "tr": "СВ zarf-fiil nasıl yapılır?",
+        "en": "How is the perfective form made?"
+      },
+      "why": {
+        "tr": "прочитав.",
+        "en": "прочитав."
+      }
+    },
+    {
+      "type": "translate",
+      "source": {
+        "tr": "İşi bitirdikten sonra kafeye gittik.",
+        "en": "Having finished work, we went to a café."
+      },
+      "answers": [
+        "Закончив работу, мы пошли в кафе.",
+        "Окончив работу, мы пошли в кафе."
+      ],
+      "hint": {
+        "tr": "закончить → закончив.",
+        "en": "закончить → закончив."
+      },
+      "why": {
+        "tr": "Önce biten → СВ zarf-fiil.",
+        "en": "Completed before → perfective adverb."
+      }
+    }
+  ]
+}
