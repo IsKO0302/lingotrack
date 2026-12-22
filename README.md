@@ -71,7 +71,9 @@ Program internete bağlanmaz. Bütün veriler bilgisayardaki tek bir SQLite dosy
 
 ## Çalıştırma (Windows)
 
-Gerekli olan: [JDK 21 veya daha yenisi](https://adoptium.net). Kod Java 21 seviyesinde derlenir (`release 21`); testler yalnızca JDK 25 ile çalıştırıldı, JDK 21 ile denenmedi. Maven kurmak gerekmez. İlk derlemede kütüphaneler indirilir, bu yüzden bir kez internet gerekir.
+**Hazır program:** [LingoTrack-Windows-x64.zip](https://github.com/IsKO0302/lingotrack/releases/latest) dosyasını indir, aç ve `LingoTrack.exe` dosyasını çalıştır. Java gerekmez.
+
+**Kaynak koddan:** gerekli olan: [JDK 21 veya daha yenisi](https://adoptium.net). Kod Java 21 seviyesinde derlenir (`release 21`); testler yalnızca JDK 25 ile çalıştırıldı, JDK 21 ile denenmedi. Maven kurmak gerekmez. İlk derlemede kütüphaneler indirilir, bu yüzden bir kez internet gerekir.
 
 | Dosya | Ne yapar? |
 |---|---|

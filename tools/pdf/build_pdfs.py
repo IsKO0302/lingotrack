@@ -17,6 +17,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -186,6 +187,11 @@ def edge() -> Path:
     sys.exit("Microsoft Edge bulunamadı. PDF oluşturmak için Edge gerekli.")
 
 
+def finished(pdf: Path) -> bool:
+    """A complete PDF ends with %%EOF."""
+    return pdf.exists() and pdf.read_bytes()[-32:].rstrip().endswith(b"%%EOF")
+
+
 def print_pdf(page_file: Path, pdf: Path) -> None:
     profile = BUILD / "edge-profile"
     command = [str(edge()), "--headless=new", "--disable-gpu", "--no-first-run", "--no-pdf-header-footer",
@@ -194,7 +200,11 @@ def print_pdf(page_file: Path, pdf: Path) -> None:
     if pdf.exists():
         pdf.unlink()
     subprocess.run(command, check=True, capture_output=True, timeout=180)
-    if not pdf.exists() or pdf.stat().st_size == 0:
+    # Edge may hand the work to another process and return before the file is there
+    deadline = time.monotonic() + 60
+    while not finished(pdf) and time.monotonic() < deadline:
+        time.sleep(0.2)
+    if not finished(pdf):
         sys.exit(f"PDF oluşturulamadı: {pdf.name}")
 
 
